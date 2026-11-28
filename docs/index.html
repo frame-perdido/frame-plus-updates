@@ -1,0 +1,222 @@
+```html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#100d18">
+<title>Frame Plus | Descarga oficial</title>
+
+<style>
+*{box-sizing:border-box}
+
+body{
+  margin:0;
+  padding:16px;
+  background:#100d18;
+  color:#f7f3ff;
+  font-family:Arial,sans-serif;
+  line-height:1.6;
+}
+
+main{
+  width:100%;
+  max-width:760px;
+  margin:30px auto;
+  text-align:center;
+}
+
+h1{
+  font-size:clamp(34px,7vw,48px);
+  margin:12px 0;
+}
+
+h2{font-size:20px}
+
+p{color:#c5b9d5}
+
+.panel{
+  background:#211a30;
+  border:1px solid #49335f;
+  border-radius:20px;
+  padding:clamp(18px,4vw,28px);
+  margin-top:22px;
+}
+
+.btn{
+  display:inline-block;
+  max-width:100%;
+  background:linear-gradient(100deg,#9855ff,#ff784e);
+  color:white;
+  text-decoration:none;
+  padding:16px 25px;
+  border-radius:12px;
+  font-weight:bold;
+  font-size:17px;
+  margin:15px 0;
+}
+
+.device{
+  background:#ffffff0b;
+  padding:14px;
+  border-radius:12px;
+  margin:12px 0;
+  text-align:left;
+}
+
+small{color:#b9aecb}
+
+/* Espacios para publicidad */
+.ad-container{
+  width:100%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  overflow:hidden;
+  margin:22px auto;
+  min-height:90px;
+}
+
+.ad-container iframe{
+  max-width:100%;
+  border:0;
+}
+
+.ad-container.mobile{
+  min-height:250px;
+}
+
+@media(max-width:767px){
+  body{padding:12px}
+  main{margin:18px auto}
+  .ad-container{margin:18px auto}
+}
+
+@media(min-width:768px){
+  .ad-container{min-height:90px}
+}
+</style>
+</head>
+
+<body>
+<main>
+
+<div style="font-size:18px;font-weight:bold;letter-spacing:3px">
+F+ FRAME PLUS
+</div>
+
+<h1>Frame Plus</h1>
+<p>Tu entretenimiento en un solo lugar.</p>
+
+<!-- ANUNCIO ADAPTABLE -->
+<div class="ad-container" id="ad-banner"></div>
+
+<section class="panel">
+<h2>Descarga oficial</h2>
+<p>Una sola APK universal para dispositivos Android.</p>
+
+<a class="btn" id="download"
+href="https://github.com/frame-perdido/frame-plus-updates/releases/latest">
+DESCARGAR FRAME PLUS
+</a>
+
+<p id="version">Consultando última versión...</p>
+
+<div class="device">
+<strong>📱 Móviles y tablets Android</strong>
+<p>Compatible con Android 5.0 o superior.</p>
+</div>
+
+<div class="device">
+<strong>📺 Android TV, Google TV y TV Box</strong>
+<p>Compatible con dispositivos que utilizan Android 5.0 o superior.</p>
+</div>
+
+<h2>¿Cómo instalar en tu TV?</h2>
+<p>1. Descarga la APK.</p>
+<p>2. Permite instalar aplicaciones desde fuentes desconocidas si Android lo solicita.</p>
+<p>3. Abre el archivo descargado y confirma la instalación.</p>
+</section>
+
+<!-- SEGUNDO ESPACIO PUBLICITARIO -->
+<div class="ad-container mobile" id="ad-square"></div>
+
+<p><small>No compatible con televisores Samsung Tizen ni LG webOS.</small></p>
+
+</main>
+
+<script>
+/* Selecciona el anuncio según el tamaño de pantalla */
+(function(){
+  const mobile = window.matchMedia("(max-width: 767px)").matches;
+
+  const config = mobile
+    ? {
+        key:"c8cda7ef641806bdc82e6795932245c2",
+        width:300,
+        height:250,
+        id:"ad-square"
+      }
+    : {
+        key:"f24a2c9073a393878851c349f00c36a0",
+        width:728,
+        height:90,
+        id:"ad-banner"
+      };
+
+  const container=document.getElementById(config.id);
+
+  if(!container) return;
+
+  const frame=document.createElement("div");
+  frame.style.width=config.width+"px";
+  frame.style.height=config.height+"px";
+  frame.style.maxWidth="100%";
+  container.appendChild(frame);
+
+  window.atOptions={
+    key:config.key,
+    format:"iframe",
+    height:config.height,
+    width:config.width,
+    params:{}
+  };
+
+  const script=document.createElement("script");
+  script.async=true;
+  script.setAttribute("data-cfasync","false");
+  script.src="https://bancadeltempoidea.org/22/"+config.key;
+  frame.appendChild(script);
+})();
+
+/* Consulta la última versión publicada */
+fetch("https://api.github.com/repos/frame-perdido/frame-plus-updates/releases/latest")
+.then(r=>{
+  if(!r.ok) throw new Error("No se pudo consultar la versión");
+  return r.json();
+})
+.then(data=>{
+  const apk=(data.assets||[]).find(a=>
+    a.name.endsWith(".apk") &&
+    !a.name.includes("only-mobile") &&
+    !a.name.includes("only-tv") &&
+    a.state==="uploaded"
+  );
+
+  if(apk){
+    document.getElementById("download").href=apk.browser_download_url;
+    document.getElementById("version").textContent=
+      "Última versión: "+data.tag_name;
+  }else{
+    document.getElementById("version").textContent=
+      "Consulta las descargas disponibles en GitHub.";
+  }
+})
+.catch(()=>{
+  document.getElementById("version").textContent=
+    "Consulta las descargas disponibles en GitHub.";
+});
+</script>
+
+</body>
+</html>
