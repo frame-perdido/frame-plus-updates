@@ -1,4 +1,4 @@
-
+```html
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -113,7 +113,7 @@ F+ FRAME PLUS
 
 <section class="panel">
 <h2>Descarga oficial</h2>
-<p>Una sola APK universal para dispositivos Android.</p>
+<p>Selecciona la versión correspondiente a tu dispositivo.</p>
 
 <a class="btn" id="download"
 href="https://github.com/frame-perdido/frame-plus-updates/releases/latest">
@@ -124,16 +124,28 @@ DESCARGAR FRAME PLUS
 
 <div class="device">
 <strong>📱 Móviles y tablets Android</strong>
-<p>Compatible con Android 5.0 o superior.</p>
+<p>Instala la APK universal. Compatible con Android 5.0 o superior.</p>
 </div>
 
 <div class="device">
-<strong>📺 Android TV, Google TV y TV Box</strong>
-<p>Compatible con dispositivos que utilizan Android 5.0 o superior.</p>
+<strong>📺 Android TV, Google TV y TV Box certificados</strong>
+<p>Si tu dispositivo cuenta con certificación Leanback y reconoce correctamente Android TV, puedes utilizar la APK universal.</p>
 </div>
 
-<h2>¿Cómo instalar en tu TV?</h2>
-<p>1. Descarga la APK.</p>
+<div class="device">
+<strong>📺 TV Box sin certificado Leanback</strong>
+<p>En dispositivos chinos o TV Box que no cuentan con certificación Leanback, debes instalar la versión exclusiva para TV.</p>
+</div>
+
+<a class="btn" id="download-tv"
+href="https://github.com/frame-perdido/frame-plus-updates/releases/latest">
+DESCARGAR VERSIÓN TV
+</a>
+
+<p><small>Importante: algunos TV Box sin certificación Leanback pueden abrir la APK universal con la interfaz de móvil en horizontal. Esto también puede hacer que el banner de anuncios se vea demasiado alto. Para estos dispositivos, utiliza la versión exclusiva para TV.</small></p>
+
+<h2>¿Cómo instalar en tu dispositivo?</h2>
+<p>1. Descarga la versión correspondiente a tu dispositivo.</p>
 <p>2. Permite instalar aplicaciones desde fuentes desconocidas si Android lo solicita.</p>
 <p>3. Abre el archivo descargado y confirma la instalación.</p>
 </section>
@@ -189,22 +201,39 @@ DESCARGAR FRAME PLUS
   frame.appendChild(script);
 })();
 
-/* Consulta la última versión publicada */
+/* Consulta la última versión publicada y obtiene ambas APK */
 fetch("https://api.github.com/repos/frame-perdido/frame-plus-updates/releases/latest")
 .then(r=>{
   if(!r.ok) throw new Error("No se pudo consultar la versión");
   return r.json();
 })
 .then(data=>{
-  const apk=(data.assets||[]).find(a=>
-    a.name.endsWith(".apk") &&
-    !a.name.includes("only-mobile") &&
-    !a.name.includes("only-tv") &&
+  const assets=data.assets||[];
+
+  const universal=assets.find(a=>
+    a.name.toLowerCase().endsWith(".apk") &&
+    !a.name.toLowerCase().includes("only-mobile") &&
+    !a.name.toLowerCase().includes("only-tv") &&
     a.state==="uploaded"
   );
 
-  if(apk){
-    document.getElementById("download").href=apk.browser_download_url;
+  const tv=assets.find(a=>
+    a.name.toLowerCase().endsWith(".apk") &&
+    a.name.toLowerCase().includes("only-tv") &&
+    a.state==="uploaded"
+  );
+
+  if(universal){
+    document.getElementById("download").href=
+      universal.browser_download_url;
+  }
+
+  if(tv){
+    document.getElementById("download-tv").href=
+      tv.browser_download_url;
+  }
+
+  if(universal || tv){
     document.getElementById("version").textContent=
       "Última versión: "+data.tag_name;
   }else{
@@ -220,3 +249,4 @@ fetch("https://api.github.com/repos/frame-perdido/frame-plus-updates/releases/la
 
 </body>
 </html>
+```
