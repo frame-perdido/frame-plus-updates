@@ -1,1 +1,16 @@
-
+[
+  {
+    "title": "golgo 13",
+    "cover": "https://i.pinimg.com/736x/3f/be/75/3fbe7558888361053d62fa1593f8c6d4.jpg",
+    "year": 2026,
+    "type": "Película",
+    "genre": [],
+    "episodios": [
+      {
+        "num": 1,
+        "version": "Lat",
+        "url": "https://ok.ru/videoembed/16787439291023?nochat=1"
+      }
+    ]
+  }
+]
