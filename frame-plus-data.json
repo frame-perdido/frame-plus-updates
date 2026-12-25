@@ -12,5 +12,19 @@
         "url": "https://ok.ru/videoembed/5187394472509?nochat=1"
       }
     ]
+   },
+  {
+    "title": "Gantz:O",
+    "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhwIh131e7A5H1eyyqNn8A3EBjTCeIO9GOr4H6dH8hBl4LUDJNeyBE0J80iHvmXeO_ddNK_7GScRpQdjA03dnwv4Wl3vTkeXyH7X8QcRtHH_VYtSsT3Fb1zmvq7dGp-ojdrxvFmq13ADtdAl9su655vZgwG2W0LHTTXBjeiUZnxOqBLWG2nTn2tulBRjgZ5/w285-h400/image.png",
+    "year": 2016,
+    "type": "Película",
+    "genre": ["Animación", "Acción"],
+    "episodios": [
+      {
+        "num": 1,
+        "version": "Lat",
+        "url": "https://ok.ru/videoembed/14944699550269?nochat=1"
+      }
+    ]
   }
 ]
