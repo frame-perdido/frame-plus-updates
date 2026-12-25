@@ -1,15 +1,15 @@
 [
   {
-    "title": "golgo 13",
-    "cover": "https://i.pinimg.com/736x/3f/be/75/3fbe7558888361053d62fa1593f8c6d4.jpg",
-    "year": 2026,
+    "title": "Metrópolis",
+    "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhhIQhKr2gHZbpoR0v8Eoeo99k8zTCzkQrvQaxrIzCW2Xbw5IHpBUlUZha49EmkFlr-UTKrzxtddWJ1BA-Gus2Xb0Wpmieuwtf10LJ3AYNeqV95CeD-X_LxqCCxabcFRFt8eiUUa4EdNnjjfQ0Uhh-sYiGOqdt0AaHaepMeklghETqzY33FL2SmIvjEsTcT/w300-h400/image.png",
+    "year": 2001,
     "type": "Película",
-    "genre": [],
+    "genre": ["Animación", "Ciencia ficción"],
     "episodios": [
       {
         "num": 1,
         "version": "Lat",
-        "url": "https://ok.ru/videoembed/16787439291023?nochat=1"
+        "url": "https://ok.ru/videoembed/5187394472509?nochat=1"
       }
     ]
   }
