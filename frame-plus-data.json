@@ -28,5 +28,20 @@
         "url": "https://ok.ru/videoembed/14944699550269?nochat=1"
       }
     ]
-  }
+  },
+  {
+  "title": "Ready Player One: Comienza el juego 4K",
+  "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhVtn6P0MfETRzEeycasbUNZKSbfRsAP6xAnR4pGHZZsUc6h24bGxdP-2s8G8AAmPq2prPaSuFzBda5hZ0zj_EmBviMJ3fTzcZYicIxXBRTomuRzDpaF2fWUIwNLPWsxKjX3Xi1aLLxNyg9qH7c3sX30lz0XpzPE4Bgmgp173oO5XKT6c-kyNTJ7e1kUarP/w225-h400/image.png",
+  "year": 2018,
+  "type": "Película",
+  "genre": ["Ciencia ficción", "Acción", "Aventura"],
+  "sinopsis": "En el año 2045, Wade Watts escapa de una realidad desoladora refugiándose en OASIS, un enorme universo de realidad virtual. Cuando su creador muere, deja un desafío que promete entregar el control de OASIS a quien encuentre un misterioso huevo de Pascua. Wade deberá superar pruebas llenas de referencias a la cultura pop mientras compite contra poderosos rivales.",
+  "episodios": [
+    {
+      "num": 1,
+      "version": "Lat",
+      "url": "//ok.ru/videoembed/14622868769341?nochat=1"
+    }
+  ]
+}
 ]
