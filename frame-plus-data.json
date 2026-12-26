@@ -30,36 +30,35 @@
     ]
   },
   {
-  "title": "Ready Player One: Comienza el juego 4K",
-  "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhVtn6P0MfETRzEeycasbUNZKSbfRsAP6xAnR4pGHZZsUc6h24bGxdP-2s8G8AAmPq2prPaSuFzBda5hZ0zj_EmBviMJ3fTzcZYicIxXBRTomuRzDpaF2fWUIwNLPWsxKjX3Xi1aLLxNyg9qH7c3sX30lz0XpzPE4Bgmgp173oO5XKT6c-kyNTJ7e1kUarP/w225-h400/image.png",
-  "year": 2018,
-  "type": "Película",
-  "genre": ["Ciencia ficción", "Acción", "Aventura"],
-  "sinopsis": "En el año 2045, Wade Watts escapa de una realidad desoladora refugiándose en OASIS, un enorme universo de realidad virtual. Cuando su creador muere, deja un desafío que promete entregar el control de OASIS a quien encuentre un misterioso huevo de Pascua. Wade deberá superar pruebas llenas de referencias a la cultura pop mientras compite contra poderosos rivales.",
-  "episodios": [
-    {
-      "num": 1,
-      "version": "Lat",
-      "url": "//ok.ru/videoembed/14622868769341?nochat=1"
-    }
-  ]
-},
+    "title": "Ready Player One: Comienza el juego 4K",
+    "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhVtn6P0MfETRzEeycasbUNZKSbfRsAP6xAnR4pGHZZsUc6h24bGxdP-2s8G8AAmPq2prPaSuFzBda5hZ0zj_EmBviMJ3fTzcZYicIxXBRTomuRzDpaF2fWUIwNLPWsxKjX3Xi1aLLxNyg9qH7c3sX30lz0XpzPE4Bgmgp173oO5XKT6c-kyNTJ7e1kUarP/w225-h400/image.png",
+    "year": 2018,
+    "type": "Película",
+    "genre": ["Ciencia ficción", "Acción", "Aventura"],
+    "sinopsis": "En el año 2045, Wade Watts escapa de una realidad desoladora refugiándose en OASIS, un enorme universo de realidad virtual. Cuando su creador muere, deja un desafío que promete entregar el control de OASIS a quien encuentre un misterioso huevo de Pascua. Wade deberá superar pruebas llenas de referencias a la cultura pop mientras compite contra poderosos rivales.",
+    "episodios": [
+      {
+        "num": 1,
+        "version": "Lat",
+        "url": "//ok.ru/videoembed/14622868769341?nochat=1"
+      }
+    ]
+  },
   {
-  "title": "Hasta tu última muerte",
-  "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwGWwQUbUcChZA_84S0Z7j8lyafdt0uJfEkJccdtNFVS_ukTon2K8x8CLPEGd64Lx_tt-SIk5NMr9RZIINkd7NJ1qGDMwuQnNniKGiQaS-6AfTjywGSUcevpqSOURumJzcne3ntQEDhH1N_wIh_p54-8Q1wy2Z3sU9fVkTp8efy2jI9hlt0uXGhMm8m38z/w267-h400/image.png",
-  "year": 2020,
-  "type": "Película",
-  "genre": ["Animación", "Terror", "Ciencia ficción", "Acción"],
-  "sinopsis": "Tras sobrevivir a una masacre familiar, Miriam lucha por escapar de una pesadilla en la que fuerzas sobrenaturales manipulan la realidad. Atrapada en un conflicto entre entidades misteriosas, deberá enfrentarse a sus propios traumas en una historia de violencia, horror y supervivencia.",
-  "episodios": [
-    {
-      "num": 1,
-      "version": "Lat",
-      "url": "//ok.ru/videoembed/5631334156861?nochat=1"
-    }
-  ]
-},
-  [
+    "title": "Hasta tu última muerte",
+    "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwGWwQUbUcChZA_84S0Z7j8lyafdt0uJfEkJccdtNFVS_ukTon2K8x8CLPEGd64Lx_tt-SIk5NMr9RZIINkd7NJ1qGDMwuQnNniKGiQaS-6AfTjywGSUcevpqSOURumJzcne3ntQEDhH1N_wIh_p54-8Q1wy2Z3sU9fVkTp8efy2jI9hlt0uXGhMm8m38z/w267-h400/image.png",
+    "year": 2020,
+    "type": "Película",
+    "genre": ["Animación", "Terror", "Ciencia ficción", "Acción"],
+    "sinopsis": "Tras sobrevivir a una masacre familiar, Miriam lucha por escapar de una pesadilla en la que fuerzas sobrenaturales manipulan la realidad. Atrapada en un conflicto entre entidades misteriosas, deberá enfrentarse a sus propios traumas en una historia de violencia, horror y supervivencia.",
+    "episodios": [
+      {
+        "num": 1,
+        "version": "Lat",
+        "url": "//ok.ru/videoembed/5631334156861?nochat=1"
+      }
+    ]
+  },
   {
     "title": "Redline",
     "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZzEzBSOL2pASPU2zAJvMeh663sGhtjMAY3Xpfh9JKBwnGIjuwdN79ExDbubQIqZ1kYU89jCmR8ZIr5xIAsBm7iaDygXCcW82KneVC3qOjYY6-t8VbG6hDm-YeiYRKTh7oxEqTOeGJxv8OMwpKl2ckn3iS43uUSj1ov_dLs51mA9qKlglbjbAKA9yj2NRt/w277-h400/image.png",
@@ -75,5 +74,4 @@
       }
     ]
   }
-]
 ]
