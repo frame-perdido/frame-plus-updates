@@ -58,5 +58,22 @@
       "url": "//ok.ru/videoembed/5631334156861?nochat=1"
     }
   ]
-}
+},
+  [
+  {
+    "title": "Redline",
+    "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZzEzBSOL2pASPU2zAJvMeh663sGhtjMAY3Xpfh9JKBwnGIjuwdN79ExDbubQIqZ1kYU89jCmR8ZIr5xIAsBm7iaDygXCcW82KneVC3qOjYY6-t8VbG6hDm-YeiYRKTh7oxEqTOeGJxv8OMwpKl2ckn3iS43uUSj1ov_dLs51mA9qKlglbjbAKA9yj2NRt/w277-h400/image.png",
+    "year": 2009,
+    "type": "Película",
+    "genre": ["Animación", "Acción", "Ciencia ficción", "Deportes"],
+    "sinopsis": "En un futuro donde las carreras ilegales son el espectáculo más emocionante de la galaxia, el audaz piloto JP logra clasificarse para Redline, la competición más peligrosa y prestigiosa del universo. A pesar de las amenazas, los sabotajes y los enormes riesgos, está decidido a competir y demostrar su talento en una carrera donde todo puede suceder.",
+    "episodios": [
+      {
+        "num": 1,
+        "version": "Lat",
+        "url": "//ok.ru/videoembed/6171383958077?nochat=1"
+      }
+    ]
+  }
+]
 ]
