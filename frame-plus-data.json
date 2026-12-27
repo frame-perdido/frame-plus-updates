@@ -74,7 +74,6 @@
       }
     ]
   },
-  
   {
     "title": "Kyochuu Rettou - Movie(La isla de los insectos gigantes)",
     "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgXxw0QrRy19XhO1_BsK-h4r81JWUXrXl0VKhdkE9nwPp7Pdb690o9WG9nBI6Odj_3awThoOSVzr-AiRzzi3fupEnONKe9v__GAodmm78m2vR3IgtPzMksEIyHR-ii6LLRF2Fz_ZQ18ozQ9Vw9JbsPPgbT9swj1X7E6VQMcA7b4Ol-WvePXxIWrwBeJzguq/w282-h400/image.png",
@@ -90,7 +89,6 @@
       }
     ]
   },
-  
   {
     "title": "Resident Evil: Noche Cero",
     "cover": "https://mx.web.img3.acsta.net/img/e5/fb/e5fbf86829e745e23a3788cb846746c4.jpg",
@@ -120,7 +118,11 @@
     "year": 2026,
     "type": "Película",
     "genre": [
-      "Ciencia ficción | Thriller | Acción | Pandemias | Apocalipsis"
+      "Ciencia ficción",
+      "Thriller",
+      "Acción",
+      "Pandemias",
+      "Apocalipsis"
     ],
     "episodios": [
       {
@@ -267,7 +269,7 @@
         "url": "https://ok.ru/videoembed/15363375696595?nochat=1"
       }
     ],
-    "synopsis": "9 00 horas. Un grupo de personas absolutamente heterogéneo desayuna en un bar en el centro de Madrid. Uno de ellos tiene prisa; al salir por la puerta recibe un disparo en la cabeza. Nadie se atreve a socorrerle. Están atrapados."
+    "synopsis": "9:00 horas. Un grupo de personas absolutamente heterogéneo desayuna en un bar en el centro de Madrid. Uno de ellos tiene prisa; al salir por la puerta recibe un disparo en la cabeza. Nadie se atreve a socorrerle. Están atrapados."
   },
   {
     "title": "Battleship: Batalla Naval",
@@ -789,7 +791,12 @@
     "year": 2006,
     "type": "Película",
     "genre": [
-      "Terror, thriller, gore, slasher, precuela, años 60"
+      "Terror",
+      "thriller",
+      "gore",
+      "slasher",
+      "precuela",
+      "años 60"
     ],
     "episodios": [
       {
@@ -806,7 +813,9 @@
     "year": 2025,
     "type": "Película",
     "genre": [
-      "Terror, thriller, zombis"
+      "Terror",
+      "thriller",
+      "zombis"
     ],
     "episodios": [
       {
@@ -825,7 +834,7 @@
     "genre": [
       "ciencia ficción",
       "Terror",
-      "Tntriga",
+      "Intriga",
       "Thriller",
       "Precuela",
       "Años 80",
@@ -869,7 +878,10 @@
     "year": 2004,
     "type": "Película",
     "genre": [
-      "Ciencia ficción, acción, extraterrestres, secuela"
+      "Ciencia ficción",
+      "acción",
+      "extraterrestres",
+      "secuela"
     ],
     "episodios": [
       {
@@ -886,7 +898,11 @@
     "year": 2006,
     "type": "Película",
     "genre": [
-      "Terror, fantástico, intriga, sobrenatural, videojuego"
+      "Terror",
+      "fantástico",
+      "intriga",
+      "sobrenatural",
+      "videojuego"
     ],
     "episodios": [
       {
@@ -904,7 +920,10 @@
     "type": "Película",
     "genre": [
       "Fantástico",
-      "terror, acción. vampiros, hombres lobo"
+      "terror",
+      "acción",
+      "vampiros",
+      "hombres lobo"
     ],
     "episodios": [
       {
@@ -921,7 +940,11 @@
     "year": 2016,
     "type": "Película",
     "genre": [
-      "Acción, terror, thriller, escenario único, sátira"
+      "Acción",
+      "terror",
+      "thriller",
+      "escenario único",
+      "sátira"
     ],
     "episodios": [
       {
@@ -938,7 +961,12 @@
     "year": 2025,
     "type": "Película",
     "genre": [
-      "Ciencia ficción, aventuras, drama, catástrofes, supervivencia, apocalipsis"
+      "Ciencia ficción",
+      "aventuras",
+      "drama",
+      "catástrofes",
+      "supervivencia",
+      "apocalipsis"
     ],
     "episodios": [
       {
@@ -955,7 +983,12 @@
     "year": 2018,
     "type": "Película",
     "genre": [
-      "Thriller, catástrofe, ciencia ficción, apocalipsis, suspenso, acción"
+      "Thriller",
+      "catástrofe",
+      "ciencia ficción",
+      "apocalipsis",
+      "suspenso",
+      "acción"
     ],
     "episodios": [
       {
@@ -972,7 +1005,12 @@
     "year": 2014,
     "type": "Película",
     "genre": [
-      "Terror, thriller, fin del mundo, religión, catástrofes, sobrenatural"
+      "Terror",
+      "thriller",
+      "fin del mundo",
+      "religión",
+      "catástrofes",
+      "sobrenatural"
     ],
     "episodios": [
       {
@@ -1034,8 +1072,12 @@
     "year": 2015,
     "type": "Película",
     "genre": [
-      "Terror, metraje encontrado",
-      "found footage, zombis, posesiones, exorcismos"
+      "Terror",
+      "metraje encontrado",
+      "found footage",
+      "zombis",
+      "posesiones",
+      "exorcismos"
     ],
     "episodios": [
       {
@@ -1676,6 +1718,4 @@
     ],
     "synopsis": "La explosión en una planta química libera una toxina letal que transforma a los habitantes de un pequeño pueblo en caníbales infectados. El ejército pone la zona en cuarentena, dejando a los supervivientes atrapados. La historia sigue a Jim, quien intenta sobrevivir mientras evade a los infectados."
   }
-
 ]
-
