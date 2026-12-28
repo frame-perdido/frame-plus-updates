@@ -1,1 +1,41 @@
-
+{
+  "version": 1,
+  "providers": {
+    "Doramasflix": {
+      "enabled": true,
+      "baseUrl": "https://doramasflix.io",
+      "maintenance": false,
+      "maintenanceMessage": "Doramasflix está en mantenimiento. Vuelve pronto."
+    },
+    "Cuevana 3": {
+      "enabled": true,
+      "baseUrl": "https://wv3.cuevana3.eu",
+      "order": 1,
+      "badge": "TOP"
+    },
+    "Poseidonhd2": {
+      "enabled": true,
+      "baseUrl": "https://poseidonhd2.co",
+      "displayName": "Poseidon HD",
+      "badge": "HD"
+    },
+    "SportLive": {
+      "enabled": true,
+      "baseUrl": "https://tim-streams.com",
+      "order": 2,
+      "badge": "VIVO"
+    },
+    "CineCalidad": {
+      "enabled": true,
+      "baseUrl": "https://cinecalidad.org"
+    },
+    "JKAnime": {
+      "enabled": false,
+      "baseUrl": "https://jkanime.net"
+    },
+    "AnimeFLV": {
+      "enabled": true,
+      "baseUrl": "https://vww.animeflv.one"
+    }
+  }
+}
