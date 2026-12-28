@@ -5,37 +5,86 @@
       "enabled": true,
       "baseUrl": "https://doramasflix.io",
       "maintenance": false,
-      "maintenanceMessage": "Doramasflix está en mantenimiento. Vuelve pronto."
+      "maintenanceMessage": "Doramasflix está en mantenimiento. Intenta de nuevo más tarde."
     },
     "Cuevana 3": {
       "enabled": true,
       "baseUrl": "https://wv3.cuevana3.eu",
-      "order": 1,
+      "maintenance": false,
       "badge": "TOP"
     },
     "Poseidonhd2": {
       "enabled": true,
       "baseUrl": "https://poseidonhd2.co",
-      "displayName": "Poseidon HD",
-      "badge": "HD"
+      "maintenance": false
+    },
+    "CineCalidad": {
+      "enabled": true,
+      "baseUrl": "https://cinecalidad.org",
+      "maintenance": false
     },
     "SportLive": {
       "enabled": true,
       "baseUrl": "https://tim-streams.com",
-      "order": 2,
+      "maintenance": false,
       "badge": "VIVO"
     },
-    "CineCalidad": {
+    "Fútbol al Vivo": {
       "enabled": true,
-      "baseUrl": "https://cinecalidad.org"
+      "baseUrl": "https://futbolalvivo.com/",
+      "maintenance": false,
+      "badge": "VIVO"
     },
     "JKAnime": {
-      "enabled": false,
-      "baseUrl": "https://jkanime.net"
+      "enabled": true,
+      "baseUrl": "https://jkanime.net",
+      "maintenance": false
     },
     "AnimeFLV": {
       "enabled": true,
-      "baseUrl": "https://vww.animeflv.one"
+      "baseUrl": "https://vww.animeflv.one",
+      "maintenance": false
+    },
+    "AnimeAV1": {
+      "enabled": true,
+      "baseUrl": "https://animeav1.com",
+      "maintenance": false,
+      "badge": "TOP"
+    },
+    "Latanime": {
+      "enabled": true,
+      "baseUrl": "https://latanime.org",
+      "maintenance": false
+    },
+    "TioAnime": {
+      "enabled": true,
+      "baseUrl": "https://tioanime.com",
+      "maintenance": false
+    },
+    "La Cartoons": {
+      "enabled": true,
+      "baseUrl": "https://www.lacartoons.com",
+      "maintenance": false
+    },
+    "TvPorInternetHD": {
+      "enabled": true,
+      "baseUrl": "https://www.tvporinternet.org",
+      "maintenance": false
+    },
+    "IPTV Spain": {
+      "enabled": true,
+      "baseUrl": "https://iptv-org.github.io/iptv/languages/spa.m3u",
+      "maintenance": false
+    },
+    "Oxax TV": {
+      "enabled": true,
+      "baseUrl": "https://oxax.tv",
+      "maintenance": false
+    },
+    "RetroTVE": {
+      "enabled": true,
+      "baseUrl": "https://retrotve.com",
+      "maintenance": false
     }
   }
 }
