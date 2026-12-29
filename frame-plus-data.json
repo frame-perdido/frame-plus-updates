@@ -1,95 +1,5 @@
 [
   {
-    "title": "Metrópolis",
-    "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhhIQhKr2gHZbpoR0v8Eoeo99k8zTCzkQrvQaxrIzCW2Xbw5IHpBUlUZha49EmkFlr-UTKrzxtddWJ1BA-Gus2Xb0Wpmieuwtf10LJ3AYNeqV95CeD-X_LxqCCxabcFRFt8eiUUa4EdNnjjfQ0Uhh-sYiGOqdt0AaHaepMeklghETqzY33FL2SmIvjEsTcT/w300-h400/image.png",
-    "year": 2001,
-    "type": "Película",
-    "genre": ["Animación", "Ciencia ficción"],
-    "sinopsis": "En una gigantesca ciudad futurista, humanos y robots conviven bajo una marcada división social. Un detective y su hijo llegan a Metrópolis para investigar a un poderoso empresario, mientras una joven robot llamada Tima se convierte en el centro de una lucha por el control de la ciudad y el destino de la humanidad.",
-    "episodios": [
-      {
-        "num": 1,
-        "version": "Lat",
-        "url": "https://ok.ru/videoembed/5187394472509?nochat=1"
-      }
-    ]
-  },
-  {
-    "title": "Gantz:O",
-    "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhwIh131e7A5H1eyyqNn8A3EBjTCeIO9GOr4H6dH8hBl4LUDJNeyBE0J80iHvmXeO_ddNK_7GScRpQdjA03dnwv4Wl3vTkeXyH7X8QcRtHH_VYtSsT3Fb1zmvq7dGp-ojdrxvFmq13ADtdAl9su655vZgwG2W0LHTTXBjeiUZnxOqBLWG2nTn2tulBRjgZ5/w285-h400/image.png",
-    "year": 2016,
-    "type": "Película",
-    "genre": ["Animación", "Acción"],
-    "sinopsis": "Tras morir en un accidente, Masaru Katō despierta en una misteriosa habitación donde una esfera negra llamada Gantz le encomienda una misión: luchar contra criaturas monstruosas en Tokio. Junto a otros participantes, deberá sobrevivir a una batalla brutal que pondrá a prueba sus habilidades y su voluntad.",
-    "episodios": [
-      {
-        "num": 1,
-        "version": "Lat",
-        "url": "https://ok.ru/videoembed/14944699550269?nochat=1"
-      }
-    ]
-  },
-  {
-    "title": "Ready Player One: Comienza el juego 4K",
-    "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhVtn6P0MfETRzEeycasbUNZKSbfRsAP6xAnR4pGHZZsUc6h24bGxdP-2s8G8AAmPq2prPaSuFzBda5hZ0zj_EmBviMJ3fTzcZYicIxXBRTomuRzDpaF2fWUIwNLPWsxKjX3Xi1aLLxNyg9qH7c3sX30lz0XpzPE4Bgmgp173oO5XKT6c-kyNTJ7e1kUarP/w225-h400/image.png",
-    "year": 2018,
-    "type": "Película",
-    "genre": ["Ciencia ficción", "Acción", "Aventura"],
-    "sinopsis": "En el año 2045, Wade Watts escapa de una realidad desoladora refugiándose en OASIS, un enorme universo de realidad virtual. Cuando su creador muere, deja un desafío que promete entregar el control de OASIS a quien encuentre un misterioso huevo de Pascua. Wade deberá superar pruebas llenas de referencias a la cultura pop mientras compite contra poderosos rivales.",
-    "episodios": [
-      {
-        "num": 1,
-        "version": "Lat",
-        "url": "//ok.ru/videoembed/14622868769341?nochat=1"
-      }
-    ]
-  },
-  {
-    "title": "Hasta tu última muerte",
-    "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwGWwQUbUcChZA_84S0Z7j8lyafdt0uJfEkJccdtNFVS_ukTon2K8x8CLPEGd64Lx_tt-SIk5NMr9RZIINkd7NJ1qGDMwuQnNniKGiQaS-6AfTjywGSUcevpqSOURumJzcne3ntQEDhH1N_wIh_p54-8Q1wy2Z3sU9fVkTp8efy2jI9hlt0uXGhMm8m38z/w267-h400/image.png",
-    "year": 2020,
-    "type": "Película",
-    "genre": ["Animación", "Terror", "Ciencia ficción", "Acción"],
-    "sinopsis": "Tras sobrevivir a una masacre familiar, Miriam lucha por escapar de una pesadilla en la que fuerzas sobrenaturales manipulan la realidad. Atrapada en un conflicto entre entidades misteriosas, deberá enfrentarse a sus propios traumas en una historia de violencia, horror y supervivencia.",
-    "episodios": [
-      {
-        "num": 1,
-        "version": "Lat",
-        "url": "//ok.ru/videoembed/5631334156861?nochat=1"
-      }
-    ]
-  },
-  {
-    "title": "Redline",
-    "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZzEzBSOL2pASPU2zAJvMeh663sGhtjMAY3Xpfh9JKBwnGIjuwdN79ExDbubQIqZ1kYU89jCmR8ZIr5xIAsBm7iaDygXCcW82KneVC3qOjYY6-t8VbG6hDm-YeiYRKTh7oxEqTOeGJxv8OMwpKl2ckn3iS43uUSj1ov_dLs51mA9qKlglbjbAKA9yj2NRt/w277-h400/image.png",
-    "year": 2009,
-    "type": "Película",
-    "genre": ["Animación", "Acción", "Ciencia ficción", "Deportes"],
-    "sinopsis": "En un futuro donde las carreras ilegales son el espectáculo más emocionante de la galaxia, el audaz piloto JP logra clasificarse para Redline, la competición más peligrosa y prestigiosa del universo. A pesar de las amenazas, los sabotajes y los enormes riesgos, está decidido a competir y demostrar su talento en una carrera donde todo puede suceder.",
-    "episodios": [
-      {
-        "num": 1,
-        "version": "Lat",
-        "url": "//ok.ru/videoembed/6171383958077?nochat=1"
-      }
-    ]
-  },
-  {
-    "title": "Kyochuu Rettou - Movie(La isla de los insectos gigantes)",
-    "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgXxw0QrRy19XhO1_BsK-h4r81JWUXrXl0VKhdkE9nwPp7Pdb690o9WG9nBI6Odj_3awThoOSVzr-AiRzzi3fupEnONKe9v__GAodmm78m2vR3IgtPzMksEIyHR-ii6LLRF2Fz_ZQ18ozQ9Vw9JbsPPgbT9swj1X7E6VQMcA7b4Ol-WvePXxIWrwBeJzguq/w282-h400/image.png",
-    "year": 2020,
-    "type": "Película",
-    "genre": ["Animación", "Terror", "Acción", "Supervivencia", "Ciencia ficción"],
-    "sinopsis": "Tras un accidente de avión durante un viaje escolar, Mutsumi Oribe y sus compañeros quedan atrapados en una isla aparentemente desierta. Mientras esperan ser rescatados, descubren que el lugar está habitado por enormes insectos asesinos. Gracias a sus conocimientos sobre la naturaleza, Mutsumi intentará ayudar a los supervivientes a mantenerse con vida.",
-    "episodios": [
-      {
-        "num": 1,
-        "version": "Sub",
-        "url": "//ok.ru/videoembed/3704530537021?nochat=1"
-      }
-    ]
-  },
-  {
     "title": "Resident Evil: Noche Cero",
     "cover": "https://mx.web.img3.acsta.net/img/e5/fb/e5fbf86829e745e23a3788cb846746c4.jpg",
     "year": 2026,
@@ -107,7 +17,22 @@
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/16423399459539?nochat=1"
+        "url": "https://ok.ru/videoembed/16423399459539?nochat=1",
+        "resolucion": "3840x2160",
+        "ancho": 3840,
+        "alto": 2160,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full",
+          "quad",
+          "ultra"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "2160p (4K)"
       }
     ],
     "synopsis": "En una reinvención totalmente nueva, el mensajero médico Bryan se ve inmerso en una carrera de acción sin descanso por la supervivencia, mientras el caos se desata a su alrededor."
@@ -118,17 +43,28 @@
     "year": 2026,
     "type": "Película",
     "genre": [
-      "Ciencia ficción",
-      "Thriller",
-      "Acción",
-      "Pandemias",
-      "Apocalipsis"
+      "Ciencia ficción | Thriller | Acción | Pandemias | Apocalipsis"
     ],
     "episodios": [
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/16361266088659?nochat=1"
+        "url": "https://ok.ru/videoembed/16361266088659?nochat=1",
+        "resolucion": "3840x1600",
+        "ancho": 3840,
+        "alto": 1600,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full",
+          "quad",
+          "ultra"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "1600p (QHD)"
       }
     ],
     "synopsis": "En un mundo postapocalíptico, un virus ha aniquilado a prácticamente toda la humanidad. Los supervivientes se enfrentan a unos carroñeros errantes llamados 'segadores'. Hig, un piloto, sobrevivió a la gripe pero perdió a su mujer. Adaptación de la aclamada novela 'La constelación del perro', de Peter Heller."
@@ -152,14 +88,29 @@
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/15861042449107?nochat=1"
+        "url": "https://ok.ru/videoembed/15861042449107?nochat=1",
+        "resolucion": "3840x2078",
+        "ancho": 3840,
+        "alto": 2078,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full",
+          "quad",
+          "ultra"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "2078p (QHD)"
       }
     ],
     "synopsis": "Un intento fallido por frenar el calentamiento global estuvo a punto de extinguir la vida en la Tierra. Los únicos sobrevivientes viajan a bordo del Snowpiercer, un tren que circunvala el planeta impulsado por un motor de movimiento perpetuo."
   },
   {
     "title": "Death Race: Carrera mortal",
-    "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiXE7Iwj225qfLnm-N7LuyiKVYo5-BuCUrleZ3_usPtdxrVb8OmnnEbyITnw-1V1NON8NVQiSB2Axy1tTItUyvIdpt_7nbQ0su7VXdggWjiD5xYe7UpJ4ADFWvBb0lCclP8nZW347eWOkNl00IT8jhdqNfBVW0D_ywx3mBy2GiLicT8XEGBeNpp5Z1FWhb_/w270-h400/image.png",
+    "cover": "https://pics.filmaffinity.com/Death_Race-251284037-large.jpg",
     "year": 2008,
     "type": "Película",
     "genre": [
@@ -176,7 +127,22 @@
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/15727067400915?nochat=1"
+        "url": "https://ok.ru/videoembed/15727067400915?nochat=1",
+        "resolucion": "3840x1632",
+        "ancho": 3840,
+        "alto": 1632,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full",
+          "quad",
+          "ultra"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "1632p (QHD)"
       }
     ],
     "synopsis": "Jensen Ames es un ex-piloto de carreras acusado falsamente de asesinato que es obligado a competir en un brutal torneo de automovilismo televisado en una prisión de máxima seguridad. Para ganar su libertad y sobrevivir en esta América futurista, debe ponerse la máscara del temido corredor Frankenstein."
@@ -200,7 +166,22 @@
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/15559859571411?nochat=1"
+        "url": "https://ok.ru/videoembed/15559859571411?nochat=1",
+        "resolucion": "3840x2158",
+        "ancho": 3840,
+        "alto": 2158,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full",
+          "quad",
+          "ultra"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "2158p (QHD)"
       }
     ],
     "synopsis": "En el calendario de los mayas aparece señalado el año 2012 como la fecha en la que se producirá el fin del mundo, que irá acompañado de diversas catástrofes naturales: erupciones volcánicas, tifones, glaciares que inundarán el planeta. Cuando el escritor Jackson Curtis y sus hijos regresan a casa, una intensa actividad sísmica recorre la Costa Oeste de los Estados Unidos."
@@ -221,7 +202,22 @@
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/15494017190611?nochat=1"
+        "url": "https://ok.ru/videoembed/15494017190611?nochat=1",
+        "resolucion": "3840x2160",
+        "ancho": 3840,
+        "alto": 2160,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full",
+          "quad",
+          "ultra"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "2160p (4K)"
       }
     ],
     "synopsis": "En una situación inexplicable, una familia se encuentra confinada en su casa, sin poder salir. A medida que las provisiones disminuyen, deben aprender a ser ingeniosos para sobrevivir y desentrañar la misteriosa fuerza que los atrapa."
@@ -244,7 +240,22 @@
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/15394088356563?nochat=1"
+        "url": "https://ok.ru/videoembed/15394088356563?nochat=1",
+        "resolucion": "3840x1602",
+        "ancho": 3840,
+        "alto": 1602,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full",
+          "quad",
+          "ultra"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "1602p (QHD)"
       }
     ],
     "synopsis": "Cuando un hongo mutante altamente contagioso escapa de una instalación sellada, dos jóvenes empleados y un veterano agente de bioterrorismo, deben sobrevivir al turno de noche más alocado de la historia para salvar a la humanidad de la extinción, mientras el microorganismo se propaga y destruye todo a su paso."
@@ -266,10 +277,23 @@
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/15363375696595?nochat=1"
+        "url": "https://ok.ru/videoembed/15363375696595?nochat=1",
+        "resolucion": "1920x800",
+        "ancho": 1920,
+        "alto": 800,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "800p (HD)"
       }
     ],
-    "synopsis": "9:00 horas. Un grupo de personas absolutamente heterogéneo desayuna en un bar en el centro de Madrid. Uno de ellos tiene prisa; al salir por la puerta recibe un disparo en la cabeza. Nadie se atreve a socorrerle. Están atrapados."
+    "synopsis": "9 00 horas. Un grupo de personas absolutamente heterogéneo desayuna en un bar en el centro de Madrid. Uno de ellos tiene prisa; al salir por la puerta recibe un disparo en la cabeza. Nadie se atreve a socorrerle. Están atrapados."
   },
   {
     "title": "Battleship: Batalla Naval",
@@ -287,14 +311,29 @@
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/15285431241427?nochat=1"
+        "url": "https://ok.ru/videoembed/15285431241427?nochat=1",
+        "resolucion": "3840x1600",
+        "ancho": 3840,
+        "alto": 1600,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full",
+          "quad",
+          "ultra"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "1600p (QHD)"
       }
     ],
     "synopsis": "La Tierra está siendo invadida por parte de unos alienígenas que pretenden hacerse con los océanos para utilizarlos como fuente de energía. El ejército estadounidense liderará en un primer momento la defensa del Planeta, aunque la batalla pronto contará con la implicación de todos los países del mundo y de sus ciudadanos."
   },
   {
     "title": "La última noche de la humanidad",
-    "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhQOIJjsBB7y66wKj2U9vCuEOmve-75LMEo3DFxfy1USojAUpn1KnR6Z85c3nB8WgZKiEg7dXy6TqLY6F6TyDaJJw-bCgT-Krh7ekk-a1QVBp25ScsbIbc_mJYGWg5OBwaNVhL8jFu_2vd_0Pdch1RtWr7kDQvh4bIJ8fNWWNubnVqfu-bMMQ5TlTOcU6ec/w273-h400/image.png",
+    "cover": "https://cartelesmix.es/images/CartelesD/diademanana0418.jpg",
     "year": 2011,
     "type": "Película",
     "genre": [
@@ -307,7 +346,22 @@
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/15068963277523?nochat=1"
+        "url": "https://ok.ru/videoembed/15068963277523?nochat=1",
+        "resolucion": "3840x1600",
+        "ancho": 3840,
+        "alto": 1600,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full",
+          "quad",
+          "ultra"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "1600p (QHD)"
       }
     ],
     "synopsis": "Un grupo de jóvenes empresarios estadounidenses queda atrapado en Moscú durante una devastadora invasión alienígena. Las letales criaturas, formadas por energía invisible, se alimentan de electricidad y desintegran a todo ser humano que tocan."
@@ -333,7 +387,22 @@
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/14773042350803?nochat=1"
+        "url": "https://ok.ru/videoembed/14773042350803?nochat=1",
+        "resolucion": "3840x1632",
+        "ancho": 3840,
+        "alto": 1632,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full",
+          "quad",
+          "ultra"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "1632p (QHD)"
       }
     ],
     "synopsis": "Jack Hall, paleoclimatólogo, debe realizar una audaz caminata desde Washington, D.C. hasta la ciudad de Nueva York, para llegar a su hijo, atrapado en una repentina tormenta internacional que sumerge al planeta en una nueva Era de Hielo."
@@ -354,7 +423,20 @@
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/14441511062227?nochat=1"
+        "url": "https://ok.ru/videoembed/14441511062227?nochat=1",
+        "resolucion": "1920x1038",
+        "ancho": 1920,
+        "alto": 1038,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "1038p (HD)"
       }
     ],
     "synopsis": "Buenos Aires invadida por un apocalipsis zombie a través de cuatro historias interconectadas. Desde los ojos de distintos personajes, la película explora la confusión inicial del brote, el caos incontrolable que sigue, y la desesperada lucha por la supervivencia en un mundo que se desmorona. Cada relato revela las diferentes formas en que el ser humano enfrenta la destrucción inminente y su capacidad para resistir ante lo imposible."
@@ -373,7 +455,22 @@
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/14404089613011?nochat=1"
+        "url": "https://ok.ru/videoembed/14404089613011?nochat=1",
+        "resolucion": "3840x1600",
+        "ancho": 3840,
+        "alto": 1600,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full",
+          "quad",
+          "ultra"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "1600p (QHD)"
       }
     ],
     "synopsis": "Ava, una mujer desesperada cuyo marido ha desaparecido tras un catastrófico experimento militar, se une a una \"unidad de recuperación de cadáveres\", pero su búsqueda da un giro escalofriante cuando los cadáveres que está enterrando empiezan a dar señales de vida."
@@ -393,7 +490,22 @@
       {
         "num": 1,
         "version": "Sub Español",
-        "url": "https://ok.ru/videoembed/14274782563027?nochat=1"
+        "url": "https://ok.ru/videoembed/14274782563027?nochat=1",
+        "resolucion": "3840x1744",
+        "ancho": 3840,
+        "alto": 1744,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full",
+          "quad",
+          "ultra"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "1744p (QHD)"
       }
     ],
     "synopsis": "Una moderadora de un sitio web similar a YouTube, cuyo trabajo es eliminar contenido ofensivo y violento y que se está recuperando de un trauma, descubre que hay un grupo recreando los asesinatos de una película antigua. En una historia ambientada en la era digital y de la desinformación en línea, surge la pregunta: ¿son los asesinatos reales o falsos?"
@@ -416,7 +528,22 @@
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/14054068521683?nochat=1"
+        "url": "https://ok.ru/videoembed/14054068521683?nochat=1",
+        "resolucion": "3840x2160",
+        "ancho": 3840,
+        "alto": 2160,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full",
+          "quad",
+          "ultra"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "2160p (4K)"
       }
     ],
     "synopsis": "Desesperado por conseguir nuevos \"followers\", Kurt Kunkle es el conductor de un Uber que ha ingeniado un plan nefasto para hacerse viral."
@@ -437,7 +564,20 @@
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/14010554256083?nochat=1"
+        "url": "https://ok.ru/videoembed/14010554256083?nochat=1",
+        "resolucion": "1920x1080",
+        "ancho": 1920,
+        "alto": 1080,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "1080p (Full HD)"
       }
     ],
     "synopsis": "En los primeros y confusos días de un apocalipsis, completos desconocidos deben aliarse para hacerse fuertes y regresar con sus seres queridos."
@@ -460,7 +600,20 @@
       {
         "num": 1,
         "version": "Sub Español",
-        "url": "https://ok.ru/videoembed/13869235112659?nochat=1"
+        "url": "https://ok.ru/videoembed/13869235112659?nochat=1",
+        "resolucion": "1920x1080",
+        "ancho": 1920,
+        "alto": 1080,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "1080p (Full HD)"
       }
     ],
     "synopsis": "Ambientada a mediados de la década de los ochenta, en plena guerra fría, narra los devastadores efectos de un holocausto nuclear en la vida de los habitantes del pequeño pueblo norteamericano de Lawrence, Kansas. Sus habitantes hacían vida normal, muchos de ellos ajenos a la creciente tensión entre la Unión Soviética y los Estados Unidos -junto al resto de los países de la OTAN- por un conflicto en Berlín. Pero cuando la guerra estalla, la cercanía de Lawrence a una base de misiles nucleares estadounidenses firmará la sentencia de muerte a la mayoría de sus habitantes..."
@@ -481,14 +634,27 @@
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/13755097877203?nochat=1"
+        "url": "https://ok.ru/videoembed/13755097877203?nochat=1",
+        "resolucion": "1920x1040",
+        "ancho": 1920,
+        "alto": 1040,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "1040p (HD)"
       }
     ],
     "synopsis": "En la ciudad de Dunwich, en Nueva Inglaterra, el suicidio de un cura convierte en realidad una vieja maldición. Las puertas del Infierno se abren de par en par y liberan una horda de zombies que salen de sus criptas en busca de carne fresca, nadie estará a salvo."
   },
   {
     "title": "Armageddon",
-    "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinVQkr5yx8ov8_-W4BC6BOoN4E1zcgh82xQwDfkJBft2lnSYRerfNrzmOrKmztOmqQ2ECWfHLfcTq160XKtG5zOAZzKI0kYISo79Wxvrfdy2z2duRd5sw1zCKe3a5Oh-TJeflz8bw_Pg45m4Fp-kfvGkMWedicl2N4bYtDzIqEWqJ3bIHH4jHDKoGxAni5/w285-h400/image.png",
+    "cover": "https://www.originalfilmart.co.uk/cdn/shop/products/Armageddon_1998_original_film_art_5000x.jpg?v=1594432083",
     "year": 1998,
     "type": "Película",
     "genre": [
@@ -507,7 +673,22 @@
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/13652670679763?nochat=1"
+        "url": "https://ok.ru/videoembed/13652670679763?nochat=1",
+        "resolucion": "3840x1600",
+        "ancho": 3840,
+        "alto": 1600,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full",
+          "quad",
+          "ultra"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "1600p (QHD)"
       }
     ],
     "synopsis": "Ante la amenaza inminente de que un asteroide gigantesco choque con la Tierra, la única solución para evitar el desastre es enviar un equipo de astronautas al espacio para que destruyan el meteorito. Por ello, la NASA contacta a Harry Stamper, un experto en perforaciones petrolíferas, para que él y su equipo aterricen en la superficie del asteroide, lo perforen e introduzcan un dispositivo que, al estallar, cambie su trayectoria y el planeta se salve."
@@ -531,7 +712,20 @@
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/13617531325139?nochat=1"
+        "url": "https://ok.ru/videoembed/13617531325139?nochat=1",
+        "resolucion": "1920x1080",
+        "ancho": 1920,
+        "alto": 1080,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "1080p (Full HD)"
       }
     ],
     "synopsis": "Zach está devastado por la inesperada muerte de su novia, Beth. Cuando regresa misteriosamente, obtiene una segunda oportunidad en el amor. Pronto todo su mundo gira al revés."
@@ -553,7 +747,20 @@
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/13617526344403?nochat=1"
+        "url": "https://ok.ru/videoembed/13617526344403?nochat=1",
+        "resolucion": "1920x1036",
+        "ancho": 1920,
+        "alto": 1036,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "1036p (HD)"
       }
     ],
     "synopsis": "Los cadáveres de una morgue inglesa próxima a una abadía de Manchester vuelven a la vida a causa de un experimento del gobierno que utiliza ultrasonidos para combatir la contaminación. Pero el experimento consigue también que los insectos de la zona enloquezcan y se devoren unos a otros. Al mismo tiempo, los muertos salen de sus tumbas con hambre y sed de venganza."
@@ -578,7 +785,20 @@
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/13597904145107?nochat=1"
+        "url": "https://ok.ru/videoembed/13597904145107?nochat=1",
+        "resolucion": "1920x800",
+        "ancho": 1920,
+        "alto": 800,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "800p (HD)"
       }
     ],
     "synopsis": "En un mundo desolado, tres hermanos viven solos en una casa abandonada en medio del bosque. Pasan sus días esperando el supuesto regreso de sus padres, escuchando el mismo disco y cazando para alimentar a la criatura que ocultan en el sótano."
@@ -599,7 +819,20 @@
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/13596854323923?nochat=1"
+        "url": "https://ok.ru/videoembed/13596854323923?nochat=1",
+        "resolucion": "1920x1036",
+        "ancho": 1920,
+        "alto": 1036,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "1036p (HD)"
       }
     ],
     "synopsis": "Sam acude a casa de su exnovia para recoger sus cosas, pero ella está en una multitudinaria fiesta. Cuando llega a la habitación en la que están sus cajas, Sam se queda dormido en el sofá. A la mañana siguiente, el mundo que el joven conocía ya no existe..."
@@ -620,7 +853,20 @@
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/13595676969683?nochat=1"
+        "url": "https://ok.ru/videoembed/13595676969683?nochat=1",
+        "resolucion": "1920x1080",
+        "ancho": 1920,
+        "alto": 1080,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "1080p (Full HD)"
       }
     ],
     "synopsis": "Jason Creed y un pequeño equipo de una escuela de cine se encuentran en los bosques de Pensilvania realizando una película de terror. Es entonces cuando se dan cuenta de que la muerte ha cobrado vida. Conducidos por la novia de Jason, Debra, los aterrados jóvenes se van a la ciudad de Winnebago para intentar volver al único lugar seguro que conocen: sus hogares. Sin embargo, no hay escapatoria: la plaga de muertos vivientes comienza a extenderse."
@@ -645,7 +891,22 @@
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/13453011454675?nochat=1"
+        "url": "https://ok.ru/videoembed/13453011454675?nochat=1",
+        "resolucion": "3840x1630",
+        "ancho": 3840,
+        "alto": 1630,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full",
+          "quad",
+          "ultra"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "1630p (QHD)"
       }
     ],
     "synopsis": "Año 2046. Un escuadrón especial acude a la llamada de un laboratorio en el planeta Olduvai, donde al parecer unos siniestros mutantes están matando a la población tras un experimento fallido."
@@ -667,7 +928,22 @@
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/13395616664275?nochat=1"
+        "url": "https://ok.ru/videoembed/13395616664275?nochat=1",
+        "resolucion": "3840x2072",
+        "ancho": 3840,
+        "alto": 2072,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full",
+          "quad",
+          "ultra"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "2072p (QHD)"
       }
     ],
     "synopsis": "El profesor de ciencias Ryland Grace (Ryan Gosling) se despierta en una nave espacial a años luz de casa sin recordar quién es ni cómo ha llegado hasta allí. A medida que recupera la memoria, empieza a descubrir su misión: resolver el enigma de la misteriosa sustancia que provoca la extinción del sol. Deberá recurrir a sus conocimientos científicos y a sus ideas poco ortodoxas para salvar todo lo que hay en la Tierra de la extinción... pero una amistad inesperada significa que quizá no tenga que hacerlo solo."
@@ -687,7 +963,22 @@
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/13226473425619?nochat=1"
+        "url": "https://ok.ru/videoembed/13226473425619?nochat=1",
+        "resolucion": "3840x1606",
+        "ancho": 3840,
+        "alto": 1606,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full",
+          "quad",
+          "ultra"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "1606p (QHD)"
       }
     ],
     "synopsis": "Un objeto no identificado de origen extraterrestre es derribado sobre el suelo de Moscú y los habitantes de la capital rusa son evacuados. Un equipo de experimentados militares entrará entonces en contacto con los alienígenas supervivientes."
@@ -708,7 +999,20 @@
       {
         "num": 1,
         "version": "Sub Español",
-        "url": "https://ok.ru/videoembed/13168079997651?nochat=1"
+        "url": "https://ok.ru/videoembed/13168079997651?nochat=1",
+        "resolucion": "1920x1080",
+        "ancho": 1920,
+        "alto": 1080,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "1080p (Full HD)"
       }
     ],
     "synopsis": "Desde que la biosfera se colapsó en la Tierra, la mayoría de personas viven en estaciones espaciales cada vez más llenas. La única esperanza para escapar de este caos es RHER, un planeta paradisíaco que se encuentra a 5 años luz de distancia. La historia del film sucede en el viejo buque espacial Kassandra, en su camino hacia la estación 42."
@@ -732,7 +1036,22 @@
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/13073085827795?nochat=1"
+        "url": "https://ok.ru/videoembed/13073085827795?nochat=1",
+        "resolucion": "3840x2076",
+        "ancho": 3840,
+        "alto": 2076,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full",
+          "quad",
+          "ultra"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "2076p (QHD)"
       }
     ],
     "synopsis": "Carol, una psiquiatra de Washington, descubre una epidemia extraterrestre que ataca a los seres humanos mientras duermen. A partir de ese momento, la doctora luchará para proteger a su hijo mientras trata de mantenerse despierta."
@@ -757,14 +1076,29 @@
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/12127337777875?nochat=1"
+        "url": "https://ok.ru/videoembed/12127337777875?nochat=1",
+        "resolucion": "3840x1628",
+        "ancho": 3840,
+        "alto": 1628,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full",
+          "quad",
+          "ultra"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "1628p (QHD)"
       }
     ],
     "synopsis": "Carrie White, una tímida adolescente criada por una fanática religiosa es humillada constantemente por sus compañeros de instituto. Sin embargo, Carrie no es una chica cualquiera, la joven posee poderes psíquicos que se manifiestan cuando se siente dominada por la ira."
   },
   {
     "title": "Blade",
-    "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg6idvnu0PYiGN_1zcw77OzJVdXzWL8MPjp5Bam_LmZufhfNjwDjrzfWgNLb729CMprd9atrrEbsb_5ler4nsIK3iE9KoD6PEBw98E1FZgISfDSZtSolrGoKWoAI6nXFItlb3HPMF2ge-Ocj_DzaA-OQ04a0AncCUxL3kE7V-JL-QyyLWVoHc2abCfQMbeR/w297-h400/image.png",
+    "cover": "https://www.originalfilmart.co.uk/cdn/shop/products/blade_1988_original_film_art_5000x.jpg?v=1575405786",
     "year": 1998,
     "type": "Película",
     "genre": [
@@ -780,7 +1114,22 @@
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/11942046010067?nochat=1"
+        "url": "https://ok.ru/videoembed/11942046010067?nochat=1",
+        "resolucion": "3840x1608",
+        "ancho": 3840,
+        "alto": 1608,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full",
+          "quad",
+          "ultra"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "1608p (QHD)"
       }
     ],
     "synopsis": "En un mundo en guerra, en el que cohabitan hombres y vampiros, el caso de Blade es extraordinario: es un vampiro que no se alimenta de sangre humana y que, además, pretende acabar con la raza de \"seres superiores\" que mordieron a su madre cuando estaba embarazada."
@@ -791,18 +1140,28 @@
     "year": 2006,
     "type": "Película",
     "genre": [
-      "Terror",
-      "thriller",
-      "gore",
-      "slasher",
-      "precuela",
-      "años 60"
+      "Terror, thriller, gore, slasher, precuela, años 60"
     ],
     "episodios": [
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/11823008451283?nochat=1"
+        "url": "https://ok.ru/videoembed/11823008451283?nochat=1",
+        "resolucion": "3840x2160",
+        "ancho": 3840,
+        "alto": 2160,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full",
+          "quad",
+          "ultra"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "2160p (4K)"
       }
     ],
     "synopsis": "En 1969, tras un accidente de circulación, un grupo de amigos es arrastrado por el 'sheriff' de Texas hasta la casa de la familia Hewitt para ser torturados."
@@ -813,15 +1172,26 @@
     "year": 2025,
     "type": "Película",
     "genre": [
-      "Terror",
-      "thriller",
-      "zombis"
+      "Terror, thriller, zombis"
     ],
     "episodios": [
       {
         "num": 1,
         "version": "Sub Español",
-        "url": "https://ok.ru/videoembed/11732821347027?nochat=1"
+        "url": "https://ok.ru/videoembed/11732821347027?nochat=1",
+        "resolucion": "1920x800",
+        "ancho": 1920,
+        "alto": 800,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "800p (HD)"
       }
     ],
     "synopsis": "Ava, una mujer desesperada cuyo marido ha desaparecido tras un catastrófico experimento militar, se une a una \"unidad de recuperación de cadáveres\", pero su búsqueda da un giro escalofriante cuando los cadáveres que está enterrando empiezan a dar señales de vida."
@@ -834,7 +1204,7 @@
     "genre": [
       "ciencia ficción",
       "Terror",
-      "Intriga",
+      "Tntriga",
       "Thriller",
       "Precuela",
       "Años 80",
@@ -847,7 +1217,22 @@
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/11715937503955?nochat=1"
+        "url": "https://ok.ru/videoembed/11715937503955?nochat=1",
+        "resolucion": "3840x2160",
+        "ancho": 3840,
+        "alto": 2160,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full",
+          "quad",
+          "ultra"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "2160p (4K)"
       }
     ],
     "synopsis": "Después de que unos investigadores noruegos descubren una nave alienígena enterrada en el hielo, la paleontóloga Kate Lloyd se une al equipo en un yacimiento en el Ártico. Ella descubre un organismo que parece haber desaparecido en el accidente, pero, de hecho, está a punto de despertar. Liberado de su prisión gélida, el alienígena ataca. La paranoia se extiende entre el equipo mientras luchan por escapar de la criatura, un ser que adopta la apariencia de sus víctimas."
@@ -867,7 +1252,22 @@
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/11540969294547?nochat=1"
+        "url": "https://ok.ru/videoembed/11540969294547?nochat=1",
+        "resolucion": "3840x1600",
+        "ancho": 3840,
+        "alto": 1600,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full",
+          "quad",
+          "ultra"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "1600p (QHD)"
       }
     ],
     "synopsis": "Un grupo de amigos se despierta debido a una luz misteriosa. La luz dibuja ligeramente la imagen de personas que luego desaparecen de repente. Así descubrirán que una fuerza de otro mundo se está tragando a toda la población de la Tierra."
@@ -878,16 +1278,28 @@
     "year": 2004,
     "type": "Película",
     "genre": [
-      "Ciencia ficción",
-      "acción",
-      "extraterrestres",
-      "secuela"
+      "Ciencia ficción, acción, extraterrestres, secuela"
     ],
     "episodios": [
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/11404250057427?nochat=1"
+        "url": "https://ok.ru/videoembed/11404250057427?nochat=1",
+        "resolucion": "3840x2160",
+        "ancho": 3840,
+        "alto": 2160,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full",
+          "quad",
+          "ultra"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "2160p (4K)"
       }
     ],
     "synopsis": "Riddick se ha pasado los últimos cinco años vagando por la galaxia, tratando de huir de los mercenarios que lo buscan. Ahora se encuentra en el planeta Helion, hogar de una sociedad progresista y multicultural que ha sido invadida por Lord Marshal, un déspota que tiene sometidos a los seres humanos gracias a su ejército de guerreros, los Necromongers."
@@ -898,17 +1310,28 @@
     "year": 2006,
     "type": "Película",
     "genre": [
-      "Terror",
-      "fantástico",
-      "intriga",
-      "sobrenatural",
-      "videojuego"
+      "Terror, fantástico, intriga, sobrenatural, videojuego"
     ],
     "episodios": [
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/11378447747795?nochat=1"
+        "url": "https://ok.ru/videoembed/11378447747795?nochat=1",
+        "resolucion": "3840x1620",
+        "ancho": 3840,
+        "alto": 1620,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full",
+          "quad",
+          "ultra"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "1620p (QHD)"
       }
     ],
     "synopsis": "Devastada y aterrorizada a causa de las pesadillas que sufre su hija, Rose localiza la fuente de sus miedos, un antiguo pueblo minero llamado Silent Hill. Encontrar el pueblo es una cosa, pero vencer al mal que lo acecha será un desafío completamente diferente."
@@ -920,16 +1343,28 @@
     "type": "Película",
     "genre": [
       "Fantástico",
-      "terror",
-      "acción",
-      "vampiros",
-      "hombres lobo"
+      "terror, acción. vampiros, hombres lobo"
     ],
     "episodios": [
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/11346186013395?nochat=1"
+        "url": "https://ok.ru/videoembed/11346186013395?nochat=1",
+        "resolucion": "3840x1590",
+        "ancho": 3840,
+        "alto": 1590,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full",
+          "quad",
+          "ultra"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "1590p (QHD)"
       }
     ],
     "synopsis": "Durante siglos, dos razas han ido evolucionando en las profundidades: los aristocráticos y sofisticados vampiros y los brutales hombres-lobo (Lycans). Estas razas nocturnas son enemigas mortales y están condenadas a vivir en perpetua guerra hasta que sólo una de ellas sobreviva."
@@ -940,17 +1375,26 @@
     "year": 2016,
     "type": "Película",
     "genre": [
-      "Acción",
-      "terror",
-      "thriller",
-      "escenario único",
-      "sátira"
+      "Acción, terror, thriller, escenario único, sátira"
     ],
     "episodios": [
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/11226271451859?nochat=1"
+        "url": "https://ok.ru/videoembed/11226271451859?nochat=1",
+        "resolucion": "1920x800",
+        "ancho": 1920,
+        "alto": 800,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "800p (HD)"
       }
     ],
     "synopsis": "Parece un día normal para los 80 empleados que trabajan en la Corporación Belko en Bogotá. Sin embargo, no lo será porque están atrapados en el edificio y una voz ordena que dos trabajadores deben ser asesinados cada 30 minutos."
@@ -961,18 +1405,28 @@
     "year": 2025,
     "type": "Película",
     "genre": [
-      "Ciencia ficción",
-      "aventuras",
-      "drama",
-      "catástrofes",
-      "supervivencia",
-      "apocalipsis"
+      "Ciencia ficción, aventuras, drama, catástrofes, supervivencia, apocalipsis"
     ],
     "episodios": [
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/11065801902803?nochat=1"
+        "url": "https://ok.ru/videoembed/11065801902803?nochat=1",
+        "resolucion": "3840x2160",
+        "ancho": 3840,
+        "alto": 2160,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full",
+          "quad",
+          "ultra"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "2160p (4K)"
       }
     ],
     "synopsis": "En medio de una inundación de dimensiones colosales, una madre investigadora de IA, An-na, lucha desesperadamente por salvar a su hijo pequeño, Ja-in, de un apartamento inundado en Seúl, enfrentándose a un diluvio bíblico y a una misión de seguridad para proteger a la humanidad, con el agente Hee-jo en medio de esta lucha por la supervivencia."
@@ -983,18 +1437,28 @@
     "year": 2018,
     "type": "Película",
     "genre": [
-      "Thriller",
-      "catástrofe",
-      "ciencia ficción",
-      "apocalipsis",
-      "suspenso",
-      "acción"
+      "Thriller, catástrofe, ciencia ficción, apocalipsis, suspenso, acción"
     ],
     "episodios": [
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/10973517712083?nochat=1"
+        "url": "https://ok.ru/videoembed/10973517712083?nochat=1",
+        "resolucion": "3840x2160",
+        "ancho": 3840,
+        "alto": 2160,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full",
+          "quad",
+          "ultra"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "2160p (4K)"
       }
     ],
     "synopsis": "Tras un misterioso cataclismo, un hombre se propone atravesar el país de punta a punta afrontando mil y un peligros con tal de reencontrarse con su novia embarazada."
@@ -1005,18 +1469,26 @@
     "year": 2014,
     "type": "Película",
     "genre": [
-      "Terror",
-      "thriller",
-      "fin del mundo",
-      "religión",
-      "catástrofes",
-      "sobrenatural"
+      "Terror, thriller, fin del mundo, religión, catástrofes, sobrenatural"
     ],
     "episodios": [
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/10650013076179?nochat=1"
+        "url": "https://ok.ru/videoembed/10650013076179?nochat=1",
+        "resolucion": "1920x1040",
+        "ancho": 1920,
+        "alto": 1040,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "1040p (HD)"
       }
     ],
     "synopsis": "Un grupo de amigos se reúne para una boda, pero el evento pasa a un segundo plano cuando tienen que enfrentarse a una serie de eventos catastrófistas y profecías bíblicas sobre el fin del mundo. Los jóvenes tendrán que luchar por sobrevivir mientras el caos y el terror se cierne sobre ellos."
@@ -1039,7 +1511,22 @@
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/10452727565011?nochat=1"
+        "url": "https://ok.ru/videoembed/10452727565011?nochat=1",
+        "resolucion": "3840x2072",
+        "ancho": 3840,
+        "alto": 2072,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full",
+          "quad",
+          "ultra"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "2072p (QHD)"
       }
     ],
     "synopsis": "Un brote viral desata el colapso de Corea y convierte un viaje rutinario en una pesadilla cerrada a 442 kilómetros por hora. Sok-woo y su hija suben al KTX buscando refugio en Busan, pero el tren queda atrapado en una espiral de contagio, violencia y supervivencia donde cada parada empeora las cosas."
@@ -1061,7 +1548,22 @@
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/10199634938579?nochat=1"
+        "url": "https://ok.ru/videoembed/10199634938579?nochat=1",
+        "resolucion": "3840x1632",
+        "ancho": 3840,
+        "alto": 1632,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full",
+          "quad",
+          "ultra"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "1632p (QHD)"
       }
     ],
     "synopsis": "Dentro de una ciudad fortificada, un grupo de mercenarios es contratado para proteger a los vivos de la amenaza de zombis devoradores de carne."
@@ -1072,18 +1574,27 @@
     "year": 2015,
     "type": "Película",
     "genre": [
-      "Terror",
-      "metraje encontrado",
-      "found footage",
-      "zombis",
-      "posesiones",
-      "exorcismos"
+      "Terror, metraje encontrado",
+      "found footage, zombis, posesiones, exorcismos"
     ],
     "episodios": [
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/10197782432467?nochat=1"
+        "url": "https://ok.ru/videoembed/10197782432467?nochat=1",
+        "resolucion": "1920x784",
+        "ancho": 1920,
+        "alto": 784,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "784p (HD)"
       }
     ],
     "synopsis": "Dos estadounidenses de vacaciones se unen a un estudiante de antropología en un tour por Jerusalén para llegar justo cuando se desata el aterrador apocalipsis bíblico."
@@ -1098,7 +1609,20 @@
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/10192072805075?nochat=1"
+        "url": "https://ok.ru/videoembed/10192072805075?nochat=1",
+        "resolucion": "1920x1080",
+        "ancho": 1920,
+        "alto": 1080,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "1080p (Full HD)"
       }
     ],
     "synopsis": "Una pandemia mundial sin precedentes ha infectado a la mayoría de la humanidad. Esta extraña cepa vírica convierte a las personas en criaturas inteligentes y extremadamente violentas. paciente cero, patient zero, 2018, (2018), 2019, patient of a saint, película completa, castellano, 1080p 4k, 720p, esp, lat, sub, español latino, doblada, subtitulada, ver online, pelicula, (2025),"
@@ -1113,7 +1637,20 @@
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/10192023587539?nochat=1"
+        "url": "https://ok.ru/videoembed/10192023587539?nochat=1",
+        "resolucion": "1920x1080",
+        "ancho": 1920,
+        "alto": 1080,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "1080p (Full HD)"
       }
     ],
     "synopsis": "Un padre trata de salvar a su hijo durante un brote epidémico de rabia que ha sumido a Venezuela en el caos. infection, infeccion, 2019, película completa, castellano, 1080p 4k, 720p, esp, lat, sub, español latino, doblada, subtitulada, ver online, pelicula, (2019), días, después"
@@ -1133,7 +1670,20 @@
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/10089056635603?nochat=1"
+        "url": "https://ok.ru/videoembed/10089056635603?nochat=1",
+        "resolucion": "1920x1080",
+        "ancho": 1920,
+        "alto": 1080,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "1080p (Full HD)"
       }
     ],
     "synopsis": "Un virus mortal transmitido por el aire se propaga rápidamente por Bundang, una ciudad surcoreana. Mientras las autoridades intentan contener la epidemia, un bombero y una doctora luchan por salvar a sus seres queridos."
@@ -1148,7 +1698,20 @@
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/10137406868179?nochat=1"
+        "url": "https://ok.ru/videoembed/10137406868179?nochat=1",
+        "resolucion": "1920x1050",
+        "ancho": 1920,
+        "alto": 1050,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "1050p (HD)"
       }
     ],
     "synopsis": "Isla de St. Leonard, una antigua prisión reconvertida en un centro de ensayos médicos para los criminales más peligrosos del mundo. Cuando un experimento sale mal, la isla se convierte en un laberinto infectado por una enfermedad, dejando a los pocos supervivientes luchando por escapar. Patients of a Saint, Inmate Zero, 2019, película completa, castellano, esp, lat, sub, español latino, ver online, pelicula, (2019), paciente cero,"
@@ -1171,7 +1734,20 @@
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/10137460869843?nochat=1"
+        "url": "https://ok.ru/videoembed/10137460869843?nochat=1",
+        "resolucion": "1920x808",
+        "ancho": 1920,
+        "alto": 808,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "808p (HD)"
       }
     ],
     "synopsis": "Nueve años después de que una infección convirtiese a gran parte de la humanidad en zombis, Patrick, Jack y Lu, una niña de nueve años, sobreviven en la tranquilidad de un lugar remoto llamado Harmony. Sin embargo, la calma pronto se verá truncada cuando las criaturas salvajes y descerebradas vuelvan a aparecer."
@@ -1196,7 +1772,22 @@
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/10137318918867?nochat=1"
+        "url": "https://ok.ru/videoembed/10137318918867?nochat=1",
+        "resolucion": "3840x2140",
+        "ancho": 3840,
+        "alto": 2140,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full",
+          "quad",
+          "ultra"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "2140p (QHD)"
       }
     ],
     "synopsis": "Shaun es un joven que, en plena crisis personal, debe enfrentarse a una epidemia de zombies en Londres en esta comedia de terror y de culto."
@@ -1211,7 +1802,20 @@
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/10134969649875?nochat=1"
+        "url": "https://ok.ru/videoembed/10134969649875?nochat=1",
+        "resolucion": "1920x1050",
+        "ancho": 1920,
+        "alto": 1050,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "1050p (HD)"
       }
     ],
     "synopsis": "Un horrible virus se propaga rápidamente y arrasa una ciudad provocando el caos. Mientras tanto, un joven atrincherado en su apartamento y aislado del mundo digital busca desesperadamente una salida. vivo, alive, #vivo, #alive, 2020, esp, lat, sub, español latino, película completa de zombies, zombis,"
@@ -1226,7 +1830,20 @@
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/10104421681875?nochat=1"
+        "url": "https://ok.ru/videoembed/10104421681875?nochat=1",
+        "resolucion": "1920x1070",
+        "ancho": 1920,
+        "alto": 1070,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "1070p (HD)"
       }
     ],
     "synopsis": "Un grupo de sobrevivientes del Apocalipsis intentan protegerse de unos zombies y unas criaturas misteriosas. the dark hour, the cold hour, la hora fria, la hora oscura, esp, 2006, español latino, la, película de zombies completa, zombis,"
@@ -1241,7 +1858,20 @@
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/10113477315283?nochat=1"
+        "url": "https://ok.ru/videoembed/10113477315283?nochat=1",
+        "resolucion": "1920x1040",
+        "ancho": 1920,
+        "alto": 1040,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "1040p (HD)"
       }
     ],
     "synopsis": "Una oleada masiva de suicidios provocados por una fuerza mayor comienza a extenderse por las principales ciudades de EE.UU. El fin de los tiempos, 2008, el incidente, the happening, película completa, español latino, esp, lat, sub, ver online,"
@@ -1256,7 +1886,20 @@
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/10116048292563?nochat=1"
+        "url": "https://ok.ru/videoembed/10116048292563?nochat=1",
+        "resolucion": "1920x804",
+        "ancho": 1920,
+        "alto": 804,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "804p (HD)"
       }
     ],
     "synopsis": "sigue a un padre, Tom, que lleva a su hija Mira de campamento para intentar arreglar su deteriorada relación. Sin embargo, su viaje se ve interrumpido por un brote de zombies, y Tom debe luchar para proteger a su hija y sobrevivir al apocalipsis. the clearing, 2020, 1080p, 720p, 4k, película completa, español latino, residen evil apocalipsis, esp,"
@@ -1280,7 +1923,22 @@
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/10102436334291?nochat=1"
+        "url": "https://ok.ru/videoembed/10102436334291?nochat=1",
+        "resolucion": "3840x2060",
+        "ancho": 3840,
+        "alto": 2060,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full",
+          "quad",
+          "ultra"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "2060p (QHD)"
       }
     ],
     "synopsis": "Una misteriosa niebla que esconde algo peligroso que ataca a la gente se extiende sobre un pueblo. Los habitantes, aterrorizados, se esconden en un supermercados para intentar salvar sus vidas."
@@ -1295,7 +1953,20 @@
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/10104421157587?nochat=1"
+        "url": "https://ok.ru/videoembed/10104421157587?nochat=1",
+        "resolucion": "1920x808",
+        "ancho": 1920,
+        "alto": 808,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "808p (HD)"
       }
     ],
     "synopsis": "Lo que empezaba siendo un mal día, se convierte en un auténtico infierno cuando un extraño virus contagia a todos los trabajadores. Mayhem, 2017, película completa de zombies, zombi, español latino, the belko experiment, castellano, sub, esp, lat,"
@@ -1321,7 +1992,22 @@
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/10102530116307?nochat=1"
+        "url": "https://ok.ru/videoembed/10102530116307?nochat=1",
+        "resolucion": "3840x1600",
+        "ancho": 3840,
+        "alto": 1600,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full",
+          "quad",
+          "ultra"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "1600p (QHD)"
       }
     ],
     "synopsis": "Una misteriosa toxina convierte a la gente en asesinos sin escrúpulos. Cuando una ciudad empiezan a sucumbir a la plaga el ejército bloquea los accesos a la ciudad, aislando a los pocos ciudadanos no infectados y dejándolos a merced de los asesinos."
@@ -1336,7 +2022,22 @@
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/10086972263123?nochat=1"
+        "url": "https://ok.ru/videoembed/10086972263123?nochat=1",
+        "resolucion": "3840x1600",
+        "ancho": 3840,
+        "alto": 1600,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full",
+          "quad",
+          "ultra"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "1600p (QHD)"
       }
     ],
     "synopsis": "Sigue a las hermanas Bennet en la Inglaterra del siglo XIX, donde una misteriosa plaga ha resucitado a los muertos. Pride and Prejudice and Zombies, zombis, orgullo prejuicio y zombies, 2016, español latino, película completa de zombis, zombies, orgullo, prejuicio, zombies, zombis, sub, esp, lat, ver online, castellano,"
@@ -1351,7 +2052,20 @@
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/10086965578451?nochat=1"
+        "url": "https://ok.ru/videoembed/10086965578451?nochat=1",
+        "resolucion": "1920x1080",
+        "ancho": 1920,
+        "alto": 1080,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "1080p (Full HD)"
       }
     ],
     "synopsis": "Una epidemia empieza a extenderse por Japón convirtiendo a los infectados en ZQN, unos monstruos sedientos de carne humana que mantienen leves vestigios de su vida pasada. Soy Héroe, 2015, i am a hero, español latino, película completa de zombis, zombies, sub, esp, lat, ver online,"
@@ -1372,7 +2086,22 @@
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/10086849841875?nochat=1"
+        "url": "https://ok.ru/videoembed/10086849841875?nochat=1",
+        "resolucion": "3840x2160",
+        "ancho": 3840,
+        "alto": 2160,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full",
+          "quad",
+          "ultra"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "2160p (4K)"
       }
     ],
     "synopsis": "Un grupo de mercenarios que se adentran en una zona de cuarentena en Las Vegas, infestada de zombis, para realizar un atraco a un casino."
@@ -1387,7 +2116,20 @@
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/10081481460435?nochat=1"
+        "url": "https://ok.ru/videoembed/10081481460435?nochat=1",
+        "resolucion": "1920x1050",
+        "ancho": 1920,
+        "alto": 1050,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "1050p (HD)"
       }
     ],
     "synopsis": "Atrapado en la Australia rural tras una pandemia agresiva, un padre infectado busca desesperadamente un nuevo hogar para su bebé y una forma de protegerla de su propia naturaleza cambiante. Cargo, 2017, español latino, película completa de zombis, zombies, esp, sub, lat, ver online,"
@@ -1415,7 +2157,22 @@
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/10075584793299?nochat=1"
+        "url": "https://ok.ru/videoembed/10075584793299?nochat=1",
+        "resolucion": "3840x2160",
+        "ancho": 3840,
+        "alto": 2160,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full",
+          "quad",
+          "ultra"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "2160p (4K)"
       }
     ],
     "synopsis": "Es una historia paralela a la saga Kingdom donde se revelan y explica los orígenes de la planta de resurrección y el misterio detrás de la identidad de Ashin."
@@ -1430,7 +2187,21 @@
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/10072737450707?nochat=1"
+        "url": "https://ok.ru/videoembed/10072737450707?nochat=1",
+        "resolucion": "2560x1440",
+        "ancho": 2560,
+        "alto": 1440,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full",
+          "quad"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "1440p (QHD)"
       }
     ],
     "synopsis": "Una madre y su hija quedan atrapadas en un club deportivo durante el brote zombi y deben colaborar con un guardia para sobrevivir a la masacre. virus-32, 2022, virus, 32, 2k, 1080p, 720p, película completa, español latino, esp, lat, sub, ver online,"
@@ -1445,7 +2216,20 @@
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/10072636394195?nochat=1"
+        "url": "https://ok.ru/videoembed/10072636394195?nochat=1",
+        "resolucion": "1920x800",
+        "ancho": 1920,
+        "alto": 800,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "800p (HD)"
       }
     ],
     "synopsis": "Dios pierde la fe en la humanidad y envía una legión de ángeles para exterminarla. legion, legión de ángeles, legion de angeles, película completa, español latino, 1080p, 4k, esp, lat, sub, ver online, castellano,"
@@ -1463,7 +2247,20 @@
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/10059330816723?nochat=1"
+        "url": "https://ok.ru/videoembed/10059330816723?nochat=1",
+        "resolucion": "1920x1080",
+        "ancho": 1920,
+        "alto": 1080,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "1080p (Full HD)"
       }
     ],
     "synopsis": "Una policía embarazada y un hombre con ceguera parcial deben unir fuerzas para sobrevivir a un brote de muertos vivientes que ha devastado la región."
@@ -1482,7 +2279,20 @@
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/10048158370515?nochat=1"
+        "url": "https://ok.ru/videoembed/10048158370515?nochat=1",
+        "resolucion": "1920x816",
+        "ancho": 1920,
+        "alto": 816,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "816p (HD)"
       }
     ],
     "synopsis": "Un soldado muerto en Irak resucita convertido en un cadáver viviente que necesita beber sangre para evitar descomponerse. Junto a su mejor amigo, emprende una peculiar búsqueda de justicia."
@@ -1497,7 +2307,22 @@
       {
         "num": 1,
         "version": "Sub Español",
-        "url": "https://ok.ru/videoembed/10050972093139?nochat=1"
+        "url": "https://ok.ru/videoembed/10050972093139?nochat=1",
+        "resolucion": "3840x2076",
+        "ancho": 3840,
+        "alto": 2076,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full",
+          "quad",
+          "ultra"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "2076p (QHD)"
       }
     ],
     "synopsis": "Romain, un adolescente que, tras probar una nueva droga, experimenta una noche de fiesta que se convierte en una pesadilla escalofriante. Apocalipsis Zombie Paciente Z, español latino, película completa de zombis, castellano, zombies, sub, esp, lat, ver online, Mads 2024 español latino, doblada,"
@@ -1516,7 +2341,20 @@
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/10043032996563?nochat=1"
+        "url": "https://ok.ru/videoembed/10043032996563?nochat=1",
+        "resolucion": "1920x1080",
+        "ancho": 1920,
+        "alto": 1080,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "1080p (Full HD)"
       }
     ],
     "synopsis": "Una pareja y dos delincuentes quedan atrapados en una gasolinera abandonada, donde deben enfrentarse a un parásito que transforma a sus víctimas en criaturas mortales."
@@ -1539,7 +2377,22 @@
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/10042607995603?nochat=1"
+        "url": "https://ok.ru/videoembed/10042607995603?nochat=1",
+        "resolucion": "3840x1910",
+        "ancho": 3840,
+        "alto": 1910,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full",
+          "quad",
+          "ultra"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "1910p (QHD)"
       }
     ],
     "synopsis": "Una pareja joven es llevada al límite de la cordura mientras trata de reunirse en medio del caos de un brote pandémico. Las calles se convierten en violencia y depravación, a medida que los infectados se ven empujados a realizar las cosas más crueles y horribles que te puedas imaginar."
@@ -1559,7 +2412,20 @@
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/10037214120659?nochat=1"
+        "url": "https://ok.ru/videoembed/10037214120659?nochat=1",
+        "resolucion": "1920x872",
+        "ancho": 1920,
+        "alto": 872,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "872p (HD)"
       }
     ],
     "synopsis": "Adam, un joven que despierta con amnesia en una cabaña después de ser infectado por un virus desconocido."
@@ -1583,7 +2449,22 @@
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/10028706499283?nochat=1"
+        "url": "https://ok.ru/videoembed/10028706499283?nochat=1",
+        "resolucion": "3840x2088",
+        "ancho": 3840,
+        "alto": 2088,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full",
+          "quad",
+          "ultra"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "2088p (QHD)"
       }
     ],
     "synopsis": "Muestra a la población británica intentando reconstruirse tras una epidemia mortal que convirtió a muchos en infectados"
@@ -1605,7 +2486,22 @@
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/10026396551891?nochat=1"
+        "url": "https://ok.ru/videoembed/10026396551891?nochat=1",
+        "resolucion": "3840x1710",
+        "ancho": 3840,
+        "alto": 1710,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full",
+          "quad",
+          "ultra"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "1710p (QHD)"
       }
     ],
     "synopsis": "Una enfermera, un policía y otros residentes de Milwaukee sobreviven a un apocalipsis zombi mientras están atrapados en un centro comercial."
@@ -1627,7 +2523,20 @@
       {
         "num": 1,
         "version": "Sub Español",
-        "url": "https://ok.ru/videoembed/10026085452499?nochat=1"
+        "url": "https://ok.ru/videoembed/10026085452499?nochat=1",
+        "resolucion": "1920x816",
+        "ancho": 1920,
+        "alto": 816,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "816p (HD)"
       }
     ],
     "synopsis": "Una pareja que asiste al desmoronamiento de la humanidad dentro de su hogar, viendo como una pandemia convierte a las personas en Zombies."
@@ -1650,7 +2559,20 @@
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/10023639780051?nochat=1"
+        "url": "https://ok.ru/videoembed/10023639780051?nochat=1",
+        "resolucion": "1920x816",
+        "ancho": 1920,
+        "alto": 816,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "816p (HD)"
       }
     ],
     "synopsis": "Un grupo de estudiantes de secundaria extraño se encuentran atrapados en detención con sus compañeros de clase convirtiéndose en una horda de Zombies."
@@ -1671,7 +2593,20 @@
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/10023574637267?nochat=1"
+        "url": "https://ok.ru/videoembed/10023574637267?nochat=1",
+        "resolucion": "1920x816",
+        "ancho": 1920,
+        "alto": 816,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "816p (HD)"
       }
     ],
     "synopsis": "En París, cuatro policías corruptos asaltan un edificio en ruinas, donde se esconde una banda de criminales despiadados, lo que no se esperaban es que una horda de infectados acabarían con todo lo que conocen de la humanidad."
@@ -1692,7 +2627,21 @@
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/10023509691091?nochat=1"
+        "url": "https://ok.ru/videoembed/10023509691091?nochat=1",
+        "resolucion": "2560x1064",
+        "ancho": 2560,
+        "alto": 1064,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full",
+          "quad"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "1064p (HD)"
       }
     ],
     "synopsis": "Años después de que una misteriosa plaga haya convertido a la mayoría de la humanidad en seres sedientos de sangre, un superviviente encuentra a más como él."
@@ -1713,9 +2662,150 @@
       {
         "num": 1,
         "version": "Español",
-        "url": "https://ok.ru/videoembed/10023410010835?nochat=1"
+        "url": "https://ok.ru/videoembed/10023410010835?nochat=1",
+        "resolucion": "1920x1080",
+        "ancho": 1920,
+        "alto": 1080,
+        "calidades_disponibles": [
+          "mobile",
+          "lowest",
+          "low",
+          "sd",
+          "hd",
+          "full"
+        ],
+        "estado_calidad": "Verificada",
+        "quality": "1080p (Full HD)"
       }
     ],
     "synopsis": "La explosión en una planta química libera una toxina letal que transforma a los habitantes de un pequeño pueblo en caníbales infectados. El ejército pone la zona en cuarentena, dejando a los supervivientes atrapados. La historia sigue a Jim, quien intenta sobrevivir mientras evade a los infectados."
+  },
+  {
+    "title": "Metrópolis",
+    "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhhIQhKr2gHZbpoR0v8Eoeo99k8zTCzkQrvQaxrIzCW2Xbw5IHpBUlUZha49EmkFlr-UTKrzxtddWJ1BA-Gus2Xb0Wpmieuwtf10LJ3AYNeqV95CeD-X_LxqCCxabcFRFt8eiUUa4EdNnjjfQ0Uhh-sYiGOqdt0AaHaepMeklghETqzY33FL2SmIvjEsTcT/w300-h400/image.png",
+    "year": 2001,
+    "type": "Película",
+    "genre": [
+      "Animación",
+      "Ciencia ficción"
+    ],
+    "synopsis": "En una gigantesca ciudad futurista, humanos y robots conviven bajo una marcada división social. Un detective y su hijo llegan a Metrópolis para investigar a un poderoso empresario, mientras una joven robot llamada Tima se convierte en el centro de una lucha por el control de la ciudad y el destino de la humanidad.",
+    "episodios": [
+      {
+        "num": 1,
+        "version": "Lat",
+        "url": "https://ok.ru/videoembed/5187394472509?nochat=1",
+        "resolucion": "1920x890",
+        "quality": "890p"
+      }
+    ]
+  },
+  {
+    "title": "Gantz:O",
+    "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhwIh131e7A5H1eyyqNn8A3EBjTCeIO9GOr4H6dH8hBl4LUDJNeyBE0J80iHvmXeO_ddNK_7GScRpQdjA03dnwv4Wl3vTkeXyH7X8QcRtHH_VYtSsT3Fb1zmvq7dGp-ojdrxvFmq13ADtdAl9su655vZgwG2W0LHTTXBjeiUZnxOqBLWG2nTn2tulBRjgZ5/w285-h400/image.png",
+    "year": 2016,
+    "type": "Película",
+    "genre": [
+      "Animación",
+      "Acción"
+    ],
+    "synopsis": "Tras morir en un accidente, Masaru Katō despierta en una misteriosa habitación donde una esfera negra llamada Gantz le encomienda una misión: luchar contra criaturas monstruosas en Tokio. Junto a otros participantes, deberá sobrevivir a una batalla brutal que pondrá a prueba sus habilidades y su voluntad.",
+    "episodios": [
+      {
+        "num": 1,
+        "version": "Lat",
+        "url": "https://ok.ru/videoembed/14944699550269?nochat=1",
+        "resolucion": "2560x1440",
+        "quality": "1440p"
+      }
+    ]
+  },
+  {
+    "title": "Ready Player One: Comienza el juego 4K",
+    "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhVtn6P0MfETRzEeycasbUNZKSbfRsAP6xAnR4pGHZZsUc6h24bGxdP-2s8G8AAmPq2prPaSuFzBda5hZ0zj_EmBviMJ3fTzcZYicIxXBRTomuRzDpaF2fWUIwNLPWsxKjX3Xi1aLLxNyg9qH7c3sX30lz0XpzPE4Bgmgp173oO5XKT6c-kyNTJ7e1kUarP/w225-h400/image.png",
+    "year": 2018,
+    "type": "Película",
+    "genre": [
+      "Ciencia ficción",
+      "Acción",
+      "Aventura"
+    ],
+    "synopsis": "En el año 2045, Wade Watts escapa de una realidad desoladora refugiándose en OASIS, un enorme universo de realidad virtual. Cuando su creador muere, deja un desafío que promete entregar el control de OASIS a quien encuentre un misterioso huevo de Pascua. Wade deberá superar pruebas llenas de referencias a la cultura pop mientras compite contra poderosos rivales.",
+    "episodios": [
+      {
+        "num": 1,
+        "version": "Lat",
+        "url": "https://ok.ru/videoembed/14622868769341?nochat=1",
+        "resolucion": "3840x2160",
+        "quality": "2160p"
+      }
+    ]
+  },
+  {
+    "title": "Hasta tu última muerte",
+    "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwGWwQUbUcChZA_84S0Z7j8lyafdt0uJfEkJccdtNFVS_ukTon2K8x8CLPEGd64Lx_tt-SIk5NMr9RZIINkd7NJ1qGDMwuQnNniKGiQaS-6AfTjywGSUcevpqSOURumJzcne3ntQEDhH1N_wIh_p54-8Q1wy2Z3sU9fVkTp8efy2jI9hlt0uXGhMm8m38z/w267-h400/image.png",
+    "year": 2020,
+    "type": "Película",
+    "genre": [
+      "Animación",
+      "Terror",
+      "Ciencia ficción",
+      "Acción"
+    ],
+    "synopsis": "Tras sobrevivir a una masacre familiar, Miriam lucha por escapar de una pesadilla en la que fuerzas sobrenaturales manipulan la realidad. Atrapada en un conflicto entre entidades misteriosas, deberá enfrentarse a sus propios traumas en una historia de violencia, horror y supervivencia.",
+    "episodios": [
+      {
+        "num": 1,
+        "version": "Lat",
+        "url": "https://ok.ru/videoembed/5631334156861?nochat=1",
+        "resolucion": "1920x1080",
+        "quality": "1080p"
+      }
+    ]
+  },
+  {
+    "title": "Redline",
+    "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZzEzBSOL2pASPU2zAJvMeh663sGhtjMAY3Xpfh9JKBwnGIjuwdN79ExDbubQIqZ1kYU89jCmR8ZIr5xIAsBm7iaDygXCcW82KneVC3qOjYY6-t8VbG6hDm-YeiYRKTh7oxEqTOeGJxv8OMwpKl2ckn3iS43uUSj1ov_dLs51mA9qKlglbjbAKA9yj2NRt/w277-h400/image.png",
+    "year": 2009,
+    "type": "Película",
+    "genre": [
+      "Animación",
+      "Acción",
+      "Ciencia ficción",
+      "Deportes"
+    ],
+    "synopsis": "En un futuro donde las carreras ilegales son el espectáculo más emocionante de la galaxia, el audaz piloto JP logra clasificarse para Redline, la competición más peligrosa y prestigiosa del universo. A pesar de las amenazas, los sabotajes y los enormes riesgos, está decidido a competir y demostrar su talento en una carrera donde todo puede suceder.",
+    "episodios": [
+      {
+        "num": 1,
+        "version": "Lat",
+        "url": "https://ok.ru/videoembed/6171383958077?nochat=1",
+        "resolucion": "1920x1080",
+        "quality": "1080p"
+      }
+    ]
+  },
+  {
+    "title": "Kyochuu Rettou - Movie(La isla de los insectos gigantes)",
+    "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgXxw0QrRy19XhO1_BsK-h4r81JWUXrXl0VKhdkE9nwPp7Pdb690o9WG9nBI6Odj_3awThoOSVzr-AiRzzi3fupEnONKe9v__GAodmm78m2vR3IgtPzMksEIyHR-ii6LLRF2Fz_ZQ18ozQ9Vw9JbsPPgbT9swj1X7E6VQMcA7b4Ol-WvePXxIWrwBeJzguq/w282-h400/image.png",
+    "year": 2020,
+    "type": "Película",
+    "genre": [
+      "Animación",
+      "Terror",
+      "Acción",
+      "Supervivencia",
+      "Ciencia ficción"
+    ],
+    "synopsis": "Tras un accidente de avión durante un viaje escolar, Mutsumi Oribe y sus compañeros quedan atrapados en una isla aparentemente desierta. Mientras esperan ser rescatados, descubren que el lugar está habitado por enormes insectos asesinos. Gracias a sus conocimientos sobre la naturaleza, Mutsumi intentará ayudar a los supervivientes a mantenerse con vida.",
+    "episodios": [
+      {
+        "num": 1,
+        "version": "Sub",
+        "url": "https://ok.ru/videoembed/3704530537021?nochat=1",
+        "resolucion": "1920x1080",
+        "quality": "1080p"
+      }
+    ]
   }
 ]
