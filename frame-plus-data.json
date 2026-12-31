@@ -4,15 +4,7 @@
     "cover": "https://mx.web.img3.acsta.net/img/e5/fb/e5fbf86829e745e23a3788cb846746c4.jpg",
     "year": 2026,
     "type": "Película",
-    "genre": [
-      "Terror",
-      "Comedia de terror",
-      "Zombis",
-      "Monstruos",
-      "Body Horror",
-      "Videojuego",
-      "Supervivencia"
-    ],
+    "genre": ["Terror", "Comedia de terror", "Zombis", "Monstruos", "Body Horror", "Videojuego", "Supervivencia"],
     "episodios": [
       {
         "num": 1,
@@ -21,16 +13,7 @@
         "resolucion": "3840x2160",
         "ancho": 3840,
         "alto": 2160,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full",
-          "quad",
-          "ultra"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full", "quad", "ultra"],
         "estado_calidad": "Verificada",
         "quality": "2160p (4K)"
       }
@@ -42,9 +25,7 @@
     "cover": "https://i.ibb.co/JjyYZpHm/jmi9gw7o036h1.jpg",
     "year": 2026,
     "type": "Película",
-    "genre": [
-      "Ciencia ficción | Thriller | Acción | Pandemias | Apocalipsis"
-    ],
+    "genre": ["Ciencia ficción", "Thriller", "Acción", "Pandemias", "Apocalipsis"],
     "episodios": [
       {
         "num": 1,
@@ -53,16 +34,7 @@
         "resolucion": "3840x1600",
         "ancho": 3840,
         "alto": 1600,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full",
-          "quad",
-          "ultra"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full", "quad", "ultra"],
         "estado_calidad": "Verificada",
         "quality": "1600p (QHD)"
       }
@@ -74,16 +46,7 @@
     "cover": "https://biblioklept.org/wp-content/uploads/2014/07/snowpiercer-hong-kong-poster.jpg?w=739",
     "year": 2013,
     "type": "Película",
-    "genre": [
-      "Ciencia ficción",
-      "Acción",
-      "Suspenso",
-      "Catástrofe",
-      "Aventura",
-      "Fantasía",
-      "Thriller",
-      "Drama"
-    ],
+    "genre": ["Ciencia ficción", "Acción", "Suspenso", "Catástrofe", "Aventura", "Fantasía", "Thriller", "Drama"],
     "episodios": [
       {
         "num": 1,
@@ -92,16 +55,7 @@
         "resolucion": "3840x2078",
         "ancho": 3840,
         "alto": 2078,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full",
-          "quad",
-          "ultra"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full", "quad", "ultra"],
         "estado_calidad": "Verificada",
         "quality": "2078p (QHD)"
       }
@@ -113,16 +67,7 @@
     "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiXE7Iwj225qfLnm-N7LuyiKVYo5-BuCUrleZ3_usPtdxrVb8OmnnEbyITnw-1V1NON8NVQiSB2Axy1tTItUyvIdpt_7nbQ0su7VXdggWjiD5xYe7UpJ4ADFWvBb0lCclP8nZW347eWOkNl00IT8jhdqNfBVW0D_ywx3mBy2GiLicT8XEGBeNpp5Z1FWhb_/w270-h400/image.png",
     "year": 2008,
     "type": "Película",
-    "genre": [
-      "Acción",
-      "Aventuras",
-      "Ciencia ficción",
-      "Thriller",
-      "Coches",
-      "Automovilismo",
-      "Distopía",
-      "Reboot"
-    ],
+    "genre": ["Acción", "Aventuras", "Ciencia ficción", "Thriller", "Coches", "Automovilismo", "Distopía", "Reboot"],
     "episodios": [
       {
         "num": 1,
@@ -131,16 +76,7 @@
         "resolucion": "3840x1632",
         "ancho": 3840,
         "alto": 1632,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full",
-          "quad",
-          "ultra"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full", "quad", "ultra"],
         "estado_calidad": "Verificada",
         "quality": "1632p (QHD)"
       }
@@ -152,16 +88,7 @@
     "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjXE6lUtym1V0IcRVUuWsdEkb1jWHj1ccpqLQ9i-YtXKRL5dW7gx5wE8S3949Pzg_Pblw8RkwuVgAqYR9tsLq2poZJMrYx0iL8yjvi9F5xrFC1jVxitAqM_6sBwp41u7ch1KkgFRHsgEC9yrOY8OhJNTacUcVcBMSmGv2JRHx1e6BTzbEcjAYUBSVizIidB/w267-h400/image.png",
     "year": 2009,
     "type": "Película",
-    "genre": [
-      "Acción",
-      "Aventuras",
-      "Ciencia ficción",
-      "Thriller",
-      "Catástrofes",
-      "Terremotos",
-      "Volcanes",
-      "Apocalipsis"
-    ],
+    "genre": ["Acción", "Aventuras", "Ciencia ficción", "Thriller", "Catástrofes", "Terremotos", "Volcanes", "Apocalipsis"],
     "episodios": [
       {
         "num": 1,
@@ -170,16 +97,7 @@
         "resolucion": "3840x2158",
         "ancho": 3840,
         "alto": 2158,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full",
-          "quad",
-          "ultra"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full", "quad", "ultra"],
         "estado_calidad": "Verificada",
         "quality": "2158p (QHD)"
       }
@@ -191,13 +109,7 @@
     "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgEVMp1a_K3Q3pa0jjsry-Jf5wBPbPe6lgUMOe83VE16gthoWd6X9e7dagMaVYgOZiEsHclXkwpfVkHoYIh5AyaEmKals5d5kGKyaNtZH6leCxJL8psSPVaZimAiFlOXQ09qGEo7JrqKPRYl51KuRjf-rfkBgM4YuoOqJnNFfPghgJXC2j6m4iNjsRXQk5J/w300-h400/image.png",
     "year": 2026,
     "type": "Película",
-    "genre": [
-      "Ciencia ficción",
-      "Terror",
-      "Escenario único",
-      "Supervivencia",
-      "Apocalipsis"
-    ],
+    "genre": ["Ciencia ficción", "Terror", "Escenario único", "Supervivencia", "Apocalipsis"],
     "episodios": [
       {
         "num": 1,
@@ -206,16 +118,7 @@
         "resolucion": "3840x2160",
         "ancho": 3840,
         "alto": 2160,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full",
-          "quad",
-          "ultra"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full", "quad", "ultra"],
         "estado_calidad": "Verificada",
         "quality": "2160p (4K)"
       }
@@ -227,15 +130,7 @@
     "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgj4BN54tgG7e5vclIVRt4tsk8z5gZdfdqXKlGjXV7fXkY4aZ4YWtZu0XmPjMfwKI_C_0Zmf0R4Fu6fdjzVtBPisj3klFBqqkMC4s0o2RtQWTo0zO_ZPg05PJsUvsPjnT-FoEuN6HEw5FEdKEjacCDReWdquoKmAEeU0_3ftuiXfYXGHJAGhFarifDwDatO/w320-h400/image.png",
     "year": 2026,
     "type": "Película",
-    "genre": [
-      "Comedia",
-      "Ciencia ficción",
-      "Terror",
-      "Comedia de terror",
-      "Pandemias",
-      "Trabajo",
-      "empleo"
-    ],
+    "genre": ["Comedia", "Ciencia ficción", "Terror", "Comedia de terror", "Pandemias", "Trabajo", "Empleo"],
     "episodios": [
       {
         "num": 1,
@@ -244,35 +139,19 @@
         "resolucion": "3840x1602",
         "ancho": 3840,
         "alto": 1602,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full",
-          "quad",
-          "ultra"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full", "quad", "ultra"],
         "estado_calidad": "Verificada",
         "quality": "1602p (QHD)"
       }
     ],
-    "synopsis": "Cuando un hongo mutante altamente contagioso escapa de una instalación sellada, dos jóvenes empleados y un veterano agente de bioterrorismo, deben sobrevivir al turno de noche más alocado de la historia para salvar a la humanidad de la extinción, mientras el microorganismo se propaga y destruye todo a su paso."
+    "synopsis": "Cuando un hongo mutante altamente contagioso escapa de una instalación sellada, dos jóvenes empleados y un veterano agente de bioterrorismo deben sobrevivir al turno de noche más alocado de la historia para salvar a la humanidad de la extinción, mientras el microorganismo se propaga y destruye todo a su paso."
   },
   {
     "title": "El Bar",
     "cover": "https://m.media-amazon.com/images/M/MV5BYTQ5YTc3MmUtNzFlMy00N2ZlLWI2NTgtMDFhZGUyZDVhMDhlXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
     "year": 2017,
     "type": "Película",
-    "genre": [
-      "Thriller",
-      "Intriga",
-      "Comedia",
-      "Comedia negra",
-      "Escenario único",
-      "Epidemia"
-    ],
+    "genre": ["Thriller", "Intriga", "Comedia", "Comedia negra", "Escenario único", "Epidemia"],
     "episodios": [
       {
         "num": 1,
@@ -281,32 +160,19 @@
         "resolucion": "1920x800",
         "ancho": 1920,
         "alto": 800,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full"],
         "estado_calidad": "Verificada",
         "quality": "800p (HD)"
       }
     ],
-    "synopsis": "9 00 horas. Un grupo de personas absolutamente heterogéneo desayuna en un bar en el centro de Madrid. Uno de ellos tiene prisa; al salir por la puerta recibe un disparo en la cabeza. Nadie se atreve a socorrerle. Están atrapados."
+    "synopsis": "9:00 horas. Un grupo de personas absolutamente heterogéneo desayuna en un bar en el centro de Madrid. Uno de ellos tiene prisa; al salir por la puerta recibe un disparo en la cabeza. Nadie se atreve a socorrerle. Están atrapados."
   },
   {
     "title": "Battleship: Batalla Naval",
     "cover": "https://www.impawards.com/2012/posters/battleship_ver5_xlg.jpg",
     "year": 2012,
     "type": "Película",
-    "genre": [
-      "Ciencia ficción",
-      "Acción",
-      "Bélico",
-      "Aventuras marinas",
-      "Extraterrestres"
-    ],
+    "genre": ["Ciencia ficción", "Acción", "Bélico", "Aventuras marinas", "Extraterrestres"],
     "episodios": [
       {
         "num": 1,
@@ -315,16 +181,7 @@
         "resolucion": "3840x1600",
         "ancho": 3840,
         "alto": 1600,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full",
-          "quad",
-          "ultra"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full", "quad", "ultra"],
         "estado_calidad": "Verificada",
         "quality": "1600p (QHD)"
       }
@@ -336,12 +193,7 @@
     "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhQOIJjsBB7y66wKj2U9vCuEOmve-75LMEo3DFxfy1USojAUpn1KnR6Z85c3nB8WgZKiEg7dXy6TqLY6F6TyDaJJw-bCgT-Krh7ekk-a1QVBp25ScsbIbc_mJYGWg5OBwaNVhL8jFu_2vd_0Pdch1RtWr7kDQvh4bIJ8fNWWNubnVqfu-bMMQ5TlTOcU6ec/w273-h400/image.png",
     "year": 2011,
     "type": "Película",
-    "genre": [
-      "Ciencia ficción",
-      "Terror",
-      "Apocalipsis",
-      "Extraterrestres"
-    ],
+    "genre": ["Ciencia ficción", "Terror", "Apocalipsis", "Extraterrestres"],
     "episodios": [
       {
         "num": 1,
@@ -350,16 +202,7 @@
         "resolucion": "3840x1600",
         "ancho": 3840,
         "alto": 1600,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full",
-          "quad",
-          "ultra"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full", "quad", "ultra"],
         "estado_calidad": "Verificada",
         "quality": "1600p (QHD)"
       }
@@ -371,18 +214,7 @@
     "cover": "https://m.media-amazon.com/images/S/pv-target-images/78889efbd2181646ac27cb75f977248d4937027c4331d244dfbc3ff0dab8dc87.jpg",
     "year": 2004,
     "type": "Película",
-    "genre": [
-      "Ciencia ficción",
-      "Acción",
-      "Catástrofes",
-      "Fin del mundo",
-      "Supervivencia",
-      "Zonas frías",
-      "polares",
-      "Tornados",
-      "Huracanes",
-      "Cambio climático"
-    ],
+    "genre": ["Ciencia ficción", "Acción", "Catástrofes", "Fin del mundo", "Supervivencia", "Zonas frías", "Polares", "Tornados", "Huracanes", "Cambio climático"],
     "episodios": [
       {
         "num": 1,
@@ -391,16 +223,7 @@
         "resolucion": "3840x1632",
         "ancho": 3840,
         "alto": 1632,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full",
-          "quad",
-          "ultra"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full", "quad", "ultra"],
         "estado_calidad": "Verificada",
         "quality": "1632p (QHD)"
       }
@@ -412,13 +235,7 @@
     "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi52HGPzUuAAPYeTNkTZJ0-H-U8JEUuPWTDs0ooV8uBUB0sKP8G52kiKMpPnzCzLowNJmqqp1LJiYF8q1Um98EXvEI_Pb_cW0kMS2_2ASRaUBt1lnpH7uZ6FIuphfcCm6-KA3Hfjnm9xBYsEDcpN70j2zlNS-YyfWcZlyO1RkeIF0JrTZostkvVd-7PUorA/w283-h400/image.png",
     "year": 2024,
     "type": "Película",
-    "genre": [
-      "Terror",
-      "Zombis",
-      "Futuro postapocalíptico",
-      "Película de episodios",
-      "Infectados"
-    ],
+    "genre": ["Terror", "Zombis", "Futuro postapocalíptico", "Película de episodios", "Infectados"],
     "episodios": [
       {
         "num": 1,
@@ -427,14 +244,7 @@
         "resolucion": "1920x1038",
         "ancho": 1920,
         "alto": 1038,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full"],
         "estado_calidad": "Verificada",
         "quality": "1038p (HD)"
       }
@@ -446,11 +256,7 @@
     "cover": "https://images.squarespace-cdn.com/content/54ab20e3e4b0a068cecb0355/1764801783922-XX2X0TOPZ744IXA8KGWW/WeBuryTheDead-FinalArt.jpg?content-type=image%2Fjpeg&format=1500w",
     "year": 2025,
     "type": "Película",
-    "genre": [
-      "Terror",
-      "Thriller",
-      "Zombis"
-    ],
+    "genre": ["Terror", "Thriller", "Zombis"],
     "episodios": [
       {
         "num": 1,
@@ -459,33 +265,19 @@
         "resolucion": "3840x1600",
         "ancho": 3840,
         "alto": 1600,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full",
-          "quad",
-          "ultra"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full", "quad", "ultra"],
         "estado_calidad": "Verificada",
         "quality": "1600p (QHD)"
       }
     ],
-    "synopsis": "Ava, una mujer desesperada cuyo marido ha desaparecido tras un catastrófico experimento militar, se une a una \"unidad de recuperación de cadáveres\", pero su búsqueda da un giro escalofriante cuando los cadáveres que está enterrando empiezan a dar señales de vida."
+    "synopsis": "Ava, una mujer desesperada cuyo marido ha desaparecido tras un catastrófico experimento militar, se une a una 'unidad de recuperación de cadáveres', pero su búsqueda da un giro escalofriante cuando los cadáveres que está enterrando empiezan a dar señales de vida."
   },
   {
     "title": "Faces of Death",
     "cover": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/122/2026/02/26164354/Faces-of-Death-poster.jpg",
     "year": 2026,
     "type": "Película",
-    "genre": [
-      "Terror",
-      "Internet",
-      "Informática",
-      "Remake"
-    ],
+    "genre": ["Terror", "Internet", "Informática", "Remake"],
     "episodios": [
       {
         "num": 1,
@@ -494,16 +286,7 @@
         "resolucion": "3840x1744",
         "ancho": 3840,
         "alto": 1744,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full",
-          "quad",
-          "ultra"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full", "quad", "ultra"],
         "estado_calidad": "Verificada",
         "quality": "1744p (QHD)"
       }
@@ -515,15 +298,7 @@
     "cover": "https://m.media-amazon.com/images/M/MV5BZTU4NzBhY2EtYzcwZS00ZTAzLTg1MmItNmQyMGVjMDE2OTdkXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
     "year": 2020,
     "type": "Película",
-    "genre": [
-      "Comedia",
-      "Thriller",
-      "Terror",
-      "Internet",
-      "Informática",
-      "Asesinos en serie",
-      "Redes sociales"
-    ],
+    "genre": ["Comedia", "Thriller", "Terror", "Internet", "Informática", "Asesinos en serie", "Redes sociales"],
     "episodios": [
       {
         "num": 1,
@@ -532,34 +307,19 @@
         "resolucion": "3840x2160",
         "ancho": 3840,
         "alto": 2160,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full",
-          "quad",
-          "ultra"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full", "quad", "ultra"],
         "estado_calidad": "Verificada",
         "quality": "2160p (4K)"
       }
     ],
-    "synopsis": "Desesperado por conseguir nuevos \"followers\", Kurt Kunkle es el conductor de un Uber que ha ingeniado un plan nefasto para hacerse viral."
+    "synopsis": "Desesperado por conseguir nuevos 'followers', Kurt Kunkle es el conductor de un Uber que ha ingeniado un plan nefasto para hacerse viral."
   },
   {
     "title": "Black Summer - Temporada 1",
     "cover": "https://image.tmdb.org/t/p/original/jrPvJx5bts9RJXwoblV5rSkUi6p.jpg",
     "year": 2019,
-    "type": "Película",
-    "genre": [
-      "Serie de TV",
-      "Terror",
-      "Drama",
-      "Infectados",
-      "Zombis"
-    ],
+    "type": "Serie",
+    "genre": ["Serie de TV", "Terror", "Drama", "Infectados", "Zombis"],
     "episodios": [
       {
         "num": 1,
@@ -568,14 +328,7 @@
         "resolucion": "1920x1080",
         "ancho": 1920,
         "alto": 1080,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full"],
         "estado_calidad": "Verificada",
         "quality": "1080p (Full HD)"
       }
@@ -587,15 +340,7 @@
     "cover": "https://m.media-amazon.com/images/M/MV5BZjZmZjY3OTItY2NlMi00NjhiLThlZDQtY2VjOTMyZjIwMjFiXkEyXkFqcGc%40._V1_.jpg",
     "year": 1983,
     "type": "Película",
-    "genre": [
-      "Acción",
-      "Drama",
-      "Catástrofes",
-      "Holocausto nuclear",
-      "Guerra Fría",
-      "Película de culto",
-      "Telefilm"
-    ],
+    "genre": ["Acción", "Drama", "Catástrofes", "Holocausto nuclear", "Guerra Fría", "Película de culto", "Telefilm"],
     "episodios": [
       {
         "num": 1,
@@ -604,14 +349,7 @@
         "resolucion": "1920x1080",
         "ancho": 1920,
         "alto": 1080,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full"],
         "estado_calidad": "Verificada",
         "quality": "1080p (Full HD)"
       }
@@ -623,13 +361,7 @@
     "cover": "https://stulovesfilm.com/wp-content/uploads/2013/06/81b6c-city20of20the20living20dead-poster20320by20silverfox.jpg?w=1000",
     "year": 1980,
     "type": "Película",
-    "genre": [
-      "Terror",
-      "Sobrenatural",
-      "Zombis",
-      "Gore",
-      "Infectados"
-    ],
+    "genre": ["Terror", "Sobrenatural", "Zombis", "Gore", "Infectados"],
     "episodios": [
       {
         "num": 1,
@@ -638,14 +370,7 @@
         "resolucion": "1920x1040",
         "ancho": 1920,
         "alto": 1040,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full"],
         "estado_calidad": "Verificada",
         "quality": "1040p (HD)"
       }
@@ -657,18 +382,7 @@
     "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinVQkr5yx8ov8_-W4BC6BOoN4E1zcgh82xQwDfkJBft2lnSYRerfNrzmOrKmztOmqQ2ECWfHLfcTq160XKtG5zOAZzKI0kYISo79Wxvrfdy2z2duRd5sw1zCKe3a5Oh-TJeflz8bw_Pg45m4Fp-kfvGkMWedicl2N4bYtDzIqEWqJ3bIHH4jHDKoGxAni5/w285-h400/image.png",
     "year": 1998,
     "type": "Película",
-    "genre": [
-      "Ciencia ficción",
-      "Fantasía",
-      "Drama",
-      "Acción",
-      "Romance",
-      "Catástrofes",
-      "Fin del mundo",
-      "Apocalipsis",
-      "Thriller",
-      "Catástrofe"
-    ],
+    "genre": ["Ciencia ficción", "Fantasía", "Drama", "Acción", "Romance", "Catástrofes", "Fin del mundo", "Apocalipsis", "Thriller", "Catástrofe"],
     "episodios": [
       {
         "num": 1,
@@ -677,16 +391,7 @@
         "resolucion": "3840x1600",
         "ancho": 3840,
         "alto": 1600,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full",
-          "quad",
-          "ultra"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full", "quad", "ultra"],
         "estado_calidad": "Verificada",
         "quality": "1600p (QHD)"
       }
@@ -698,16 +403,7 @@
     "cover": "https://media-cache.cinematerial.com/p/500x/178us0hl/burying-the-ex-movie-poster.jpg?v=1456380564",
     "year": 2014,
     "type": "Película",
-    "genre": [
-      "Comedia",
-      "Terror",
-      "Romance",
-      "Zombis",
-      "Comedia negra",
-      "Comedia de terror",
-      "Cine independiente USA",
-      "Infectados"
-    ],
+    "genre": ["Comedia", "Terror", "Romance", "Zombis", "Comedia negra", "Comedia de terror", "Cine independiente USA", "Infectados"],
     "episodios": [
       {
         "num": 1,
@@ -716,14 +412,7 @@
         "resolucion": "1920x1080",
         "ancho": 1920,
         "alto": 1080,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full"],
         "estado_calidad": "Verificada",
         "quality": "1080p (Full HD)"
       }
@@ -735,14 +424,7 @@
     "cover": "https://m.media-amazon.com/images/M/MV5BYjBiMjFiNjQtMmFhZi00MzIyLWIzZWItNTkzNjRlZGJlMDQ1XkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
     "year": 1974,
     "type": "Película",
-    "genre": [
-      "Terror",
-      "Ciencia ficción",
-      "Zombis",
-      "Policíaco",
-      "Película de culto",
-      "Infectados"
-    ],
+    "genre": ["Terror", "Ciencia ficción", "Zombis", "Policíaco", "Película de culto", "Infectados"],
     "episodios": [
       {
         "num": 1,
@@ -751,14 +433,7 @@
         "resolucion": "1920x1036",
         "ancho": 1920,
         "alto": 1036,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full"],
         "estado_calidad": "Verificada",
         "quality": "1036p (HD)"
       }
@@ -770,17 +445,7 @@
     "cover": "https://static.wixstatic.com/media/33627d_549a69ce7a734f11a0cebf6fb54ae507~mv2.jpg/v1/fill/w_980%2Ch_980%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/33627d_549a69ce7a734f11a0cebf6fb54ae507~mv2.jpg",
     "year": 2024,
     "type": "Película",
-    "genre": [
-      "Terror",
-      "Thriller",
-      "Gore",
-      "Familia",
-      "Zombis",
-      "Infancia",
-      "Distopía",
-      "Futuro postapocalíptico",
-      "Infectados"
-    ],
+    "genre": ["Terror", "Thriller", "Gore", "Familia", "Zombis", "Infancia", "Distopía", "Futuro postapocalíptico", "Infectados"],
     "episodios": [
       {
         "num": 1,
@@ -789,14 +454,7 @@
         "resolucion": "1920x800",
         "ancho": 1920,
         "alto": 800,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full"],
         "estado_calidad": "Verificada",
         "quality": "800p (HD)"
       }
@@ -808,13 +466,7 @@
     "cover": "https://www.ecartelera.com/carteles/14300/14369/004_m.jpg",
     "year": 2018,
     "type": "Película",
-    "genre": [
-      "Terror",
-      "Drama",
-      "Zombis",
-      "Supervivencia",
-      "Psicológico"
-    ],
+    "genre": ["Terror", "Drama", "Zombis", "Supervivencia", "Psicológico"],
     "episodios": [
       {
         "num": 1,
@@ -823,14 +475,7 @@
         "resolucion": "1920x1036",
         "ancho": 1920,
         "alto": 1036,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full"],
         "estado_calidad": "Verificada",
         "quality": "1036p (HD)"
       }
@@ -842,13 +487,7 @@
     "cover": "",
     "year": 2007,
     "type": "Película",
-    "genre": [
-      "Terror",
-      "Zombis",
-      "Falso documental",
-      "Metraje encontrado (Found Footage)",
-      "Infectados"
-    ],
+    "genre": ["Terror", "Zombis", "Falso documental", "Metraje encontrado (Found Footage)", "Infectados"],
     "episodios": [
       {
         "num": 1,
@@ -857,14 +496,7 @@
         "resolucion": "1920x1080",
         "ancho": 1920,
         "alto": 1080,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full"],
         "estado_calidad": "Verificada",
         "quality": "1080p (Full HD)"
       }
@@ -876,17 +508,7 @@
     "cover": "https://m.media-amazon.com/images/M/MV5BN2QwMzZiYmUtNGZhMC00ZjA2LWI2MDYtOWEyNDA4MzYwMTBiXkEyXkFqcGdeQXVyMTQxNzMzNDI%40._V1_.jpg",
     "year": 2005,
     "type": "Película",
-    "genre": [
-      "Ciencia ficción",
-      "Acción",
-      "Aventuras",
-      "Thriller",
-      "Extraterrestres",
-      "Thriller futurista",
-      "Zombis",
-      "Videojuego",
-      "Infectados"
-    ],
+    "genre": ["Ciencia ficción", "Acción", "Aventuras", "Thriller", "Extraterrestres", "Thriller futurista", "Zombis", "Videojuego", "Infectados"],
     "episodios": [
       {
         "num": 1,
@@ -895,16 +517,7 @@
         "resolucion": "3840x1630",
         "ancho": 3840,
         "alto": 1630,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full",
-          "quad",
-          "ultra"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full", "quad", "ultra"],
         "estado_calidad": "Verificada",
         "quality": "1630p (QHD)"
       }
@@ -916,14 +529,7 @@
     "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhkk_PWKZ5IbwC4yw8WFHw7GMzRdCHKTVANTCzxh18WzrWgK4hwtkT3m3Cy1BhTJ6SRaxn0LIPSaIUeFw_m3cRa6hceS9GURFF1TRaQxaae1hZc6Iah_-ewcKlFsJaSgtIVrEzNdc2hFZ-4VfwghnwYtPeU9e3bYsqO0B7-Li7CxOv7PhJs1u8zUvD2hDRK/w275-h400/image.png",
     "year": 2026,
     "type": "Película",
-    "genre": [
-      "Ciencia ficción",
-      "Thriller",
-      "Aventuras",
-      "Aventura espacial",
-      "Amistad",
-      "Extraterrestres"
-    ],
+    "genre": ["Ciencia ficción", "Thriller", "Aventuras", "Aventura espacial", "Amistad", "Extraterrestres"],
     "episodios": [
       {
         "num": 1,
@@ -932,16 +538,7 @@
         "resolucion": "3840x2072",
         "ancho": 3840,
         "alto": 2072,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full",
-          "quad",
-          "ultra"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full", "quad", "ultra"],
         "estado_calidad": "Verificada",
         "quality": "2072p (QHD)"
       }
@@ -953,12 +550,7 @@
     "cover": "https://www.aceshowbiz.com/images/still/attraction-poster02.jpg",
     "year": 2017,
     "type": "Película",
-    "genre": [
-      "Ciencia ficción",
-      "Acción",
-      "Drama",
-      "Extraterrestres"
-    ],
+    "genre": ["Ciencia ficción", "Acción", "Drama", "Extraterrestres"],
     "episodios": [
       {
         "num": 1,
@@ -967,16 +559,7 @@
         "resolucion": "3840x1606",
         "ancho": 3840,
         "alto": 1606,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full",
-          "quad",
-          "ultra"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full", "quad", "ultra"],
         "estado_calidad": "Verificada",
         "quality": "1606p (QHD)"
       }
@@ -984,17 +567,11 @@
     "synopsis": "Un objeto no identificado de origen extraterrestre es derribado sobre el suelo de Moscú y los habitantes de la capital rusa son evacuados. Un equipo de experimentados militares entrará entonces en contacto con los alienígenas supervivientes."
   },
   {
-    "title": "Cargo",
+    "title": "Cargo (2009)",
     "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiMc_-dJfUN-V6mOPqxp0zuy6xeVd_qO8O8nEaXCUgTItccMUO7NiiOfdTqdb__MZG2w6Xp_oX1A_FcAiBrA0kFLIi93Hmq_jyzVY3ufzF77mNAniXY_VU-uo41Wk3Kv_n786__2lG1uPQ190ohimgsOvzxGj4dkeZF0Yq215yR4CACHX4mXbIiiIEt4tLf/w280-h400/image.png",
     "year": 2009,
     "type": "Película",
-    "genre": [
-      "Ciencia ficción",
-      "Thriller",
-      "Acción",
-      "Misterio",
-      "Drama"
-    ],
+    "genre": ["Ciencia ficción", "Thriller", "Acción", "Misterio", "Drama"],
     "episodios": [
       {
         "num": 1,
@@ -1003,14 +580,7 @@
         "resolucion": "1920x1080",
         "ancho": 1920,
         "alto": 1080,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full"],
         "estado_calidad": "Verificada",
         "quality": "1080p (Full HD)"
       }
@@ -1022,16 +592,7 @@
     "cover": "https://es.web.img3.acsta.net/medias/nmedia/18/89/46/60/20050105.jpg",
     "year": 2007,
     "type": "Película",
-    "genre": [
-      "Ciencia ficción",
-      "Intriga",
-      "Terror",
-      "Extraterrestres",
-      "Pandemias",
-      "Body Horror",
-      "Remake",
-      "Infectados"
-    ],
+    "genre": ["Ciencia ficción", "Intriga", "Terror", "Extraterrestres", "Pandemias", "Body Horror", "Remake", "Infectados"],
     "episodios": [
       {
         "num": 1,
@@ -1040,16 +601,7 @@
         "resolucion": "3840x2076",
         "ancho": 3840,
         "alto": 2076,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full",
-          "quad",
-          "ultra"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full", "quad", "ultra"],
         "estado_calidad": "Verificada",
         "quality": "2076p (QHD)"
       }
@@ -1061,17 +613,7 @@
     "cover": "https://www.newdvdreleasedates.com/images/posters/large/carrie-2013-08.jpg",
     "year": 2013,
     "type": "Película",
-    "genre": [
-      "Terror",
-      "Drama",
-      "Sobrenatural",
-      "Terror adolescente",
-      "Adolescencia",
-      "Colegios & Universidad",
-      "Acoso escolar",
-      "Bullying",
-      "Remake"
-    ],
+    "genre": ["Terror", "Drama", "Sobrenatural", "Terror adolescente", "Adolescencia", "Colegios & Universidad", "Acoso escolar", "Bullying", "Remake"],
     "episodios": [
       {
         "num": 1,
@@ -1080,16 +622,7 @@
         "resolucion": "3840x1628",
         "ancho": 3840,
         "alto": 1628,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full",
-          "quad",
-          "ultra"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full", "quad", "ultra"],
         "estado_calidad": "Verificada",
         "quality": "1628p (QHD)"
       }
@@ -1101,15 +634,7 @@
     "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg6idvnu0PYiGN_1zcw77OzJVdXzWL8MPjp5Bam_LmZufhfNjwDjrzfWgNLb729CMprd9atrrEbsb_5ler4nsIK3iE9KoD6PEBw98E1FZgISfDSZtSolrGoKWoAI6nXFItlb3HPMF2ge-Ocj_DzaA-OQ04a0AncCUxL3kE7V-JL-QyyLWVoHc2abCfQMbeR/w297-h400/image.png",
     "year": 1998,
     "type": "Película",
-    "genre": [
-      "Fantasía",
-      "Terror",
-      "Acción",
-      "Vampiros",
-      "Superhéroes",
-      "Cómic",
-      "Marvel Comics"
-    ],
+    "genre": ["Fantasía", "Terror", "Acción", "Vampiros", "Superhéroes", "Cómic", "Marvel Comics"],
     "episodios": [
       {
         "num": 1,
@@ -1118,30 +643,19 @@
         "resolucion": "3840x1608",
         "ancho": 3840,
         "alto": 1608,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full",
-          "quad",
-          "ultra"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full", "quad", "ultra"],
         "estado_calidad": "Verificada",
         "quality": "1608p (QHD)"
       }
     ],
-    "synopsis": "En un mundo en guerra, en el que cohabitan hombres y vampiros, el caso de Blade es extraordinario: es un vampiro que no se alimenta de sangre humana y que, además, pretende acabar con la raza de \"seres superiores\" que mordieron a su madre cuando estaba embarazada."
+    "synopsis": "En un mundo en guerra, en el que cohabitan hombres y vampiros, el caso de Blade es extraordinario: es un vampiro que no se alimenta de sangre humana y que, además, pretende acabar con la raza de 'seres superiores' que mordieron a su madre cuando estaba embarazada."
   },
   {
     "title": "La Masacre de Texas: El Inicio",
     "cover": "https://media.kg-portal.ru/movies/t/texaschainsawmassacre0/posters/texaschainsawmassacre0_1.jpg",
     "year": 2006,
     "type": "Película",
-    "genre": [
-      "Terror, thriller, gore, slasher, precuela, años 60"
-    ],
+    "genre": ["Terror", "Thriller", "Gore", "Slasher", "Precuela", "Años 60"],
     "episodios": [
       {
         "num": 1,
@@ -1150,16 +664,7 @@
         "resolucion": "3840x2160",
         "ancho": 3840,
         "alto": 2160,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full",
-          "quad",
-          "ultra"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full", "quad", "ultra"],
         "estado_calidad": "Verificada",
         "quality": "2160p (4K)"
       }
@@ -1167,52 +672,11 @@
     "synopsis": "En 1969, tras un accidente de circulación, un grupo de amigos es arrastrado por el 'sheriff' de Texas hasta la casa de la familia Hewitt para ser torturados."
   },
   {
-    "title": "We Bury the Dead",
-    "cover": "https://images.squarespace-cdn.com/content/54ab20e3e4b0a068cecb0355/1764801783922-XX2X0TOPZ744IXA8KGWW/WeBuryTheDead-FinalArt.jpg?content-type=image%2Fjpeg&format=1500w",
-    "year": 2025,
-    "type": "Película",
-    "genre": [
-      "Terror, thriller, zombis"
-    ],
-    "episodios": [
-      {
-        "num": 1,
-        "version": "Sub Español",
-        "url": "https://ok.ru/videoembed/11732821347027?nochat=1",
-        "resolucion": "1920x800",
-        "ancho": 1920,
-        "alto": 800,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
-        "estado_calidad": "Verificada",
-        "quality": "800p (HD)"
-      }
-    ],
-    "synopsis": "Ava, una mujer desesperada cuyo marido ha desaparecido tras un catastrófico experimento militar, se une a una \"unidad de recuperación de cadáveres\", pero su búsqueda da un giro escalofriante cuando los cadáveres que está enterrando empiezan a dar señales de vida."
-  },
-  {
     "title": "La Cosa del Otro Mundo",
     "cover": "https://cartelera.elpais.com/assets/uploads/2021/02/19030113/C_07126.jpg",
     "year": 2011,
     "type": "Película",
-    "genre": [
-      "ciencia ficción",
-      "Terror",
-      "Tntriga",
-      "Thriller",
-      "Precuela",
-      "Años 80",
-      "Extraterrestres",
-      "Body horror",
-      "Zonas frías",
-      "polares"
-    ],
+    "genre": ["Ciencia ficción", "Terror", "Intriga", "Thriller", "Precuela", "Años 80", "Extraterrestres", "Body Horror", "Zonas frías", "Polares"],
     "episodios": [
       {
         "num": 1,
@@ -1221,16 +685,7 @@
         "resolucion": "3840x2160",
         "ancho": 3840,
         "alto": 2160,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full",
-          "quad",
-          "ultra"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full", "quad", "ultra"],
         "estado_calidad": "Verificada",
         "quality": "2160p (4K)"
       }
@@ -1242,12 +697,7 @@
     "cover": "https://www.impawards.com/2010/posters/skyline_xlg.jpg",
     "year": 2010,
     "type": "Película",
-    "genre": [
-      "Ciencia ficción",
-      "Fantasía",
-      "Acción",
-      "Extraterrestres"
-    ],
+    "genre": ["Ciencia ficción", "Fantasía", "Acción", "Extraterrestres"],
     "episodios": [
       {
         "num": 1,
@@ -1256,16 +706,7 @@
         "resolucion": "3840x1600",
         "ancho": 3840,
         "alto": 1600,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full",
-          "quad",
-          "ultra"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full", "quad", "ultra"],
         "estado_calidad": "Verificada",
         "quality": "1600p (QHD)"
       }
@@ -1277,9 +718,7 @@
     "cover": "https://www.impawards.com/2004/posters/chronicles_of_riddick_ver2_xlg.jpg",
     "year": 2004,
     "type": "Película",
-    "genre": [
-      "Ciencia ficción, acción, extraterrestres, secuela"
-    ],
+    "genre": ["Ciencia ficción", "Acción", "Extraterrestres", "Secuela"],
     "episodios": [
       {
         "num": 1,
@@ -1288,16 +727,7 @@
         "resolucion": "3840x2160",
         "ancho": 3840,
         "alto": 2160,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full",
-          "quad",
-          "ultra"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full", "quad", "ultra"],
         "estado_calidad": "Verificada",
         "quality": "2160p (4K)"
       }
@@ -1309,9 +739,7 @@
     "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh671hxinCgJQ-ebOUH4p25Ld_trrGtmgtxIoAUfK_-Fxr0UBtBjBDXeK2YjoxKXUEFtzKPPYMhsR1wGN0NRfSB8GS8NeSvmceHaOIfGWdwG4NFCqD5QzBRUUUlU4ufJ7tG-eaQIw7aNZ_4JAJ2xzTKVOncVFvH-JeC4RtrSKNkWpCOwursIlWHIWlaLZD9/w267-h400/image.png",
     "year": 2006,
     "type": "Película",
-    "genre": [
-      "Terror, fantástico, intriga, sobrenatural, videojuego"
-    ],
+    "genre": ["Terror", "Fantástico", "Intriga", "Sobrenatural", "Videojuego"],
     "episodios": [
       {
         "num": 1,
@@ -1320,16 +748,7 @@
         "resolucion": "3840x1620",
         "ancho": 3840,
         "alto": 1620,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full",
-          "quad",
-          "ultra"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full", "quad", "ultra"],
         "estado_calidad": "Verificada",
         "quality": "1620p (QHD)"
       }
@@ -1341,10 +760,7 @@
     "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEirRJQ7AgJngQMKBXMlwm60TfweXDAFz9ZPYwyby4tJ3qRK_2yJIsp_zkwDPv9EAFHeTfsaPkokjPqhF68IokkZbyrfLjXn90jRMaCJ0wcYdB3AZyXHcnCN2YAnGaFzoiMJZDCMRHkXcShsTYFXgU2TYNWMd3EvWr_LteTW5kXkSrLSkpR9hHaB8dSpj3PH/w267-h400/image.png",
     "year": 2003,
     "type": "Película",
-    "genre": [
-      "Fantástico",
-      "terror, acción. vampiros, hombres lobo"
-    ],
+    "genre": ["Fantástico", "Terror", "Acción", "Vampiros", "Hombres lobo"],
     "episodios": [
       {
         "num": 1,
@@ -1353,16 +769,7 @@
         "resolucion": "3840x1590",
         "ancho": 3840,
         "alto": 1590,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full",
-          "quad",
-          "ultra"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full", "quad", "ultra"],
         "estado_calidad": "Verificada",
         "quality": "1590p (QHD)"
       }
@@ -1374,9 +781,7 @@
     "cover": "https://media.kg-portal.ru/movies/b/belkoexperiment/posters/belkoexperiment_10.jpg",
     "year": 2016,
     "type": "Película",
-    "genre": [
-      "Acción, terror, thriller, escenario único, sátira"
-    ],
+    "genre": ["Acción", "Terror", "Thriller", "Escenario único", "Sátira"],
     "episodios": [
       {
         "num": 1,
@@ -1385,14 +790,7 @@
         "resolucion": "1920x800",
         "ancho": 1920,
         "alto": 800,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full"],
         "estado_calidad": "Verificada",
         "quality": "800p (HD)"
       }
@@ -1404,9 +802,7 @@
     "cover": "https://pics.filmaffinity.com/The_Great_Flood-851429907-large.jpg",
     "year": 2025,
     "type": "Película",
-    "genre": [
-      "Ciencia ficción, aventuras, drama, catástrofes, supervivencia, apocalipsis"
-    ],
+    "genre": ["Ciencia ficción", "Aventuras", "Drama", "Catástrofes", "Supervivencia", "Apocalipsis"],
     "episodios": [
       {
         "num": 1,
@@ -1415,16 +811,7 @@
         "resolucion": "3840x2160",
         "ancho": 3840,
         "alto": 2160,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full",
-          "quad",
-          "ultra"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full", "quad", "ultra"],
         "estado_calidad": "Verificada",
         "quality": "2160p (4K)"
       }
@@ -1436,9 +823,7 @@
     "cover": "https://pics.filmaffinity.com/How_It_Ends-606093725-large.jpg",
     "year": 2018,
     "type": "Película",
-    "genre": [
-      "Thriller, catástrofe, ciencia ficción, apocalipsis, suspenso, acción"
-    ],
+    "genre": ["Thriller", "Catástrofe", "Ciencia ficción", "Apocalipsis", "Suspenso", "Acción"],
     "episodios": [
       {
         "num": 1,
@@ -1447,16 +832,7 @@
         "resolucion": "3840x2160",
         "ancho": 3840,
         "alto": 2160,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full",
-          "quad",
-          "ultra"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full", "quad", "ultra"],
         "estado_calidad": "Verificada",
         "quality": "2160p (4K)"
       }
@@ -1468,9 +844,7 @@
     "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgO7TESkfJ1PCHCqwj-WvDy4POVnh1_VNRykeWrzNfIpGxd8wC9GBKBy0iZ_GhZ1z0aRve2G0cFgssxK9_oJU-WVhWyGs2y4pJWd6rZ7j8ZApcA0IMCdKmVyugdX3kjOKAahlZTyV0J2iXjqYZTEjefDsjMjSBBXmPknSj2_gJjZuQOSMfNRyKEyF6PiC4j/w287-h400/image.png",
     "year": 2014,
     "type": "Película",
-    "genre": [
-      "Terror, thriller, fin del mundo, religión, catástrofes, sobrenatural"
-    ],
+    "genre": ["Terror", "Thriller", "Fin del mundo", "Religión", "Catástrofes", "Sobrenatural"],
     "episodios": [
       {
         "num": 1,
@@ -1479,14 +853,7 @@
         "resolucion": "1920x1040",
         "ancho": 1920,
         "alto": 1040,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full"],
         "estado_calidad": "Verificada",
         "quality": "1040p (HD)"
       }
@@ -1498,15 +865,7 @@
     "cover": "https://m.media-amazon.com/images/M/MV5BZTMyMjJhMDYtZTQzMC00MjcxLTkyYjQtN2RlZThlYmM3NjczXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
     "year": 2016,
     "type": "Película",
-    "genre": [
-      "Terror",
-      "Acción",
-      "thriller",
-      "Ciencia ficción",
-      "Trenes",
-      "Zombis",
-      "Infectados"
-    ],
+    "genre": ["Terror", "Acción", "Thriller", "Ciencia ficción", "Trenes", "Zombis", "Infectados"],
     "episodios": [
       {
         "num": 1,
@@ -1515,16 +874,7 @@
         "resolucion": "3840x2072",
         "ancho": 3840,
         "alto": 2072,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full",
-          "quad",
-          "ultra"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full", "quad", "ultra"],
         "estado_calidad": "Verificada",
         "quality": "2072p (QHD)"
       }
@@ -1536,14 +886,7 @@
     "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgskh4lz63YkNI_fESfUzgPK9R859dX_RRCslVlv70h6dfDYH7EVCuZ6tblXM0eLt7IeRwZClBfF0PiuquYLYglQBs6ndLIA57VQy1MuZ5VImZt_JRRs1i6mJi2QFYhErvXgbDd25OCra_FltwtLk0Zmju8mEfO8mqccnnKq3fow491Ovarf-RxhryDn1Yq/w268-h400/image.png",
     "year": 2005,
     "type": "Película",
-    "genre": [
-      "Terror",
-      "Gore",
-      "Zombis",
-      "Sátira",
-      "Infectados",
-      "Apocalipsis"
-    ],
+    "genre": ["Terror", "Gore", "Zombis", "Sátira", "Infectados", "Apocalipsis"],
     "episodios": [
       {
         "num": 1,
@@ -1552,16 +895,7 @@
         "resolucion": "3840x1632",
         "ancho": 3840,
         "alto": 1632,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full",
-          "quad",
-          "ultra"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full", "quad", "ultra"],
         "estado_calidad": "Verificada",
         "quality": "1632p (QHD)"
       }
@@ -1573,10 +907,7 @@
     "cover": "https://fr.web.img3.acsta.net/pictures/15/12/22/10/39/362565.jpg",
     "year": 2015,
     "type": "Película",
-    "genre": [
-      "Terror, metraje encontrado",
-      "found footage, zombis, posesiones, exorcismos"
-    ],
+    "genre": ["Terror", "Metraje encontrado", "Found Footage", "Zombis", "Posesiones", "Exorcismos"],
     "episodios": [
       {
         "num": 1,
@@ -1585,14 +916,7 @@
         "resolucion": "1920x784",
         "ancho": 1920,
         "alto": 784,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full"],
         "estado_calidad": "Verificada",
         "quality": "784p (HD)"
       }
@@ -1604,7 +928,7 @@
     "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg8avAwnrhhR5IiL-UX1qO2TFiZWv7o76YjmSUAovGt6XUpEEhKDauayYOWs8KdIpNCXtJR9bVcqTr-ON0ctNuXBnOh5CRRsCfOrbkUwyJ-RgSUvsYnhRq7kHTYzjtkUvhGf4ewvEs1sUp0NkAsL5X46XWOx5suwtxBS6YYpLTkbkVXY-O2819qPADETgJi/w258-h400/image.png",
     "year": 2018,
     "type": "Película",
-    "genre": [],
+    "genre": ["Terror", "Acción", "Ciencia ficción", "Pandemias", "Infectados"],
     "episodios": [
       {
         "num": 1,
@@ -1613,26 +937,19 @@
         "resolucion": "1920x1080",
         "ancho": 1920,
         "alto": 1080,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full"],
         "estado_calidad": "Verificada",
         "quality": "1080p (Full HD)"
       }
     ],
-    "synopsis": "Una pandemia mundial sin precedentes ha infectado a la mayoría de la humanidad. Esta extraña cepa vírica convierte a las personas en criaturas inteligentes y extremadamente violentas. paciente cero, patient zero, 2018, (2018), 2019, patient of a saint, película completa, castellano, 1080p 4k, 720p, esp, lat, sub, español latino, doblada, subtitulada, ver online, pelicula, (2025),"
+    "synopsis": "Una pandemia mundial sin precedentes ha infectado a la mayoría de la humanidad. Esta extraña cepa vírica convierte a las personas en criaturas inteligentes y extremadamente violentas."
   },
   {
     "title": "Infección",
     "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiQXbzqFHgpS3OJH_9UwzJPRkmceBox7R7fm2uTgZ6D6JJIjK9E594E1R8S-zot3lf8v9Y0YeIeEEMtpmlfgaxFKZdUKEAca52S8DFxYFJtupyCtnbnfC23z3JOvd_lKqh5jZtSciW9KZn8C1wbtMaigVmEnBrBmDDPsD4y4ucQ182VK-rPfIoiND2WEyQ7/w278-h400/image.png",
     "year": 2019,
     "type": "Película",
-    "genre": [],
+    "genre": ["Terror", "Drama", "Pandemias", "Infectados"],
     "episodios": [
       {
         "num": 1,
@@ -1641,31 +958,19 @@
         "resolucion": "1920x1080",
         "ancho": 1920,
         "alto": 1080,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full"],
         "estado_calidad": "Verificada",
         "quality": "1080p (Full HD)"
       }
     ],
-    "synopsis": "Un padre trata de salvar a su hijo durante un brote epidémico de rabia que ha sumido a Venezuela en el caos. infection, infeccion, 2019, película completa, castellano, 1080p 4k, 720p, esp, lat, sub, español latino, doblada, subtitulada, ver online, pelicula, (2019), días, después"
+    "synopsis": "Un padre trata de salvar a su hijo durante un brote epidémico de rabia que ha sumido a Venezuela en el caos."
   },
   {
     "title": "Virus",
     "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgcV5xYpNu1564hSmC0OoVQiUaN4ccmbA1NWLCzgekzjP7XuRfDjDNeRze_1FC7LGh5w5JQgcQcS-HoGbGRS8s37NnQWffpj4LFL1-DQ5j5GKU__e2iHn_rDXcIaVzCW3nUbNhUUDfPDsxZZMyrERUUa-9_gZeei8XDjHfFDseVgBErGBsogkBPLCGTh38y/w278-h400/image.png",
     "year": 2013,
     "type": "Película",
-    "genre": [
-      "Terror",
-      "Acción",
-      "Drama",
-      "Thriller"
-    ],
+    "genre": ["Terror", "Acción", "Drama", "Thriller"],
     "episodios": [
       {
         "num": 1,
@@ -1674,14 +979,7 @@
         "resolucion": "1920x1080",
         "ancho": 1920,
         "alto": 1080,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full"],
         "estado_calidad": "Verificada",
         "quality": "1080p (Full HD)"
       }
@@ -1693,7 +991,7 @@
     "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgTyTU9cweUzKL1GXme4Mb1sYSMA_KrHvJExbMtJXz1gGaQT4VyOBQu3qTM7PRmxby0ij5qMbMSzPgBychucZdVShWMQBvhtWsoCVcyBo_rl2H6Pvxq221BpjT6VKDU-9pnHW0VSIRlfZUxOfG3cg5gBSAHc1RzIgcqpVxs8IHH0RKxW6MVg5q42GCSNnXx/w277-h400/image.png",
     "year": 2019,
     "type": "Película",
-    "genre": [],
+    "genre": ["Terror", "Thriller", "Infectados", "Pandemias"],
     "episodios": [
       {
         "num": 1,
@@ -1702,34 +1000,19 @@
         "resolucion": "1920x1050",
         "ancho": 1920,
         "alto": 1050,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full"],
         "estado_calidad": "Verificada",
         "quality": "1050p (HD)"
       }
     ],
-    "synopsis": "Isla de St. Leonard, una antigua prisión reconvertida en un centro de ensayos médicos para los criminales más peligrosos del mundo. Cuando un experimento sale mal, la isla se convierte en un laberinto infectado por una enfermedad, dejando a los pocos supervivientes luchando por escapar. Patients of a Saint, Inmate Zero, 2019, película completa, castellano, esp, lat, sub, español latino, ver online, pelicula, (2019), paciente cero,"
+    "synopsis": "Isla de St. Leonard, una antigua prisión reconvertida en un centro de ensayos médicos para los criminales más peligrosos del mundo. Cuando un experimento sale mal, la isla se convierte en un laberinto infectado por una enfermedad, dejando a los pocos supervivientes luchando por escapar."
   },
   {
     "title": "La era de la extinción",
     "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgm4bOpcIJQeoBSSaiqIH31ZhZlBfj2xd17dhSLbveCLrTc3PrBcBhD3K_4083-eKzGRpURwq70rxklFImFhoq5EHau-V0LZrDHffwZR1Fcu1mXQYVdFXJJAxSvi6vzcegNuqbISIBIpq0rTuwYDwnAvxq7tzD1BI1jrVAUiRetINwmvz_wDBXcpxvC9bYa/w270-h400/image.png",
     "year": 2015,
     "type": "Película",
-    "genre": [
-      "Thriller",
-      "Terror",
-      "Futuro postapocalíptico",
-      "Pandemias",
-      "Zombis",
-      "Zonas frías",
-      "polares"
-    ],
+    "genre": ["Thriller", "Terror", "Futuro postapocalíptico", "Pandemias", "Zombis", "Zonas frías", "Polares"],
     "episodios": [
       {
         "num": 1,
@@ -1738,14 +1021,7 @@
         "resolucion": "1920x808",
         "ancho": 1920,
         "alto": 808,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full"],
         "estado_calidad": "Verificada",
         "quality": "808p (HD)"
       }
@@ -1757,17 +1033,7 @@
     "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgM9gu7sl6fLK4DJYEZ_biriuhUEwji8A4XVqXkIiy5MN5l2po7Gy6lD965ob724LTBdytvgGu2altNRzOI3TZSBVpiNDKOI0kZBxo1NjruNpNa8ifH8WwMKVb8kIOnab7x6ZJgZOQbX-0uqSpnPhBgwyOm3sWP3arWMtNbNaSZWclaqBCLkAA27JOIlG2j/w267-h400/image.png",
     "year": 2004,
     "type": "Película",
-    "genre": [
-      "Comedia",
-      "Acción",
-      "Drama",
-      "Zombis",
-      "Infectados",
-      "Terror",
-      "Romance",
-      "Thriller",
-      "Misterio"
-    ],
+    "genre": ["Comedia", "Acción", "Drama", "Zombis", "Infectados", "Terror", "Romance", "Thriller", "Misterio"],
     "episodios": [
       {
         "num": 1,
@@ -1776,16 +1042,7 @@
         "resolucion": "3840x2140",
         "ancho": 3840,
         "alto": 2140,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full",
-          "quad",
-          "ultra"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full", "quad", "ultra"],
         "estado_calidad": "Verificada",
         "quality": "2140p (QHD)"
       }
@@ -1797,7 +1054,7 @@
     "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgoDHSXsvNgTls8b6yf4aPxIsfA_yw6uuaOEnfk9Yvasos1mmk4UJ4TMwQjPZLXx3Yihq68_yA6cc37IsfKyBDSePXahKxHvNczW3mfL-oFWM5V8pADFl8i6rynIK3xbYHb-ca7_ZfZgub1JG4GCxtCyjr0BsxgKZ1ueGnz4mRDRGZWWDp7hV2lFhJUtxDh/w267-h400/image.png",
     "year": 2020,
     "type": "Película",
-    "genre": [],
+    "genre": ["Terror", "Zombis", "Infectados", "Supervivencia"],
     "episodios": [
       {
         "num": 1,
@@ -1806,26 +1063,19 @@
         "resolucion": "1920x1050",
         "ancho": 1920,
         "alto": 1050,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full"],
         "estado_calidad": "Verificada",
         "quality": "1050p (HD)"
       }
     ],
-    "synopsis": "Un horrible virus se propaga rápidamente y arrasa una ciudad provocando el caos. Mientras tanto, un joven atrincherado en su apartamento y aislado del mundo digital busca desesperadamente una salida. vivo, alive, #vivo, #alive, 2020, esp, lat, sub, español latino, película completa de zombies, zombis,"
+    "synopsis": "Un horrible virus se propaga rápidamente y arrasa una ciudad provocando el caos. Mientras tanto, un joven atrincherado en su apartamento y aislado del mundo digital busca desesperadamente una salida."
   },
   {
     "title": "La Hora Fría",
     "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh0RALr9RZ0bK2uqXMwW60cUC2jBoYztoClNTkUvcvK_P0HQh8awhUz9jHqwYcqyeOQXeWsvTimyZlE1YpMdfB7Nwm4IyY81ohqgb8HqsH9wJBuZTiJkD9cOrskbWdDy8gsnBRF5gVOlTohSCeBMP5BJw5z78u23kUJ51iDl0gZWwZgRzB12zVcU46B1gPt/w270-h400/image.png",
     "year": 2006,
     "type": "Película",
-    "genre": [],
+    "genre": ["Terror", "Ciencia ficción", "Zombis", "Supervivencia"],
     "episodios": [
       {
         "num": 1,
@@ -1834,26 +1084,19 @@
         "resolucion": "1920x1070",
         "ancho": 1920,
         "alto": 1070,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full"],
         "estado_calidad": "Verificada",
         "quality": "1070p (HD)"
       }
     ],
-    "synopsis": "Un grupo de sobrevivientes del Apocalipsis intentan protegerse de unos zombies y unas criaturas misteriosas. the dark hour, the cold hour, la hora fria, la hora oscura, esp, 2006, español latino, la, película de zombies completa, zombis,"
+    "synopsis": "Un grupo de sobrevivientes del Apocalipsis intentan protegerse de unos zombies y unas criaturas misteriosas."
   },
   {
     "title": "El Fin de los Tiempos",
     "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6h3D69D0bD14vSH57x0YNrdp_nW_NFXbMSIzEGTosl3z5RRPdFafrN1NWGPpcrSm_BYNZbmkKUowIMCR92IWTcfmGju04h0A7ILH_ygqh3Y9xiBWKoIVkicajMUhCZyKNioj60iAJt3F6rURnmqUBX2IgWILd0XM8cy329LQ33gGLSqhgwnup1mYqKCcs/w273-h400/image.png",
     "year": 2008,
     "type": "Película",
-    "genre": [],
+    "genre": ["Thriller", "Ciencia ficción", "Apocalipsis", "Catástrofes"],
     "episodios": [
       {
         "num": 1,
@@ -1862,26 +1105,19 @@
         "resolucion": "1920x1040",
         "ancho": 1920,
         "alto": 1040,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full"],
         "estado_calidad": "Verificada",
         "quality": "1040p (HD)"
       }
     ],
-    "synopsis": "Una oleada masiva de suicidios provocados por una fuerza mayor comienza a extenderse por las principales ciudades de EE.UU. El fin de los tiempos, 2008, el incidente, the happening, película completa, español latino, esp, lat, sub, ver online,"
+    "synopsis": "Una oleada masiva de suicidios provocados por una fuerza mayor comienza a extenderse por las principales ciudades de EE.UU."
   },
   {
     "title": "The Clearing",
     "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgY148NzGOTlyAmzy3nohdhfdrd180CgOvkP4672L7OwaHnNJWcPakBlEY34hn93ZgAvFLwx_vm9Q53iVzAXyTVpfEkaK3hA8ittGGDxsJOM0eyqxWy8is1Ik0KTAhuFeYuJ1R0A_e0eDMd4WQxBSTJ57pUre8tf4u7aDPXruRPGKmlJOrmTMuY63J2yepk/w270-h400/image.png",
     "year": 2020,
     "type": "Película",
-    "genre": [],
+    "genre": ["Terror", "Thriller", "Zombis", "Apocalipsis"],
     "episodios": [
       {
         "num": 1,
@@ -1890,35 +1126,19 @@
         "resolucion": "1920x804",
         "ancho": 1920,
         "alto": 804,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full"],
         "estado_calidad": "Verificada",
         "quality": "804p (HD)"
       }
     ],
-    "synopsis": "sigue a un padre, Tom, que lleva a su hija Mira de campamento para intentar arreglar su deteriorada relación. Sin embargo, su viaje se ve interrumpido por un brote de zombies, y Tom debe luchar para proteger a su hija y sobrevivir al apocalipsis. the clearing, 2020, 1080p, 720p, 4k, película completa, español latino, residen evil apocalipsis, esp,"
+    "synopsis": "Sigue a un padre, Tom, que lleva a su hija Mira de campamento para intentar arreglar su deteriorada relación. Sin embargo, su viaje se ve interrumpido por un brote de zombies, y Tom debe luchar para proteger a su hija y sobrevivir al apocalipsis."
   },
   {
     "title": "La niebla",
     "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJ52Xj0DnNU7YxxnvdlhkGEeECYKb60coMp6xjdWQMt5FjefUGItAYSEdbTBNLZh7-dXiEMnQX5CjwiJ1M8JQmeCM8iCre6w4YLluRi1D7ozH1FQuHC4Y5FcyUl7YoArCZ1aQa9kS7xeFVtrkbwKickgLuKHmCB52ga6Ysd65Yn1EHvnrfL9u7fN10J_98/w272-h400/image.png",
     "year": 2007,
     "type": "Película",
-    "genre": [
-      "Terror",
-      "Thriller",
-      "Sobrenatural",
-      "Monstruos",
-      "Lovecraftiano",
-      "Drama",
-      "Catástrofe",
-      "Supervivencia"
-    ],
+    "genre": ["Terror", "Thriller", "Sobrenatural", "Monstruos", "Lovecraftiano", "Drama", "Catástrofe", "Supervivencia"],
     "episodios": [
       {
         "num": 1,
@@ -1927,16 +1147,7 @@
         "resolucion": "3840x2060",
         "ancho": 3840,
         "alto": 2060,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full",
-          "quad",
-          "ultra"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full", "quad", "ultra"],
         "estado_calidad": "Verificada",
         "quality": "2060p (QHD)"
       }
@@ -1948,7 +1159,7 @@
     "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjG08wI7GlDwxjywol7genLEpR2ndZbZPRffrq0FcJIIa-4lpthVtJ3RRf2wTSC3mKzI4vbicwFu9ltlOMwDFf7sj5QBXdaWlj7yOATyU7WPxqE8oi4Mfnp09LU2S7Vbp-dPf_JrtytNJ0-NIB6LUMgTT5ZKggyH8LMhBF6NCdP_wD0zUnAXGXTuPFBcxIp/w318-h400/image.png",
     "year": 2017,
     "type": "Película",
-    "genre": [],
+    "genre": ["Acción", "Terror", "Comedia negra", "Thriller"],
     "episodios": [
       {
         "num": 1,
@@ -1957,37 +1168,19 @@
         "resolucion": "1920x808",
         "ancho": 1920,
         "alto": 808,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full"],
         "estado_calidad": "Verificada",
         "quality": "808p (HD)"
       }
     ],
-    "synopsis": "Lo que empezaba siendo un mal día, se convierte en un auténtico infierno cuando un extraño virus contagia a todos los trabajadores. Mayhem, 2017, película completa de zombies, zombi, español latino, the belko experiment, castellano, sub, esp, lat,"
+    "synopsis": "Lo que empezaba siendo un mal día, se convierte en un auténtico infierno cuando un extraño virus contagia a todos los trabajadores."
   },
   {
     "title": "El Día del Apocalipsis",
     "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgHAQO3KluPZjoF52_1gmnaHsMdTAhi2Rm-urBAvvx-U_Pjs1Gy5usTXshh7fiAb-wU7O4DhEx53lR_i4t-shrH7OANl9KJChQAB6HtLanm0KyfGpzbW1fvrW1D4kNYdRU2n7utXJp9FYjXDpRabvzg7RYPufvDA_5tZfue0vW5R6IYCbd4J3tEyI_mi6jR/w270-h400/image.png",
     "year": 2010,
     "type": "Película",
-    "genre": [
-      "Terror",
-      "Ciencia ficción",
-      "Thriller",
-      "Zombis",
-      "Infectados",
-      "Pandemias",
-      "Gore",
-      "Remake",
-      "Vida rural",
-      "Acción"
-    ],
+    "genre": ["Terror", "Ciencia ficción", "Thriller", "Zombis", "Infectados", "Pandemias", "Gore", "Remake", "Vida rural", "Acción"],
     "episodios": [
       {
         "num": 1,
@@ -1996,16 +1189,7 @@
         "resolucion": "3840x1600",
         "ancho": 3840,
         "alto": 1600,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full",
-          "quad",
-          "ultra"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full", "quad", "ultra"],
         "estado_calidad": "Verificada",
         "quality": "1600p (QHD)"
       }
@@ -2017,7 +1201,7 @@
     "cover": "https://www.impawards.com/2016/posters/pride_and_prejudice_and_zombies_xlg.jpg",
     "year": 2016,
     "type": "Película",
-    "genre": [],
+    "genre": ["Terror", "Romance", "Acción", "Zombis", "Comedia"],
     "episodios": [
       {
         "num": 1,
@@ -2026,28 +1210,19 @@
         "resolucion": "3840x1600",
         "ancho": 3840,
         "alto": 1600,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full",
-          "quad",
-          "ultra"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full", "quad", "ultra"],
         "estado_calidad": "Verificada",
         "quality": "1600p (QHD)"
       }
     ],
-    "synopsis": "Sigue a las hermanas Bennet en la Inglaterra del siglo XIX, donde una misteriosa plaga ha resucitado a los muertos. Pride and Prejudice and Zombies, zombis, orgullo prejuicio y zombies, 2016, español latino, película completa de zombis, zombies, orgullo, prejuicio, zombies, zombis, sub, esp, lat, ver online, castellano,"
+    "synopsis": "Sigue a las hermanas Bennet en la Inglaterra del siglo XIX, donde una misteriosa plaga ha resucitado a los muertos."
   },
   {
     "title": "I Am a Hero",
     "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgoMtY6G6iTZyION4kx9NvodOia2wpFxmFuk4ZA0x56b18fYoQkaI_16Ohv08Iu6jDr-xFaqBn8GSAePMzAmmjVFIZO7f1lrTFquYc2uuPzvA5QoVIgKG03_jvsvlvt43nine_mF4fqNbmISMN8iogm9bcLexcBhI2jJ6QcixG_I5YspIyoTabY7rtrA09F/w278-h400/image.png",
     "year": 2015,
     "type": "Película",
-    "genre": [],
+    "genre": ["Terror", "Acción", "Zombis", "Infectados"],
     "episodios": [
       {
         "num": 1,
@@ -2056,32 +1231,19 @@
         "resolucion": "1920x1080",
         "ancho": 1920,
         "alto": 1080,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full"],
         "estado_calidad": "Verificada",
         "quality": "1080p (Full HD)"
       }
     ],
-    "synopsis": "Una epidemia empieza a extenderse por Japón convirtiendo a los infectados en ZQN, unos monstruos sedientos de carne humana que mantienen leves vestigios de su vida pasada. Soy Héroe, 2015, i am a hero, español latino, película completa de zombis, zombies, sub, esp, lat, ver online,"
+    "synopsis": "Una epidemia empieza a extenderse por Japón convirtiendo a los infectados en ZQN, unos monstruos sedientos de carne humana que mantienen leves vestigios de su vida pasada."
   },
   {
     "title": "El Ejército de los Muertos",
     "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhw_oLN_N55crHIbkVXX5XTSQHhVxfJWaCaSFYrUcuQUts35_UV1Nom_Fqz8rRLB6Sxa2BLLmngJLjgb_EgCWLy2JRL-8z7Ar90veZ5EUOs4Q-iik-We74xzELRhuOBABoXwJUZ-uSHiyt9GNsVpIRbhqkULK6Vph8fd0KIDUp6Wh9Uc6GtoISAvtMcIqIK/w270-h400/image.png",
     "year": 2021,
     "type": "Película",
-    "genre": [
-      "Acción",
-      "Ciencia ficción",
-      "Robos & Atracos",
-      "Zombis",
-      "Infectados"
-    ],
+    "genre": ["Acción", "Ciencia ficción", "Robos & Atracos", "Zombis", "Infectados"],
     "episodios": [
       {
         "num": 1,
@@ -2090,16 +1252,7 @@
         "resolucion": "3840x2160",
         "ancho": 3840,
         "alto": 2160,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full",
-          "quad",
-          "ultra"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full", "quad", "ultra"],
         "estado_calidad": "Verificada",
         "quality": "2160p (4K)"
       }
@@ -2107,11 +1260,11 @@
     "synopsis": "Un grupo de mercenarios que se adentran en una zona de cuarentena en Las Vegas, infestada de zombis, para realizar un atraco a un casino."
   },
   {
-    "title": "Cargo",
+    "title": "Cargo (2017)",
     "cover": "https://image.tmdb.org/t/p/original/nTJCzum4U5irJXI5Kw97GkOZsrW.jpg",
     "year": 2017,
     "type": "Película",
-    "genre": [],
+    "genre": ["Terror", "Thriller", "Drama", "Zombis", "Pandemias"],
     "episodios": [
       {
         "num": 1,
@@ -2120,39 +1273,19 @@
         "resolucion": "1920x1050",
         "ancho": 1920,
         "alto": 1050,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full"],
         "estado_calidad": "Verificada",
         "quality": "1050p (HD)"
       }
     ],
-    "synopsis": "Atrapado en la Australia rural tras una pandemia agresiva, un padre infectado busca desesperadamente un nuevo hogar para su bebé y una forma de protegerla de su propia naturaleza cambiante. Cargo, 2017, español latino, película completa de zombis, zombies, esp, sub, lat, ver online,"
+    "synopsis": "Atrapado en la Australia rural tras una pandemia agresiva, un padre infectado busca desesperadamente un nuevo hogar para su bebé y una forma de protegerla de su propia naturaleza cambiante."
   },
   {
     "title": "Kingdom: Ashin del Norte",
     "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgGpnTKDYmpmoc-sTUSeHB07TIxH5NhiCH6f2ke6kqjJ4N0B5TnR6pEgoLdkG6aKeOWxDzneo4bFyHCURkgLQ7G60rl_awBnYIbEbPsvg67qmPUM6EtYViNzpbWhchkqQoU4IlH1l1xN_G2t6gs_mDQCxi0Jz_bFA0zVtdKuSkWR5r_m7r2tsByqI7EvMX-/w270-h400/image.png",
     "year": 2021,
     "type": "Película",
-    "genre": [
-      "Terror",
-      "Fantasía",
-      "Thriller",
-      "Acción",
-      "Drama",
-      "Zombis",
-      "Infectados",
-      "Pandemias",
-      "Venganza",
-      "Siglo XVII",
-      "Cómic",
-      "Precuela"
-    ],
+    "genre": ["Terror", "Fantasía", "Thriller", "Acción", "Drama", "Zombis", "Infectados", "Pandemias", "Venganza", "Siglo XVII", "Cómic", "Precuela"],
     "episodios": [
       {
         "num": 1,
@@ -2161,16 +1294,7 @@
         "resolucion": "3840x2160",
         "ancho": 3840,
         "alto": 2160,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full",
-          "quad",
-          "ultra"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full", "quad", "ultra"],
         "estado_calidad": "Verificada",
         "quality": "2160p (4K)"
       }
@@ -2182,7 +1306,7 @@
     "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjycDq1ClNd4FRCIqCp5U7hkDXs1O6dBxFWrHnaODSlPHU5bt7p12BBqCqRRYWuL-FX0Mybu8gs-R92KvSb2gEn265ZZ7yL_1xFjEoOcolk0mUgCMNO8X5ZdEOstQU7dxfjxKjVaSn9rv16OUGYIdLszyhbkAj_V5Knj2qABtKMIQtct0FEzirLSOBlpP9Y/w280-h400/image.png",
     "year": 2022,
     "type": "Película",
-    "genre": [],
+    "genre": ["Terror", "Zombis", "Infectados"],
     "episodios": [
       {
         "num": 1,
@@ -2191,27 +1315,19 @@
         "resolucion": "2560x1440",
         "ancho": 2560,
         "alto": 1440,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full",
-          "quad"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full", "quad"],
         "estado_calidad": "Verificada",
         "quality": "1440p (QHD)"
       }
     ],
-    "synopsis": "Una madre y su hija quedan atrapadas en un club deportivo durante el brote zombi y deben colaborar con un guardia para sobrevivir a la masacre. virus-32, 2022, virus, 32, 2k, 1080p, 720p, película completa, español latino, esp, lat, sub, ver online,"
+    "synopsis": "Una madre y su hija quedan atrapadas en un club deportivo durante el brote zombi y deben colaborar con un guardia para sobrevivir a la masacre."
   },
   {
     "title": "Legión de Ángeles",
     "cover": "https://www.impawards.com/2010/posters/legion_xlg.jpg",
     "year": 2010,
     "type": "Película",
-    "genre": [],
+    "genre": ["Acción", "Fantasía", "Terror", "Sobrenatural"],
     "episodios": [
       {
         "num": 1,
@@ -2220,29 +1336,19 @@
         "resolucion": "1920x800",
         "ancho": 1920,
         "alto": 800,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full"],
         "estado_calidad": "Verificada",
         "quality": "800p (HD)"
       }
     ],
-    "synopsis": "Dios pierde la fe en la humanidad y envía una legión de ángeles para exterminarla. legion, legión de ángeles, legion de angeles, película completa, español latino, 1080p, 4k, esp, lat, sub, ver online, castellano,"
+    "synopsis": "Dios pierde la fe en la humanidad y envía una legión de ángeles para exterminarla."
   },
   {
     "title": "Deadsight",
     "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjuM665wuuZjoQr3G593qhVdNcZPebXxOul_BjQNv6-0BYYsWXzVdj_5kv1-AzFMuE7HEPvfD6mla76rXTRixKOak5DnhAickuIsEoVMusXrCsuTycb5AtShNdbUcqnLjqdkJNUb6TzLO4ocKjZcugcen63aZn9H7naSdn_L7eAAq5pJYwkaYdtxtSQq-Ir/w278-h400/image.png",
     "year": 2018,
     "type": "Película",
-    "genre": [
-      "Terror",
-      "Thriller"
-    ],
+    "genre": ["Terror", "Thriller", "Zombis"],
     "episodios": [
       {
         "num": 1,
@@ -2251,14 +1357,7 @@
         "resolucion": "1920x1080",
         "ancho": 1920,
         "alto": 1080,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full"],
         "estado_calidad": "Verificada",
         "quality": "1080p (Full HD)"
       }
@@ -2270,11 +1369,7 @@
     "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjn6I8Z_2TQjOP1mhhuWgzUtb64iLSkq2bFRa8YztN2AydTqoRpbpe9QXL3I2yombqSvyyTikIvdr56DgYYUzib7SXcoFXd4k9F7BtQe7mUprxEjhbQV2cUeY6vTynEbDjZy24uSz1arw5o5W0h305Rm5H6xobTGbXkbq4ieM5pcxFiI5vbnwyDdASr0Pgr/w270-h400/image.png",
     "year": 2009,
     "type": "Película",
-    "genre": [
-      "Terror",
-      "Comedia",
-      "Fantasía"
-    ],
+    "genre": ["Terror", "Comedia", "Fantasía"],
     "episodios": [
       {
         "num": 1,
@@ -2283,14 +1378,7 @@
         "resolucion": "1920x816",
         "ancho": 1920,
         "alto": 816,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full"],
         "estado_calidad": "Verificada",
         "quality": "816p (HD)"
       }
@@ -2302,7 +1390,7 @@
     "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiqhFBLa2Dz7HJXbnqwDEXo4WU5COsN7Kpwja9suiB7-CSohEkDkDKufSJaakxYmrrExry4zHv9ElyChmzi38dRrEhP81oaQKcf5lJMhd79f5E8680ymiJdgmViF8Jqlyozoqun4pF_QydYjRhTHRp4qe81x2E12VmaumVW9vWIB8RAE6xvTXSyRHD6IQWh/w267-h400/image.png",
     "year": 2024,
     "type": "Película",
-    "genre": [],
+    "genre": ["Terror", "Thriller", "Zombis", "Infectados"],
     "episodios": [
       {
         "num": 1,
@@ -2311,32 +1399,19 @@
         "resolucion": "3840x2076",
         "ancho": 3840,
         "alto": 2076,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full",
-          "quad",
-          "ultra"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full", "quad", "ultra"],
         "estado_calidad": "Verificada",
         "quality": "2076p (QHD)"
       }
     ],
-    "synopsis": "Romain, un adolescente que, tras probar una nueva droga, experimenta una noche de fiesta que se convierte en una pesadilla escalofriante. Apocalipsis Zombie Paciente Z, español latino, película completa de zombis, castellano, zombies, sub, esp, lat, ver online, Mads 2024 español latino, doblada,"
+    "synopsis": "Romain, un adolescente que, tras probar una nueva droga, experimenta una noche de fiesta que se convierte en una pesadilla escalofriante."
   },
   {
     "title": "Splinter",
     "cover": "https://m.media-amazon.com/images/M/MV5BMTY1NzYzNTU5Nl5BMl5BanBnXkFtZTcwODc2ODQ5MQ%40%40._V1_FMjpg_UX1000_.jpg",
     "year": 2008,
     "type": "Película",
-    "genre": [
-      "Terror",
-      "Ciencia ficción",
-      "Thriller"
-    ],
+    "genre": ["Terror", "Ciencia ficción", "Thriller"],
     "episodios": [
       {
         "num": 1,
@@ -2345,14 +1420,7 @@
         "resolucion": "1920x1080",
         "ancho": 1920,
         "alto": 1080,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full"],
         "estado_calidad": "Verificada",
         "quality": "1080p (Full HD)"
       }
@@ -2364,15 +1432,7 @@
     "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhIaHQGATZgTqXb4dd4b1mc9NxWKDS6hST8H7P3uJpJzseBd_I6Xv_vqO1Tuy-1XmGnPCylojhzfRpQ-KEoyNu0EDhDPTjzNLD1rPuPWzbSLOGbeSYbBl8tn_8dTASbd-A8Ug08_TrWbsFWQFe3TMdHFF5FUGwmloXLUeu_9-_MyeCUB7BpTdnZrcK6cHy0/w267-h400/image.png",
     "year": 2021,
     "type": "Película",
-    "genre": [
-      "Terror",
-      "Acción",
-      "Gore",
-      "Body Horror",
-      "Pandemias",
-      "Epidemias",
-      "Zombis"
-    ],
+    "genre": ["Terror", "Acción", "Gore", "Body Horror", "Pandemias", "Epidemias", "Zombis"],
     "episodios": [
       {
         "num": 1,
@@ -2381,1716 +1441,11 @@
         "resolucion": "3840x1910",
         "ancho": 3840,
         "alto": 1910,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full",
-          "quad",
-          "ultra"
-        ],
+        "calidades_disponibles": ["mobile", "lowest", "low", "sd", "hd", "full", "quad", "ultra"],
         "estado_calidad": "Verificada",
         "quality": "1910p (QHD)"
       }
     ],
-    "synopsis": "Una pareja joven es llevada al límite de la cordura mientras trata de reunirse en medio del caos de un brote pandémico. Las calles se convierten en violencia y depravación, a medida que los infectados se ven empujados a realizar las cosas más crueles y horribles que te puedas imaginar."
-  },
-  {
-    "title": "The Hive",
-    "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg6RTZ1nHhregHwjTu28phz3N8fd30JZ-f2uSEkgtbTdf7wevVk2fvjooICZKNhPC9xZ9pVLRbUYzs-BxB2NpAd-ZXiDVGacnsCKLA_ipIat-DAUvHZ-5k5Jyeso5l-W28VJkzBiPC4hq88BMI8kCkpSv5j7A9yS4KU5AYu4lmvXOQi0EEIgakylP55arGu/w270-h400/image.png",
-    "year": 2014,
-    "type": "Película",
-    "genre": [
-      "Terror",
-      "Ciencia ficción",
-      "Thriller",
-      "Infectados"
-    ],
-    "episodios": [
-      {
-        "num": 1,
-        "version": "Español",
-        "url": "https://ok.ru/videoembed/10037214120659?nochat=1",
-        "resolucion": "1920x872",
-        "ancho": 1920,
-        "alto": 872,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
-        "estado_calidad": "Verificada",
-        "quality": "872p (HD)"
-      }
-    ],
-    "synopsis": "Adam, un joven que despierta con amnesia en una cabaña después de ser infectado por un virus desconocido."
-  },
-  {
-    "title": "28 Semanas Después",
-    "cover": "https://m.media-amazon.com/images/M/MV5BODZhY2E1ZmEtMWUzNC00NDdiLTlkMTktMDU1NTM5Y2ZiZGE0XkEyXkFqcGc%40._V1_.jpg",
-    "year": 2007,
-    "type": "Película",
-    "genre": [
-      "Terror",
-      "Ciencia ficción",
-      "Thriller",
-      "Zombis",
-      "Infectados",
-      "Gore",
-      "Pandemias",
-      "Secuela"
-    ],
-    "episodios": [
-      {
-        "num": 1,
-        "version": "Español",
-        "url": "https://ok.ru/videoembed/10028706499283?nochat=1",
-        "resolucion": "3840x2088",
-        "ancho": 3840,
-        "alto": 2088,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full",
-          "quad",
-          "ultra"
-        ],
-        "estado_calidad": "Verificada",
-        "quality": "2088p (QHD)"
-      }
-    ],
-    "synopsis": "Muestra a la población británica intentando reconstruirse tras una epidemia mortal que convirtió a muchos en infectados"
-  },
-  {
-    "title": "El Amanecer de los Muertos",
-    "cover": "https://m.media-amazon.com/images/M/MV5BN2M2ZmU2OGQtNmU5Yi00MTIyLTgwNWMtYjljMzZlYTdiNjBhXkEyXkFqcGdeQXVyNTAyODkwOQ%40%40._V1_FMjpg_UX1000_.jpg",
-    "year": 2004,
-    "type": "Película",
-    "genre": [
-      "Terror",
-      "Ciencia ficción",
-      "Gore",
-      "Zombis",
-      "Remake",
-      "Infectados"
-    ],
-    "episodios": [
-      {
-        "num": 1,
-        "version": "Español",
-        "url": "https://ok.ru/videoembed/10026396551891?nochat=1",
-        "resolucion": "3840x1710",
-        "ancho": 3840,
-        "alto": 1710,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full",
-          "quad",
-          "ultra"
-        ],
-        "estado_calidad": "Verificada",
-        "quality": "1710p (QHD)"
-      }
-    ],
-    "synopsis": "Una enfermera, un policía y otros residentes de Milwaukee sobreviven a un apocalipsis zombi mientras están atrapados en un centro comercial."
-  },
-  {
-    "title": "Zoo",
-    "cover": "https://images.fandango.com/ImageRenderer/820/0/redesign/static/img/default_poster.png/0/images/masterrepository/fandango/211520/Zoo2018.jpg",
-    "year": 2018,
-    "type": "Película",
-    "genre": [
-      "Comedia",
-      "Drama",
-      "Terror",
-      "Romance",
-      "Infectados",
-      "Zombis"
-    ],
-    "episodios": [
-      {
-        "num": 1,
-        "version": "Sub Español",
-        "url": "https://ok.ru/videoembed/10026085452499?nochat=1",
-        "resolucion": "1920x816",
-        "ancho": 1920,
-        "alto": 816,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
-        "estado_calidad": "Verificada",
-        "quality": "816p (HD)"
-      }
-    ],
-    "synopsis": "Una pareja que asiste al desmoronamiento de la humanidad dentro de su hogar, viendo como una pandemia convierte a las personas en Zombies."
-  },
-  {
-    "title": "Escuela de Zombies",
-    "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGoIWTZni9gCn4yQAugt59p-TB_9xnUJkiSG_KqFAquMdsN7du6_kCG4cFmKfT8LLUz8Wcj20fJLfivliKNRaJT-Z1283JwSjRjfiaItngqgisiNt7CoySHSd7DhM3NBasLljzHF53ElUyVC_DNttbqXmUpJWh7mOoU8Oho_nroSCtHpWjVeAujYyn8xPv/w282-h400/image.png",
-    "year": 2012,
-    "type": "Película",
-    "genre": [
-      "Terror",
-      "Comedia",
-      "Comedia de terror",
-      "Zombis",
-      "Colegios & Universidad",
-      "Serie B",
-      "Infectados"
-    ],
-    "episodios": [
-      {
-        "num": 1,
-        "version": "Español",
-        "url": "https://ok.ru/videoembed/10023639780051?nochat=1",
-        "resolucion": "1920x816",
-        "ancho": 1920,
-        "alto": 816,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
-        "estado_calidad": "Verificada",
-        "quality": "816p (HD)"
-      }
-    ],
-    "synopsis": "Un grupo de estudiantes de secundaria extraño se encuentran atrapados en detención con sus compañeros de clase convirtiéndose en una horda de Zombies."
-  },
-  {
-    "title": "La Horda",
-    "cover": "https://tv-programme.com/photos/streaming-la-horde-1-10152-1200.webp",
-    "year": 2009,
-    "type": "Película",
-    "genre": [
-      "Terror",
-      "Thriller",
-      "Acción",
-      "Zombis",
-      "Infectados"
-    ],
-    "episodios": [
-      {
-        "num": 1,
-        "version": "Español",
-        "url": "https://ok.ru/videoembed/10023574637267?nochat=1",
-        "resolucion": "1920x816",
-        "ancho": 1920,
-        "alto": 816,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
-        "estado_calidad": "Verificada",
-        "quality": "816p (HD)"
-      }
-    ],
-    "synopsis": "En París, cuatro policías corruptos asaltan un edificio en ruinas, donde se esconde una banda de criminales despiadados, lo que no se esperaban es que una horda de infectados acabarían con todo lo que conocen de la humanidad."
-  },
-  {
-    "title": "Daylight's End",
-    "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjd2Z6UG1HGpS0yBT0lGZ01xnDTiQiSOkri07u2LmGY1R48qQAXlIfhLvQC0TmXR5j665aMDbrBn4oLvx-WJRCGU5n3akHvAe7TqVLgC2vJfKeRpDX7_Jb1RobT3PgdX3wuRXsNu-WkkodXoudCrU_nomNyCPuOkXxLNQmkY7NoOK2f9CJB-bd95k7aSEHA/w285-h400/image.png",
-    "year": 2016,
-    "type": "Película",
-    "genre": [
-      "Acción",
-      "Terror",
-      "Ciencia ficción",
-      "Infectados",
-      "Zombis"
-    ],
-    "episodios": [
-      {
-        "num": 1,
-        "version": "Español",
-        "url": "https://ok.ru/videoembed/10023509691091?nochat=1",
-        "resolucion": "2560x1064",
-        "ancho": 2560,
-        "alto": 1064,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full",
-          "quad"
-        ],
-        "estado_calidad": "Verificada",
-        "quality": "1064p (HD)"
-      }
-    ],
-    "synopsis": "Años después de que una misteriosa plaga haya convertido a la mayoría de la humanidad en seres sedientos de sangre, un superviviente encuentra a más como él."
-  },
-  {
-    "title": "Estado de Emergencia",
-    "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg09uyChjFJUEGQ_pvl5Q913C0yLFeaauHHlC1NtgemudBY8z1Uy9XmDYsLL7nSyBegmZMqrC803OZbWyN_Pnr4t2RN4Zkr9JrIwjFHtGbneJOaoTH8DUoQ8jChuKNBs5tz21hnE0rp79n_Vp7DjL3Z8FrK0bo9J1wQSEyYNbYY4Z7zJpa3XIw12pVj_Y9f/w277-h400/image.png",
-    "year": 2010,
-    "type": "Película",
-    "genre": [
-      "Terror",
-      "Zombis",
-      "Suspenso",
-      "Infectados",
-      "Thriller"
-    ],
-    "episodios": [
-      {
-        "num": 1,
-        "version": "Español",
-        "url": "https://ok.ru/videoembed/10023410010835?nochat=1",
-        "resolucion": "1920x1080",
-        "ancho": 1920,
-        "alto": 1080,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
-        "estado_calidad": "Verificada",
-        "quality": "1080p (Full HD)"
-      }
-    ],
-    "synopsis": "La explosión en una planta química libera una toxina letal que transforma a los habitantes de un pequeño pueblo en caníbales infectados. El ejército pone la zona en cuarentena, dejando a los supervivientes atrapados. La historia sigue a Jim, quien intenta sobrevivir mientras evade a los infectados."
-  },
-  {
-    "title": "Metrópolis",
-    "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhhIQhKr2gHZbpoR0v8Eoeo99k8zTCzkQrvQaxrIzCW2Xbw5IHpBUlUZha49EmkFlr-UTKrzxtddWJ1BA-Gus2Xb0Wpmieuwtf10LJ3AYNeqV95CeD-X_LxqCCxabcFRFt8eiUUa4EdNnjjfQ0Uhh-sYiGOqdt0AaHaepMeklghETqzY33FL2SmIvjEsTcT/w300-h400/image.png",
-    "year": 2001,
-    "type": "Película",
-    "genre": [
-      "Animación",
-      "Ciencia ficción"
-    ],
-    "synopsis": "En una gigantesca ciudad futurista, humanos y robots conviven bajo una marcada división social. Un detective y su hijo llegan a Metrópolis para investigar a un poderoso empresario, mientras una joven robot llamada Tima se convierte en el centro de una lucha por el control de la ciudad y el destino de la humanidad.",
-    "episodios": [
-      {
-        "num": 1,
-        "version": "Lat",
-        "url": "https://ok.ru/videoembed/5187394472509?nochat=1",
-        "resolucion": "1920x890",
-        "quality": "890p"
-      }
-    ]
-  },
-  {
-    "title": "Gantz:O",
-    "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhwIh131e7A5H1eyyqNn8A3EBjTCeIO9GOr4H6dH8hBl4LUDJNeyBE0J80iHvmXeO_ddNK_7GScRpQdjA03dnwv4Wl3vTkeXyH7X8QcRtHH_VYtSsT3Fb1zmvq7dGp-ojdrxvFmq13ADtdAl9su655vZgwG2W0LHTTXBjeiUZnxOqBLWG2nTn2tulBRjgZ5/w285-h400/image.png",
-    "year": 2016,
-    "type": "Película",
-    "genre": [
-      "Animación",
-      "Acción"
-    ],
-    "synopsis": "Tras morir en un accidente, Masaru Katō despierta en una misteriosa habitación donde una esfera negra llamada Gantz le encomienda una misión: luchar contra criaturas monstruosas en Tokio. Junto a otros participantes, deberá sobrevivir a una batalla brutal que pondrá a prueba sus habilidades y su voluntad.",
-    "episodios": [
-      {
-        "num": 1,
-        "version": "Lat",
-        "url": "https://ok.ru/videoembed/14944699550269?nochat=1",
-        "resolucion": "2560x1440",
-        "quality": "1440p"
-      }
-    ]
-  },
-  {
-    "title": "Ready Player One: Comienza el juego 4K",
-    "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhVtn6P0MfETRzEeycasbUNZKSbfRsAP6xAnR4pGHZZsUc6h24bGxdP-2s8G8AAmPq2prPaSuFzBda5hZ0zj_EmBviMJ3fTzcZYicIxXBRTomuRzDpaF2fWUIwNLPWsxKjX3Xi1aLLxNyg9qH7c3sX30lz0XpzPE4Bgmgp173oO5XKT6c-kyNTJ7e1kUarP/w225-h400/image.png",
-    "year": 2018,
-    "type": "Película",
-    "genre": [
-      "Ciencia ficción",
-      "Acción",
-      "Aventura"
-    ],
-    "synopsis": "En el año 2045, Wade Watts escapa de una realidad desoladora refugiándose en OASIS, un enorme universo de realidad virtual. Cuando su creador muere, deja un desafío que promete entregar el control de OASIS a quien encuentre un misterioso huevo de Pascua. Wade deberá superar pruebas llenas de referencias a la cultura pop mientras compite contra poderosos rivales.",
-    "episodios": [
-      {
-        "num": 1,
-        "version": "Lat",
-        "url": "https://ok.ru/videoembed/14622868769341?nochat=1",
-        "resolucion": "3840x2160",
-        "quality": "2160p"
-      }
-    ]
-  },
-  {
-    "title": "Hasta tu última muerte",
-    "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwGWwQUbUcChZA_84S0Z7j8lyafdt0uJfEkJccdtNFVS_ukTon2K8x8CLPEGd64Lx_tt-SIk5NMr9RZIINkd7NJ1qGDMwuQnNniKGiQaS-6AfTjywGSUcevpqSOURumJzcne3ntQEDhH1N_wIh_p54-8Q1wy2Z3sU9fVkTp8efy2jI9hlt0uXGhMm8m38z/w267-h400/image.png",
-    "year": 2020,
-    "type": "Película",
-    "genre": [
-      "Animación",
-      "Terror",
-      "Ciencia ficción",
-      "Acción"
-    ],
-    "synopsis": "Tras sobrevivir a una masacre familiar, Miriam lucha por escapar de una pesadilla en la que fuerzas sobrenaturales manipulan la realidad. Atrapada en un conflicto entre entidades misteriosas, deberá enfrentarse a sus propios traumas en una historia de violencia, horror y supervivencia.",
-    "episodios": [
-      {
-        "num": 1,
-        "version": "Lat",
-        "url": "https://ok.ru/videoembed/5631334156861?nochat=1",
-        "resolucion": "1920x1080",
-        "quality": "1080p"
-      }
-    ]
-  },
-  {
-    "title": "Redline",
-    "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZzEzBSOL2pASPU2zAJvMeh663sGhtjMAY3Xpfh9JKBwnGIjuwdN79ExDbubQIqZ1kYU89jCmR8ZIr5xIAsBm7iaDygXCcW82KneVC3qOjYY6-t8VbG6hDm-YeiYRKTh7oxEqTOeGJxv8OMwpKl2ckn3iS43uUSj1ov_dLs51mA9qKlglbjbAKA9yj2NRt/w277-h400/image.png",
-    "year": 2009,
-    "type": "Película",
-    "genre": [
-      "Animación",
-      "Acción",
-      "Ciencia ficción",
-      "Deportes"
-    ],
-    "synopsis": "En un futuro donde las carreras ilegales son el espectáculo más emocionante de la galaxia, el audaz piloto JP logra clasificarse para Redline, la competición más peligrosa y prestigiosa del universo. A pesar de las amenazas, los sabotajes y los enormes riesgos, está decidido a competir y demostrar su talento en una carrera donde todo puede suceder.",
-    "episodios": [
-      {
-        "num": 1,
-        "version": "Lat",
-        "url": "https://ok.ru/videoembed/6171383958077?nochat=1",
-        "resolucion": "1920x1080",
-        "quality": "1080p"
-      }
-    ]
-  },
-  {
-    "title": "Kyochuu Rettou - Movie(La isla de los insectos gigantes)",
-    "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgXxw0QrRy19XhO1_BsK-h4r81JWUXrXl0VKhdkE9nwPp7Pdb690o9WG9nBI6Odj_3awThoOSVzr-AiRzzi3fupEnONKe9v__GAodmm78m2vR3IgtPzMksEIyHR-ii6LLRF2Fz_ZQ18ozQ9Vw9JbsPPgbT9swj1X7E6VQMcA7b4Ol-WvePXxIWrwBeJzguq/w282-h400/image.png",
-    "year": 2020,
-    "type": "Película",
-    "genre": [
-      "Animación",
-      "Terror",
-      "Acción",
-      "Supervivencia",
-      "Ciencia ficción"
-    ],
-    "synopsis": "Tras un accidente de avión durante un viaje escolar, Mutsumi Oribe y sus compañeros quedan atrapados en una isla aparentemente desierta. Mientras esperan ser rescatados, descubren que el lugar está habitado por enormes insectos asesinos. Gracias a sus conocimientos sobre la naturaleza, Mutsumi intentará ayudar a los supervivientes a mantenerse con vida.",
-    "episodios": [
-      {
-        "num": 1,
-        "version": "Sub",
-        "url": "https://ok.ru/videoembed/3704530537021?nochat=1",
-        "resolucion": "1920x1080",
-        "quality": "1080p"
-      }
-    ]
-  },
-  {
-    "title": "BATMAN:KNIGHTFALL PART 1_2026 -60fps / LATINO",
-    "cover": "https://iv.okcdn.ru/i?r=BDFSTM1h2o92P_v-s8DgGlgYqCNj5G4EmQJt9iUcyx89HoxL5_IY-UGRePht7kwsmro&fn=external_8",
-    "year": null,
-    "type": "Película",
-    "genre": [],
-    "episodios": [
-      {
-        "num": 1,
-        "version": "Latino",
-        "url": "https://ok.ru/videoembed/15911294208692?nochat=1",
-        "resolucion": "1920x1038",
-        "ancho": 1920,
-        "alto": 1038,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
-        "estado_calidad": "Verificada",
-        "quality": "1038p (Full HD)"
-      }
-    ],
-    "synopsis": "El Asilo Arkham queda destruido y sus peligrosos internos escapan por Gotham City. Batman intenta capturarlos, pero el esfuerzo lo lleva al límite de sus fuerzas. Finalmente debe enfrentarse a Bane, un enemigo cuya fuerza e inteligencia amenazan con destruir al Caballero Oscuro."
-  },
-  
-{
-    "title": "BATMAN KNIGHTFALL PART 2 KNIGHTQUEST",
-    "cover": "https://iv.okcdn.ru/videoPreview?id=20089261001396&type=37&idx=3&scl=4&tkn=rQUUfFVlR-oBcigqfLiDZIJ5qd4&fn=external_8",
-    "year": null,
-    "type": "Película",
-    "genre": [],
-    "episodios": [
-      {
-        "num": 1,
-        "version": "No verificada",
-        "url": "https://ok.ru/videoembed/17295892548276?nochat=1",
-        "resolucion": "1920x1038",
-        "ancho": 1920,
-        "alto": 1038,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
-        "estado_calidad": "Verificada",
-        "quality": "1038p (Full HD)"
-      }
-    ],
-    "synopsis": "Batman ha quedado gravemente herido después de su enfrentamiento con Bane, quien ha conseguido quebrar física y mentalmente al Caballero Oscuro. Mientras Bruce Wayne intenta recuperarse, Jean-Paul Valley, conocido como Azrael, asume el manto de Batman para proteger Gotham. Sin embargo, sus métodos cada vez más violentos ponen en peligro el legado del héroe."
-  },
-  {
-    "title": "Daylight (1996) LA LUZ DEL DIA",
-    "cover": "https://iv.okcdn.ru/videoPreview?id=20007557794484&type=37&idx=1&scl=4&tkn=ublAQRnRfQBKtILlUceWJ9jn80M&fn=external_8",
-    "year": 1996,
-    "type": "Película",
-    "genre": [],
-    "episodios": [
-      {
-        "num": 1,
-        "version": "No verificada",
-        "url": "https://ok.ru/videoembed/17253690575540?nochat=1",
-        "resolucion": "1920x1080",
-        "ancho": 1920,
-        "alto": 1080,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
-        "estado_calidad": "Verificada",
-        "quality": "1080p (Full HD)"
-      }
-    ],
-    "synopsis": "Tras una explosión que destruye un túnel subterráneo de Nueva York, un grupo de personas queda atrapado bajo toneladas de escombros y agua. Kit Latura, antiguo jefe de emergencias, se adentra en el túnel para dirigir una peligrosa operación de rescate antes de que la estructura colapse por completo."
-  },
-  {
-    "title": "U.S. MARSHALS-LOS FEDERALES",
-    "cover": "https://iv.okcdn.ru/videoPreview?id=19931165821620&type=37&idx=2&scl=4&tkn=6jTbf3OARtpvLmA9NDaJ_270vTA&fn=external_8",
-    "year": null,
-    "type": "Película",
-    "genre": [],
-    "episodios": [
-      {
-        "num": 1,
-        "version": "No verificada",
-        "url": "https://ok.ru/videoembed/17212403813044?nochat=1",
-        "resolucion": "1920x1038",
-        "ancho": 1920,
-        "alto": 1038,
-        "calidades_disponibles": [
-          "full"
-        ],
-        "estado_calidad": "Verificada",
-        "quality": "1038p (Full HD)"
-      }
-    ],
-    "synopsis": "El alguacil federal Sam Gerard vuelve a encabezar una persecución cuando el supuesto asesino Mark Sheridan escapa durante un traslado de prisioneros. Convencido de que el fugitivo oculta algo, Gerard sigue sus pistas mientras descubre que el caso está relacionado con una conspiración que involucra a agentes del gobierno."
-  },
-  {
-    "title": "DOOM 2005-REMASTERED_60fps / LATINO",
-    "cover": "https://iv.okcdn.ru/i?r=BDFSTM1h2o92P_v-s8DgGlgYzd1MpmmNDCXCbMmf2fULpGSVDDBeWebxH9O9PY_F9iU&fn=external_8",
-    "year": 2005,
-    "type": "Película",
-    "genre": [],
-    "episodios": [
-      {
-        "num": 1,
-        "version": "Latino",
-        "url": "https://ok.ru/videoembed/17024742918836?nochat=1",
-        "resolucion": "1920x868",
-        "ancho": 1920,
-        "alto": 868,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
-        "estado_calidad": "Verificada",
-        "quality": "868p (HD)"
-      }
-    ],
-    "synopsis": "En una instalación de investigación de Marte, un experimento abre una puerta hacia una dimensión infernal y libera criaturas monstruosas. Un grupo de marines debe recorrer las instalaciones infestadas para descubrir qué ocurrió y encontrar una forma de detener la amenaza antes de que llegue a la Tierra."
-  },
-  {
-    "title": "AGENDA SECRETA 1998 -60fps / LATINO",
-    "cover": "https://iv.okcdn.ru/i?r=BDFSTM1h2o92P_v-s8DgGlgYP2Jy3N1nPpOzubfCDFmJWQm_tx8YzbIFXl95PYFN6_8&fn=external_8",
-    "year": 1998,
-    "type": "Película",
-    "genre": [],
-    "episodios": [
-      {
-        "num": 1,
-        "version": "Latino",
-        "url": "https://ok.ru/videoembed/17014515370676?nochat=1",
-        "resolucion": "1620x1080",
-        "ancho": 1620,
-        "alto": 1080,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
-        "estado_calidad": "Verificada",
-        "quality": "1080p (Full HD)"
-      }
-    ],
-    "synopsis": "Una investigación relacionada con información confidencial y movimientos políticos conduce a una trama de secretos, intereses ocultos y personas dispuestas a impedir que la verdad salga a la luz. La identificación exacta de esta película de 1998 requiere confirmar su título original; esta sinopsis no debe considerarse una identificación definitiva."
-  },
-  {
-    "title": "Terrorismo En Atlanta 1997 -60fps / LATINO",
-    "cover": "https://iv.okcdn.ru/i?r=BDFSTM1h2o92P_v-s8DgGlgYTzSttSxPc1jE1ls5fpSWV7aCgRhX4JFMuxCiVheW5Wc&fn=external_8",
-    "year": 1997,
-    "type": "Película",
-    "genre": [],
-    "episodios": [
-      {
-        "num": 1,
-        "version": "Latino",
-        "url": "https://ok.ru/videoembed/16975231257268?nochat=1",
-        "resolucion": "1920x1038",
-        "ancho": 1920,
-        "alto": 1038,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
-        "estado_calidad": "Verificada",
-        "quality": "1038p (Full HD)"
-      }
-    ],
-    "synopsis": "Un grupo de terroristas toma como rehenes a un equipo de nadadoras durante una competición en Atlanta. Un antiguo deportista y un agente del FBI deben unir fuerzas para enfrentarse a los secuestradores y organizar el rescate antes de que la situación termine en una tragedia."
-  },
-  {
-    "title": "La Noche Es Nuestra 2007 -60fps / LATINO",
-    "cover": "https://iv.okcdn.ru/i?r=BDFSTM1h2o92P_v-s8DgGlgYPmwCuk8Z_C8ASDneBOn3JuPsHZDc2G6WoKLysz-B2qY&fn=external_8",
-    "year": 2007,
-    "type": "Película",
-    "genre": [],
-    "episodios": [
-      {
-        "num": 1,
-        "version": "Latino",
-        "url": "https://ok.ru/videoembed/16974732331700?nochat=1",
-        "resolucion": "1920x1040",
-        "ancho": 1920,
-        "alto": 1040,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
-        "estado_calidad": "Verificada",
-        "quality": "1040p (Full HD)"
-      }
-    ],
-    "synopsis": "Bobby Green, gerente de un club nocturno de Nueva York, intenta mantenerse al margen de los problemas policiales que rodean a su familia. Pero cuando una investigación contra el narcotráfico amenaza a su padre y a su hermano, deberá decidir entre proteger su vida actual o ayudar a los suyos."
-  },
-  {
-    "title": "Tormenta De Nieve 2022 -60fps / LATINO",
-    "cover": "https://iv.okcdn.ru/i?r=BDFSTM1h2o92P_v-s8DgGlgYX45UXIZWMjIGP_JdmHYgGoQIqxKudEIizLVg71ktrjQ&fn=external_8",
-    "year": 2022,
-    "type": "Película",
-    "genre": [],
-    "episodios": [
-      {
-        "num": 1,
-        "version": "Latino",
-        "url": "https://ok.ru/videoembed/16875022584500?nochat=1",
-        "resolucion": "1920x1038",
-        "ancho": 1920,
-        "alto": 1038,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
-        "estado_calidad": "Verificada",
-        "quality": "1038p (Full HD)"
-      }
-    ],
-    "synopsis": "Durante un viaje por una región montañosa cubierta de nieve, un padre queda separado de su hijo. Enfrentado a temperaturas extremas y a un terreno peligroso, emprende una búsqueda desesperada para encontrarlo y mantenerlo con vida."
-  },
-  {
-    "title": "Secuestro En Hollywood 2025 -60fps / LATINO",
-    "cover": "https://iv.okcdn.ru/i?r=BDFSTM1h2o92P_v-s8DgGlgYgKbOFJc-6X9odJdVtrE4nmdA-sfrdCkHjFOGgnwmoDU&fn=external_8",
-    "year": 2025,
-    "type": "Película",
-    "genre": [],
-    "episodios": [
-      {
-        "num": 1,
-        "version": "Latino",
-        "url": "https://ok.ru/videoembed/16840298007220?nochat=1",
-        "resolucion": "1920x960",
-        "ancho": 1920,
-        "alto": 960,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
-        "estado_calidad": "Verificada",
-        "quality": "960p (HD)"
-      }
-    ],
-    "synopsis": "La desaparición de una joven vinculada al ambiente de los clubes de jazz lleva a un detective a investigar un mundo de mafiosos, celebridades y secretos. A medida que avanza el caso, deberá enfrentarse tanto a los responsables como a sus propios conflictos."
-  },
-  {
-    "title": "THE WEIGHT 2026 -60fps / LATINO",
-    "cover": "https://iv.okcdn.ru/i?r=BDFSTM1h2o92P_v-s8DgGlgY4dEO8veUOUDsG8VawxqtKe--x4xXpffErecU7tz1hGI&fn=external_8",
-    "year": 2026,
-    "type": "Película",
-    "genre": [],
-    "episodios": [
-      {
-        "num": 1,
-        "version": "Latino",
-        "url": "https://ok.ru/videoembed/16813286558388?nochat=1",
-        "resolucion": "1920x868",
-        "ancho": 1920,
-        "alto": 868,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
-        "estado_calidad": "Verificada",
-        "quality": "868p (HD)"
-      }
-    ],
-    "synopsis": "En Oregón, durante la Gran Depresión, Samuel Murphy es separado de su hija y enviado a un campo de trabajo. El alcaide le ofrece la posibilidad de recuperar su libertad si acepta transportar oro por una peligrosa ruta salvaje. Murphy tendrá que sobrevivir a traiciones y amenazas para intentar reunirse con su hija."
-  },
-  {
-    "title": "En Ruta De Escape 2026 -60fps / LATINO",
-    "cover": "https://iv.okcdn.ru/i?r=BDFSTM1h2o92P_v-s8DgGlgY5baU3YrHm4uDIusNQA8FFAIXUl9qJmTeW8RwfM5T_Vw&fn=external_8",
-    "year": 2026,
-    "type": "Película",
-    "genre": [],
-    "episodios": [
-      {
-        "num": 1,
-        "version": "Latino",
-        "url": "https://ok.ru/videoembed/16810616621748?nochat=1",
-        "resolucion": "1920x1080",
-        "ancho": 1920,
-        "alto": 1080,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
-        "estado_calidad": "Verificada",
-        "quality": "1080p (Full HD)"
-      }
-    ],
-    "synopsis": "Un veterano de guerra que ahora trabaja como conductor de transporte compartido recoge a una pasajera aterrorizada y descubre que está escapando de una red de trata de personas. Decidido a ayudarla, se enfrenta a una organización poderosa que hará todo lo posible por recuperar a la joven."
-  },
-  {
-    "title": "COLT.45 2014 -60fps / LATINO",
-    "cover": "https://iv.okcdn.ru/i?r=BDFSTM1h2o92P_v-s8DgGlgYM8T-433b0eOB-5YwyE61_X3LcBkX7sW8hoAyAUuwd_8&fn=external_8",
-    "year": 2014,
-    "type": "Película",
-    "genre": [],
-    "episodios": [
-      {
-        "num": 1,
-        "version": "Latino",
-        "url": "https://ok.ru/videoembed/16686679919284?nochat=1",
-        "resolucion": "1920x1038",
-        "ancho": 1920,
-        "alto": 1038,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
-        "estado_calidad": "Verificada",
-        "quality": "1038p (Full HD)"
-      }
-    ],
-    "synopsis": "Un joven policía recibe un arma experimental y termina involucrado en una investigación que lo enfrenta a una red de corrupción dentro de las fuerzas del orden. Mientras intenta demostrar su inocencia, descubre que su superior y otros agentes esconden intereses peligrosos."
-  },
-  {
-    "title": "THE MONGOOSE 2026 -60fps / LATINO",
-    "cover": "https://iv.okcdn.ru/i?r=BDFSTM1h2o92P_v-s8DgGlgYOGM2dxJqTrs72I8ticXyPayOM8g1T-AwWcpXUr9IvTs&fn=external_8",
-    "year": 2026,
-    "type": "Película",
-    "genre": [],
-    "episodios": [
-      {
-        "num": 1,
-        "version": "Latino",
-        "url": "https://ok.ru/videoembed/16685740919476?nochat=1",
-        "resolucion": "1920x1038",
-        "ancho": 1920,
-        "alto": 1038,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
-        "estado_calidad": "Verificada",
-        "quality": "1038p (Full HD)"
-      }
-    ],
-    "synopsis": "Ryan Flanagan, un héroe de guerra conocido como Fang, queda acusado de un crimen que asegura haber cometido en defensa propia. Sin nada que perder, emprende una huida a través del país en un potente automóvil, perseguido por las autoridades y acompañado por antiguos compañeros militares."
-  },
-  {
-    "title": "THE ODYSSEY 2026 -60fps / LATINO",
-    "cover": "https://iv.okcdn.ru/i?r=BDFSTM1h2o92P_v-s8DgGlgYY3ployBZeR_GTv8Yqx-1uQ1Cn2xb4F1dAPZcFiZ2Gfw&fn=external_8",
-    "year": 2026,
-    "type": "Película",
-    "genre": [],
-    "episodios": [
-      {
-        "num": 1,
-        "version": "Latino",
-        "url": "https://ok.ru/videoembed/16655075642036?nochat=1",
-        "resolucion": "1920x1038",
-        "ancho": 1920,
-        "alto": 1038,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
-        "estado_calidad": "Verificada",
-        "quality": "1038p (Full HD)"
-      }
-    ],
-    "synopsis": "Odiseo, rey de Ítaca, emprende un largo y peligroso viaje de regreso a su hogar después de la guerra de Troya. Durante la travesía deberá enfrentarse a criaturas extraordinarias, dioses y pruebas que pondrán a prueba su inteligencia, su resistencia y su deseo de reencontrarse con su familia."
-  },
-  {
-    "title": "EL VIAJERO 2010 -60fps / LATINO",
-    "cover": "https://iv.okcdn.ru/i?r=BDFSTM1h2o92P_v-s8DgGlgYOexaXVzHeEupZlS6V4w6ovlrN2ihszx7AX8Fcdw_Ods&fn=external_8",
-    "year": 2010,
-    "type": "Película",
-    "genre": [],
-    "episodios": [
-      {
-        "num": 1,
-        "version": "Latino",
-        "url": "https://ok.ru/videoembed/16586857712308?nochat=1",
-        "resolucion": "1920x868",
-        "ancho": 1920,
-        "alto": 868,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
-        "estado_calidad": "Verificada",
-        "quality": "868p (HD)"
-      }
-    ],
-    "synopsis": "En Nochebuena, un misterioso hombre llega a una comisaría y confiesa haber cometido varios asesinatos. Lo que parece una guardia tranquila se convierte en una noche de terror cuando los policías descubren que el visitante podría tener poderes mucho más siniestros de lo que imaginaban."
-  },
-  {
-    "title": "THE DOG STARS 2026",
-    "cover": "https://iv.okcdn.ru/videoPreview?id=18727793920692&type=37&idx=3&scl=4&tkn=ngVo-qubCFZZEVFdNeTWY12-eF0&fn=external_8",
-    "year": 2026,
-    "type": "Película",
-    "genre": [],
-    "episodios": [
-      {
-        "num": 1,
-        "version": "No verificada",
-        "url": "https://ok.ru/videoembed/16483278260916?nochat=1",
-        "resolucion": "1920x868",
-        "ancho": 1920,
-        "alto": 868,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
-        "estado_calidad": "Verificada",
-        "quality": "868p (HD)"
-      }
-    ],
-    "synopsis": "En un mundo devastado por una pandemia, Hig, un joven piloto, sobrevive en un refugio aislado junto a Bangley, un experto militar, y su perro. Una misteriosa transmisión de radio despierta su esperanza de que todavía existan otros supervivientes y lo impulsa a abandonar la seguridad de su hogar para explorar lo desconocido."
-  },
-  {
-    "title": "Batman Azteca Choque de imperios 2025",
-    "cover": "https://iv.okcdn.ru/videoPreview?id=18659971173044&type=37&idx=1&scl=4&tkn=LKA_2EYN3j-jPzy-QBnozCLsmM4&fn=external_8",
-    "year": 2025,
-    "type": "Película",
-    "genre": [],
-    "episodios": [
-      {
-        "num": 1,
-        "version": "No verificada",
-        "url": "https://ok.ru/videoembed/16443671906996?nochat=1",
-        "resolucion": "1920x1038",
-        "ancho": 1920,
-        "alto": 1038,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
-        "estado_calidad": "Verificada",
-        "quality": "1038p (Full HD)"
-      }
-    ],
-    "synopsis": "En el siglo XVI, el joven azteca Yohualli Coatl presencia el asesinato de su padre a manos de los conquistadores españoles. Tras escapar a Tenochtitlán, se entrena en el templo del dios murciélago Tzinacan y desarrolla armas para proteger a su pueblo, advertir al emperador Moctezuma y enfrentarse a los invasores."
-  },
-  {
-    "title": "Rápidos y Furiosos - Hobbs y Shaw (2019) 60FPS",
-    "cover": "https://iv.okcdn.ru/videoPreview?id=18545023912628&type=37&idx=1&scl=4&tkn=mY0mSXkCRorNy0AHoy87NBaJIA4&fn=external_8",
-    "year": 2019,
-    "type": "Película",
-    "genre": [],
-    "episodios": [
-      {
-        "num": 1,
-        "version": "No verificada",
-        "url": "https://ok.ru/videoembed/16376189487796?nochat=1",
-        "resolucion": "1920x900",
-        "ancho": 1920,
-        "alto": 900,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
-        "estado_calidad": "Verificada",
-        "quality": "900p (HD)"
-      }
-    ],
-    "synopsis": "Luke Hobbs, un agente del servicio de seguridad estadounidense, y Deckard Shaw, un antiguo enemigo, deben trabajar juntos para detener a Brixton, un peligroso criminal mejorado tecnológicamente. La misión los lleva por distintos países mientras intentan impedir que un virus mortal sea utilizado como arma."
-  },
-  {
-    "title": "Al.Filo.del.Peligro.1997",
-    "cover": "https://iv.okcdn.ru/videoPreview?id=18530198293172&type=37&idx=2&scl=4&tkn=o78H6RMaXS6-KAdFdcsH9nzjy68&fn=external_8",
-    "year": 1997,
-    "type": "Película",
-    "genre": [],
-    "episodios": [
-      {
-        "num": 1,
-        "version": "No verificada",
-        "url": "https://ok.ru/videoembed/16367649950388?nochat=1",
-        "resolucion": "1920x868",
-        "ancho": 1920,
-        "alto": 868,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
-        "estado_calidad": "Verificada",
-        "quality": "868p (HD)"
-      }
-    ],
-    "synopsis": "Después de sobrevivir a un accidente aéreo en una remota región de Alaska, un millonario y un fotógrafo quedan atrapados en territorio salvaje. Perseguidos por un enorme oso, deberán superar sus diferencias y utilizar su ingenio para sobrevivir."
-  },
-  {
-    "title": "IMPLACABLE:Al Final Todo Se Paga 2024 -60fps / LATINO",
-    "cover": "https://iv.okcdn.ru/i?r=BDFSTM1h2o92P_v-s8DgGlgYZ8lXqGIlg3qhXu6IP1O0BbMrpDJqLXwZ6Gx4oGYWIRk&fn=external_8",
-    "year": 2024,
-    "type": "Película",
-    "genre": [],
-    "episodios": [
-      {
-        "num": 1,
-        "version": "Latino",
-        "url": "https://ok.ru/videoembed/16315757300404?nochat=1",
-        "resolucion": "1920x868",
-        "ancho": 1920,
-        "alto": 868,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
-        "estado_calidad": "Verificada",
-        "quality": "868p (HD)"
-      }
-    ],
-    "synopsis": "Un veterano gánster descubre que está perdiendo la memoria y decide reparar la relación con sus hijos antes de que sea demasiado tarde. Sin embargo, abandonar su pasado criminal no será sencillo: la organización para la que ha trabajado durante años no está dispuesta a dejarlo marchar."
-  },
-  {
-    "title": "LINTERNA VERDE:CABALLEROS ESMERALDA 2011 -60fps / LATINO",
-    "cover": "https://iv.okcdn.ru/videoPreview?id=18439207324340&type=37&idx=3&scl=4&tkn=7e9o2zHGLhndSeGe5owstxCiso0&fn=external_8",
-    "year": 2011,
-    "type": "Película",
-    "genre": [],
-    "episodios": [
-      {
-        "num": 1,
-        "version": "Latino",
-        "url": "https://ok.ru/videoembed/16314288638644?nochat=1",
-        "resolucion": "1920x1038",
-        "ancho": 1920,
-        "alto": 1038,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
-        "estado_calidad": "Verificada",
-        "quality": "1038p (Full HD)"
-      }
-    ],
-    "synopsis": "Una colección de historias animadas presenta a distintos miembros de los Green Lantern Corps mientras defienden el universo de amenazas peligrosas. Cada relato muestra las habilidades, los conflictos y el valor de los portadores del anillo esmeralda."
-  },
-  {
-    "title": "ASUNTOS INTERNOS 1990 -60fps / LATINO",
-    "cover": "https://iv.okcdn.ru/i?r=BDFSTM1h2o92P_v-s8DgGlgYNi_YCiJf0dtFo8EWq0MKBE2JtJpOmpOrb0AVj0LXO78&fn=external_8",
-    "year": 1990,
-    "type": "Película",
-    "genre": [],
-    "episodios": [
-      {
-        "num": 1,
-        "version": "Latino",
-        "url": "https://ok.ru/videoembed/16290951072436?nochat=1",
-        "resolucion": "1920x1038",
-        "ancho": 1920,
-        "alto": 1038,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
-        "estado_calidad": "Verificada",
-        "quality": "1038p (Full HD)"
-      }
-    ],
-    "synopsis": "Raymond Avila entra en la división de asuntos internos de la policía de Los Ángeles y comienza a investigar a Dennis Peck, un agente aparentemente respetable que en realidad está implicado en actividades criminales. La investigación se convierte en un enfrentamiento personal cuando Peck intenta destruir la vida de quien amenaza con descubrirlo."
-  },
-  {
-    "title": "La Tragedia Del Rio Grande 1957 -60fps / LATINO",
-    "cover": "https://iv.okcdn.ru/i?r=BDFSTM1h2o92P_v-s8DgGlgYTsvYFfY2r5qeJuiUsQ_dhXbeuRZrDI4rxj_mqvzu2dk&fn=external_8",
-    "year": 1957,
-    "type": "Película",
-    "genre": [],
-    "episodios": [
-      {
-        "num": 1,
-        "version": "Latino",
-        "url": "https://ok.ru/videoembed/16289424411316?nochat=1",
-        "resolucion": "1920x868",
-        "ancho": 1920,
-        "alto": 868,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
-        "estado_calidad": "Verificada",
-        "quality": "868p (HD)"
-      }
-    ],
-    "synopsis": "En una pequeña localidad de Texas, un ranchero poderoso mantiene sometidos a sus trabajadores mediante amenazas y violencia. Cuando un hombre muere en circunstancias sospechosas, un agente de la ley comienza a investigar y se enfrenta a la influencia del terrateniente y a una comunidad dominada por el miedo."
-  },
-  {
-    "title": "STREET FIGHTER II-MOVIE 1994 -60fps / LATINO",
-    "cover": "https://iv.okcdn.ru/i?r=BDFSTM1h2o92P_v-s8DgGlgY2A_h7LQVmrnrZv4Th0HHd-yQDgNuU1n6lADv36VLgDk&fn=external_8",
-    "year": 1994,
-    "type": "Película",
-    "genre": [],
-    "episodios": [
-      {
-        "num": 1,
-        "version": "Latino",
-        "url": "https://ok.ru/videoembed/16278552775348?nochat=1",
-        "resolucion": "1920x1036",
-        "ancho": 1920,
-        "alto": 1036,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
-        "estado_calidad": "Verificada",
-        "quality": "1036p (Full HD)"
-      }
-    ],
-    "synopsis": "Ryu y Ken, dos artistas marciales que recorren el mundo, se ven envueltos en una conspiración dirigida por M. Bison y su organización criminal Shadaloo. Mientras los luchadores se enfrentan a poderosos adversarios, una periodista intenta descubrir los planes secretos de Bison."
-  },
-  {
-    "title": "1992 -2024 _60fps / LATINO",
-    "cover": "https://iv.okcdn.ru/i?r=BDFSTM1h2o92P_v-s8DgGlgYttt_3cfyaicO2jtw8Av6x0U5vqMnqL6FOx3cyX7IeZs&fn=external_8",
-    "year": 1992,
-    "type": "Película",
-    "genre": [],
-    "episodios": [
-      {
-        "num": 1,
-        "version": "Latino",
-        "url": "https://ok.ru/videoembed/16268591172276?nochat=1",
-        "resolucion": "1920x868",
-        "ancho": 1920,
-        "alto": 868,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
-        "estado_calidad": "Verificada",
-        "quality": "868p (HD)"
-      }
-    ],
-    "synopsis": "Durante los disturbios de Los Ángeles de 1992, Mercer intenta reconstruir su vida y recuperar la relación con su hijo. Al mismo tiempo, otro padre y su hijo planean un robo en la fábrica donde trabaja Mercer. La violencia y el caos terminan cruzando los destinos de ambas familias."
-  },
-  {
-    "title": "FRANCOTIRADOR-SIN NACION 2026_Part.1-60fps / LATINO",
-    "cover": "https://iv.okcdn.ru/i?r=BDFSTM1h2o92P_v-s8DgGlgYxbqp9fxKBLQsis1WGvMMdOC4OoFvPcU2XbhOTo0Yaz4&fn=external_8",
-    "year": null,
-    "type": "Película",
-    "genre": [],
-    "episodios": [
-      {
-        "num": 1,
-        "version": "Latino",
-        "url": "https://ok.ru/videoembed/16244741049012?nochat=1",
-        "resolucion": "1920x960",
-        "ancho": 1920,
-        "alto": 960,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
-        "estado_calidad": "Verificada",
-        "quality": "960p (HD)"
-      }
-    ],
-    "synopsis": "Un francotirador militar queda involucrado en una operación peligrosa en la que las fronteras, las lealtades y las órdenes recibidas se vuelven cada vez más difíciles de distinguir. La misión lo obliga a enfrentarse a enemigos armados y a tomar decisiones que pueden cambiar el destino de quienes lo acompañan."
-  },
-  {
-    "title": "FIRE DOWN BELOW 1957-60fps / LATINO",
-    "cover": "https://iv.okcdn.ru/i?r=BDFSTM1h2o92P_v-s8DgGlgYu_jpBFBNivkH1kINKSq9YKUOywATJLkqxjRbXMzGwEE&fn=external_8",
-    "year": 1957,
-    "type": "Película",
-    "genre": [],
-    "episodios": [
-      {
-        "num": 1,
-        "version": "Latino",
-        "url": "https://ok.ru/videoembed/16243279399604?nochat=1",
-        "resolucion": "1920x868",
-        "ancho": 1920,
-        "alto": 868,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
-        "estado_calidad": "Verificada",
-        "quality": "868p (HD)"
-      }
-    ],
-    "synopsis": "En una localidad minera de Kentucky, un agente encubierto investiga una serie de delitos relacionados con la contaminación ambiental y los intereses de una poderosa empresa. Mientras reúne pruebas, descubre que los responsables están dispuestos a utilizar la violencia para proteger sus negocios."
-  },
-  {
-    "title": "SEVEN SNIPERS 2026 -60fps / LATINO",
-    "cover": "https://iv.okcdn.ru/i?r=BDFSTM1h2o92P_v-s8DgGlgYHv3jAUJapKl52s7wVdFIuLe_dqRy1cPGnh4XGYnM0t8&fn=external_8",
-    "year": 2026,
-    "type": "Película",
-    "genre": [],
-    "episodios": [
-      {
-        "num": 1,
-        "version": "Latino",
-        "url": "https://ok.ru/videoembed/16200218905268?nochat=1",
-        "resolucion": "1920x868",
-        "ancho": 1920,
-        "alto": 868,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
-        "estado_calidad": "Verificada",
-        "quality": "868p (HD)"
-      }
-    ],
-    "synopsis": "Kris Hendricks, una francotiradora de élite retirada, vive escondida en una propiedad rural australiana junto a su hija. Su tranquilidad termina cuando un antiguo enemigo, un despiadado caudillo conocido como el Dragón, descubre su paradero. Para proteger a su familia, Kris reúne a antiguos compañeros de su unidad militar."
-  },
-  {
-    "title": "DRAGON BALL-4 PELICULAS_AÑOS 1986-1996 _60fps / LATINO",
-    "cover": "https://iv.okcdn.ru/i?r=BDFSTM1h2o92P_v-s8DgGlgYmUDB2kBfcC8yr6SoYdQqPkf8B86VbGNeqGa01dqH_cU&fn=external_8",
-    "year": 1986,
-    "type": "Película",
-    "genre": [],
-    "episodios": [
-      {
-        "num": 1,
-        "version": "Latino",
-        "url": "https://ok.ru/videoembed/16185233115828?nochat=1",
-        "resolucion": "1920x1080",
-        "ancho": 1920,
-        "alto": 1080,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
-        "estado_calidad": "Verificada",
-        "quality": "1080p (Full HD)"
-      }
-    ],
-    "synopsis": "Este recopilatorio reúne cuatro películas de Dragon Ball estrenadas entre 1986 y 1996. En ellas, Goku y sus compañeros se enfrentan a nuevos enemigos y amenazas extraordinarias, en aventuras que amplían el universo de la serie con combates, viajes y desafíos diferentes a los de la historia principal."
-  },
-  {
-    "title": "Verdugo De Dragones 1981 -60fps / LATINO",
-    "cover": "https://iv.okcdn.ru/i?r=BDFSTM1h2o92P_v-s8DgGlgYz4XRqoFJQLRqzHwfucuNUTqqoLTWQQ-F-Gp1Trv1aHM&fn=external_8",
-    "year": 1981,
-    "type": "Película",
-    "genre": [],
-    "episodios": [
-      {
-        "num": 1,
-        "version": "Latino",
-        "url": "https://ok.ru/videoembed/16178287741620?nochat=1",
-        "resolucion": "1920x868",
-        "ancho": 1920,
-        "alto": 868,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
-        "estado_calidad": "Verificada",
-        "quality": "868p (HD)"
-      }
-    ],
-    "synopsis": "En un mundo fantástico amenazado por un poderoso dragón, un joven aprendiz de mago es elegido para enfrentarse a la criatura. Guiado por un hechicero experimentado, deberá dominar sus habilidades y afrontar una misión peligrosa para salvar a un reino condenado por el terror del dragón."
-  },
-  {
-    "title": "DOCTOR STRANGE-DOCTOR SENTEYA 2007 -60fps / LATINO",
-    "cover": "https://iv.okcdn.ru/i?r=BDFSTM1h2o92P_v-s8DgGlgYdBeHGy2MEs9gZ6Kge3cv9rmh1JvTI2P-XGNW10pRKXA&fn=external_8",
-    "year": 2007,
-    "type": "Película",
-    "genre": [],
-    "episodios": [
-      {
-        "num": 1,
-        "version": "Latino",
-        "url": "https://ok.ru/videoembed/16151934208692?nochat=1",
-        "resolucion": "1920x1080",
-        "ancho": 1920,
-        "alto": 1080,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
-        "estado_calidad": "Verificada",
-        "quality": "1080p (Full HD)"
-      }
-    ],
-    "synopsis": "El doctor Stephen Strange, un brillante neurocirujano cuya carrera queda destruida tras un accidente, busca una cura para sus lesiones y descubre un mundo de artes místicas. Bajo la guía de un poderoso maestro, aprende a utilizar fuerzas sobrenaturales para proteger la Tierra de amenazas procedentes de otras dimensiones."
-  },
-  {
-    "title": "KING KONG 1976:Remastered-60fps / LATINO",
-    "cover": "https://iv.okcdn.ru/i?r=BDFSTM1h2o92P_v-s8DgGlgYIMkw0yB34fMcPlidtqm449ddJmoXK7gIIgRWXkcVfP8&fn=external_8",
-    "year": 1976,
-    "type": "Película",
-    "genre": [],
-    "episodios": [
-      {
-        "num": 1,
-        "version": "Latino",
-        "url": "https://ok.ru/videoembed/16140859673268?nochat=1",
-        "resolucion": "1920x868",
-        "ancho": 1920,
-        "alto": 868,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
-        "estado_calidad": "Verificada",
-        "quality": "868p (HD)"
-      }
-    ],
-    "synopsis": "Un equipo de exploradores llega a una isla misteriosa donde descubre criaturas prehistóricas y un gigantesco gorila conocido como Kong. La expedición intenta capturar al animal y llevarlo a la civilización, pero la decisión desencadena consecuencias devastadoras."
-  },
-  {
-    "title": "LINTERNA VERDE:PRIMER VUELO 2009 -60fps / LATINO",
-    "cover": "https://iv.okcdn.ru/i?r=BDFSTM1h2o92P_v-s8DgGlgYQDhfBAgvZxV2fXFo38-GYSbUXSYgfVvt-9ZA43n_lAE&fn=external_8",
-    "year": 2009,
-    "type": "Película",
-    "genre": [],
-    "episodios": [
-      {
-        "num": 1,
-        "version": "Latino",
-        "url": "https://ok.ru/videoembed/16136602258100?nochat=1",
-        "resolucion": "1920x1038",
-        "ancho": 1920,
-        "alto": 1038,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
-        "estado_calidad": "Verificada",
-        "quality": "1038p (Full HD)"
-      }
-    ],
-    "synopsis": "El joven Hal Jordan recibe un anillo de poder y se convierte en miembro de los Green Lantern Corps, una fuerza encargada de mantener el orden en el universo. Mientras aprende a controlar sus habilidades, deberá enfrentarse a una amenaza que pone en peligro a todos los guardianes del espacio."
-  },
-  {
-    "title": "The Death Of Robin Hood 2026 -60fps / LATINO",
-    "cover": "https://iv.okcdn.ru/i?r=BDFSTM1h2o92P_v-s8DgGlgY9BEFc2078qM70ifgSCrdK4DuLb5-Kywzbz6bjWtg5rs&fn=external_8",
-    "year": 2026,
-    "type": "Película",
-    "genre": [],
-    "episodios": [
-      {
-        "num": 1,
-        "version": "Latino",
-        "url": "https://ok.ru/videoembed/16136332446388?nochat=1",
-        "resolucion": "1920x1080",
-        "ancho": 1920,
-        "alto": 1080,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
-        "estado_calidad": "Verificada",
-        "quality": "1080p (Full HD)"
-      }
-    ],
-    "synopsis": "Un Robin Hood envejecido y gravemente herido intenta sobrevivir después de una vida marcada por la violencia y la rebelión. Una mujer misteriosa le ofrece refugio y la posibilidad de afrontar sus últimos días, obligándolo a revisar los actos y las decisiones que marcaron su pasado."
-  },
-  {
-    "title": "LA BALA DEL ASESINO 2012 -60fps / LATINO",
-    "cover": "https://iv.okcdn.ru/i?r=BDFSTM1h2o92P_v-s8DgGlgYhESSqByxokKHkeENDbijbK7e7MTowO3ZHgH6p8dnVqk&fn=external_8",
-    "year": 2012,
-    "type": "Película",
-    "genre": [],
-    "episodios": [
-      {
-        "num": 1,
-        "version": "Latino",
-        "url": "https://ok.ru/videoembed/16115822037684?nochat=1",
-        "resolucion": "1920x1038",
-        "ancho": 1920,
-        "alto": 1038,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
-        "estado_calidad": "Verificada",
-        "quality": "1038p (Full HD)"
-      }
-    ],
-    "synopsis": "Robert Diggs, antiguo agente del FBI que ahora trabaja como agregado cultural en Sofía, Bulgaria, intenta escapar de los recuerdos de la muerte de su esposa. Cuando un asesino comienza a eliminar a personas incluidas en la lista de terroristas más buscados, el FBI y la CIA lo presionan para que participe en la investigación."
-  },
-  {
-    "title": "La Ultima Bala 2026 -60fps / LATINO",
-    "cover": "https://iv.okcdn.ru/i?r=BDFSTM1h2o92P_v-s8DgGlgYegbjQUqsukMEQdHLsoW5MZv5ykJWc7VEwFsqsnkmVoM&fn=external_8",
-    "year": 2026,
-    "type": "Película",
-    "genre": [],
-    "episodios": [
-      {
-        "num": 1,
-        "version": "Latino",
-        "url": "https://ok.ru/videoembed/16088892181172?nochat=1",
-        "resolucion": "1920x960",
-        "ancho": 1920,
-        "alto": 960,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
-        "estado_calidad": "Verificada",
-        "quality": "960p (HD)"
-      }
-    ],
-    "synopsis": "Un hombre se ve envuelto en una situación límite en la que una última oportunidad y una bala pueden decidir su supervivencia. El título y el año de este registro no bastan para identificar de forma inequívoca la película de 2026; es necesario contrastar el reparto o el título original antes de dar por definitiva esta sinopsis."
-  },
-  {
-    "title": "BLUE THUNDER 1983 -60fps / LATINO",
-    "cover": "https://iv.okcdn.ru/i?r=BDFSTM1h2o92P_v-s8DgGlgYrh9Zzi6WVIsK3DvTTYdPuvfuf6zE06GZY-qG0CysBaA&fn=external_8",
-    "year": 1983,
-    "type": "Película",
-    "genre": [],
-    "episodios": [
-      {
-        "num": 1,
-        "version": "Latino",
-        "url": "https://ok.ru/videoembed/16088426285748?nochat=1",
-        "resolucion": "1920x1080",
-        "ancho": 1920,
-        "alto": 1080,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
-        "estado_calidad": "Verificada",
-        "quality": "1080p (Full HD)"
-      }
-    ],
-    "synopsis": "Un piloto de helicóptero de la policía de Los Ángeles descubre que la aeronave experimental Blue Thunder está siendo utilizada para un proyecto secreto de vigilancia y control. Al conocer el verdadero alcance del programa, se convierte en un objetivo y debe impedir que la tecnología caiga en manos equivocadas."
-  },
-  {
-    "title": "AMERICAN SHAOLIN 1991 -60fps / LATINO",
-    "cover": "https://iv.okcdn.ru/i?r=BDFSTM1h2o92P_v-s8DgGlgYNd3AMw8R0Q9hsB-y1iH3JuaQKLL0VKCbjjB31R6RE1g&fn=external_8",
-    "year": 1991,
-    "type": "Película",
-    "genre": [],
-    "episodios": [
-      {
-        "num": 1,
-        "version": "Latino",
-        "url": "https://ok.ru/videoembed/16084854377140?nochat=1",
-        "resolucion": "1920x1080",
-        "ancho": 1920,
-        "alto": 1080,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
-        "estado_calidad": "Verificada",
-        "quality": "1080p (Full HD)"
-      }
-    ],
-    "synopsis": "Un joven estadounidense viaja a China para aprender artes marciales y termina enfrentándose a una escuela de combate que utiliza métodos brutales. Para sobrevivir y demostrar su capacidad, deberá entrenar con disciplina y superar a los rivales que intentan humillarlo."
-  },
-  {
-    "title": "Robin And The 7 Hoods 1964 -60fps / LATINO",
-    "cover": "https://iv.okcdn.ru/i?r=BDFSTM1h2o92P_v-s8DgGlgYEsI9AkMiNR17Z1ZJdTtN-Pd9IVHI2wTy4N-1uVTSN1A&fn=external_8",
-    "year": 1964,
-    "type": "Película",
-    "genre": [],
-    "episodios": [
-      {
-        "num": 1,
-        "version": "Latino",
-        "url": "https://ok.ru/videoembed/16075375512244?nochat=1",
-        "resolucion": "1920x868",
-        "ancho": 1920,
-        "alto": 868,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
-        "estado_calidad": "Verificada",
-        "quality": "868p (HD)"
-      }
-    ],
-    "synopsis": "En el Chicago de la época de la Ley Seca, un grupo de gánsteres compite por el control del negocio ilegal del alcohol. Robbo, un jefe criminal, se enfrenta a sus rivales mientras las disputas entre bandas se mezclan con canciones, humor y situaciones propias de una comedia musical."
-  },
-  {
-    "title": "BLAST:Terrorismo En Atlanta 1997 -60fps / LATINO",
-    "cover": "https://iv.okcdn.ru/i?r=BDFSTM1h2o92P_v-s8DgGlgYCwjHtf-CGNjf3Y5uhHxDVJog1JmUdq15VinxeRVSw20&fn=external_8",
-    "year": 1997,
-    "type": "Película",
-    "genre": [],
-    "episodios": [
-      {
-        "num": 1,
-        "version": "Latino",
-        "url": "https://ok.ru/videoembed/16006021188276?nochat=1",
-        "resolucion": "1920x868",
-        "ancho": 1920,
-        "alto": 868,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
-        "estado_calidad": "Verificada",
-        "quality": "868p (HD)"
-      }
-    ],
-    "synopsis": "Un grupo de terroristas toma como rehenes a un equipo de nadadoras durante una competición en Atlanta. Un antiguo deportista y un agente del FBI deben unir fuerzas para enfrentarse a los secuestradores y organizar el rescate antes de que la situación termine en una tragedia."
-  },
-  {
-    "title": "G.I.JOE 2-EL COONTRAATAQUE 2013 -60fps / LATINO",
-    "cover": "https://iv.okcdn.ru/i?r=BDFSTM1h2o92P_v-s8DgGlgYlnAHYRZWhoLs2DkQZs9QC5RN2sn0JqB9gavMET-B5os&fn=external_8",
-    "year": 2013,
-    "type": "Película",
-    "genre": [],
-    "episodios": [
-      {
-        "num": 1,
-        "version": "Latino",
-        "url": "https://ok.ru/videoembed/16005323229876?nochat=1",
-        "resolucion": "1920x868",
-        "ancho": 1920,
-        "alto": 868,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
-        "estado_calidad": "Verificada",
-        "quality": "868p (HD)"
-      }
-    ],
-    "synopsis": "Duke y el equipo G.I. Joe deben enfrentarse a una organización que ha conseguido infiltrarse en los niveles más altos del gobierno. Tras ser traicionados y perseguidos, los integrantes supervivientes buscan detener a Cobra y evitar que sus planes provoquen una catástrofe mundial."
-  },
-  {
-    "title": "Besos Que Matan 1997 -60fp / LATINO",
-    "cover": "https://iv.okcdn.ru/i?r=BDFSTM1h2o92P_v-s8DgGlgYTipLlIAXAKNnhl-OorbJVdtP12CdLtc3n56O56OCDgQ&fn=external_8",
-    "year": 1997,
-    "type": "Película",
-    "genre": [],
-    "episodios": [
-      {
-        "num": 1,
-        "version": "Latino",
-        "url": "https://ok.ru/videoembed/15949693913780?nochat=1",
-        "resolucion": "1920x868",
-        "ancho": 1920,
-        "alto": 868,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
-        "estado_calidad": "Verificada",
-        "quality": "868p (HD)"
-      }
-    ],
-    "synopsis": "El detective Alex Cross investiga la desaparición de varias mujeres y descubre que un asesino en serie conocido como Casanova las mantiene cautivas. Cuando una nueva víctima logra escapar, Cross se une a ella para intentar localizar el escondite del criminal y salvar a las demás mujeres."
-  },
-  {
-    "title": "ENEMIGO MIO 1985 -60fps / LATINO",
-    "cover": "https://iv.okcdn.ru/i?r=BDFSTM1h2o92P_v-s8DgGlgY9SPcYl0dMMCYnKvRrriaqmPLT1OHgPtwmJyzkJ71fIM&fn=external_8",
-    "year": 1985,
-    "type": "Película",
-    "genre": [],
-    "episodios": [
-      {
-        "num": 1,
-        "version": "Latino",
-        "url": "https://ok.ru/videoembed/15927056140980?nochat=1",
-        "resolucion": "1920x1080",
-        "ancho": 1920,
-        "alto": 1080,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
-        "estado_calidad": "Verificada",
-        "quality": "1080p (Full HD)"
-      }
-    ],
-    "synopsis": "Durante una guerra entre dos civilizaciones alienígenas, un piloto humano y un guerrero reptiliano terminan abandonados en un planeta deshabitado. Aunque al principio son enemigos y desconfían uno del otro, las circunstancias los obligan a colaborar para sobrevivir y descubrir que tienen más en común de lo que imaginaban."
-  },
-  {
-    "title": "DINERO SANGRIENTO 2012 -60fps / LATINO",
-    "cover": "https://iv.okcdn.ru/i?r=BDFSTM1h2o92P_v-s8DgGlgYkcDG4MphdGoIwibaOFSbYGun8-BfmKk5F0u1kBeEEtQ&fn=external_8",
-    "year": 2012,
-    "type": "Película",
-    "genre": [],
-    "episodios": [
-      {
-        "num": 1,
-        "version": "Latino",
-        "url": "https://ok.ru/videoembed/15913082161844?nochat=1",
-        "resolucion": "2560x1384",
-        "ancho": 2560,
-        "alto": 1384,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full",
-          "quad"
-        ],
-        "estado_calidad": "Verificada",
-        "quality": "1384p (Full HD)"
-      }
-    ],
-    "synopsis": "Un joven consigue un empleo en una empresa internacional dedicada al comercio de diamantes y comienza a disfrutar de una vida de lujo. Sin embargo, pronto descubre que detrás del negocio existen actividades ilegales y que su ascenso profesional lo está arrastrando a un mundo peligroso del que será difícil escapar."
-  },
-  {
-    "title": "Persecucion Bajo Cero 2019 -60fps / LATINO",
-    "cover": "https://iv.okcdn.ru/i?r=BDFSTM1h2o92P_v-s8DgGlgY0nFX7bgYMtnxmPSTImqGVXQTEk4WGtG1hxhyI21-gKo&fn=external_8",
-    "year": 2019,
-    "type": "Película",
-    "genre": [],
-    "episodios": [
-      {
-        "num": 1,
-        "version": "Latino",
-        "url": "https://ok.ru/videoembed/15911541738164?nochat=1",
-        "resolucion": "1920x868",
-        "ancho": 1920,
-        "alto": 868,
-        "calidades_disponibles": [
-          "mobile",
-          "lowest",
-          "low",
-          "sd",
-          "hd",
-          "full"
-        ],
-        "estado_calidad": "Verificada",
-        "quality": "868p (HD)"
-      }
-    ],
-    "synopsis": "En una pequeña ciudad, un conductor de quitanieves busca vengar la muerte de su hijo, ocurrida por culpa de una organización criminal. Su enfrentamiento con los narcotraficantes desencadena una guerra entre bandas que convierte la localidad cubierta de nieve en un escenario de violencia y ajustes de cuentas."
+    "synopsis": "Un virus altamente contagioso y brutal se propaga por Taiwán, transformando a los infectados en criaturas salvajes y sádicas que pierden todo control moral. Un joven y su novia intentan sobrevivir al caos mientras la sociedad se desmorona a su alrededor."
   }
-  ]
+]
